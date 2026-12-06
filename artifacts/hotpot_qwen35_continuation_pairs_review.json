@@ -1,0 +1,306 @@
+{
+  "summary": {
+    "native_questions": 199,
+    "native_correct": 113,
+    "native_searches": 155,
+    "native_stops": {
+      "answer": 195,
+      "search_limit": 4
+    },
+    "pair_reasons": {
+      "not_an_answered_error": 117,
+      "first_search_added_no_annotated_fact": 21,
+      "support_already_complete": 19,
+      "structurally_eligible": 4,
+      "requires_one_prior_search": 37,
+      "visible_bridge_answer_mechanism_hold": 1
+    },
+    "structural_pairs": 4,
+    "reader_pairs": 4,
+    "reader_real_correct": 2,
+    "reader_distractor_correct": 0,
+    "real_minus_distractor": {
+      "delta": 0.5,
+      "ci95_lo": 0.0,
+      "ci95_hi": 1.0,
+      "n": 4,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ab444c35542991779162c48",
+        "5add82fc5542997545bbbd57"
+      ],
+      "lost_ids": []
+    },
+    "positive_question_ids": [
+      "5ab444c35542991779162c48",
+      "5add82fc5542997545bbbd57"
+    ],
+    "minimum_pair_questions": 16,
+    "structural_pair_gate_met": false,
+    "semantic_review_required": true,
+    "training_updates": 0,
+    "development_questions_evaluated": 0
+  },
+  "completion": {
+    "training_updates": 0,
+    "development_questions_evaluated": 0,
+    "weights_before": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "weights_after": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "all_parameters_frozen": true,
+    "adapter_state_hash": "34f04b1f860236ac6d12e2775b5d380b94cc0682de46e8aafce5b0cd550e3512",
+    "native_reload_exact": 8,
+    "reader_reload_exact": 8,
+    "reader_positive_questions": 2,
+    "minimum_pair_questions": 16,
+    "structural_pair_questions": 4,
+    "structural_pair_gate_met": false,
+    "semantic_review_required": true,
+    "seconds": 1371.934585882
+  },
+  "limits": "Training-only label-guided paired teachers and frozen reader probes. Positive cases still need semantic review and a separate frozen SFT comparison. No optimizer updates or autonomous accuracy gain.",
+  "provenance": {
+    "source_hash": "26ccfa11e9750c80758966ee2f8f7a966d27f908d3c1fd02ead2caf27bb08e96",
+    "input_sha256": "db4c944195d3b18e990cd1889713fdf04a89b5fa78f00a75307327f22170a932",
+    "source_files_exact": 35,
+    "local_source_differences": [
+      "src/posttrain/rl/sft_comparison.py"
+    ],
+    "kernel": "ekanshgit/ta-hotpot-qwen35-continuation-pairs",
+    "account": 3,
+    "version": 1,
+    "fresh_training_source_reconstructed": true
+  },
+  "verified_at": "2026-12-05T02:55:17.656186+00:00",
+  "review_path": "/data/TA_Project/scratch/hotpot-repair/qwen35-continuation-pairs-v1/verified-review.json",
+  "review_sha256": "133a1baa875f75f12ae18e8bdf2f48a940d7b1951ef2e7cd487fc44fc4c6402c",
+  "development_hash": "3a07a3ac089152eabba885ad2d477c8a56d6d9ecf6e51480bf69001aba4d6029",
+  "development_labels_uploaded_to_collector": false,
+  "semantic_review_pending": true,
+  "training_launch_allowed": false,
+  "cases": [
+    {
+      "id": "5ab444c35542991779162c48",
+      "type": "bridge",
+      "question": "how far away is the headquarters of PrivatAir from the city center?",
+      "gold": "4 km",
+      "support": [
+        {
+          "title": "PrivatAir",
+          "sentence": "PrivatAir is a Swiss airline operating business jets, headquartered at Geneva Airport in Meyrin."
+        },
+        {
+          "title": "Geneva Airport",
+          "sentence": " It is located 4 km northwest of the city centre."
+        }
+      ],
+      "initial_passages": [
+        {
+          "title": "Enchanted Airways",
+          "text": "Enchanted Airways is an outdoor steel junior roller coaster located in the Far Far Away zone at Universal Studios Singapore.  Guests of all ages climb aboard Donkey's beloved Dragon for a flight over Far Far Away and beyond.  Throughout the ride, guests will be treated to a cast of fairy tale creatures, from the Three Little Pigs to the Big Bad Wolf, from Gingy to Pinocchio."
+        },
+        {
+          "title": "Far Away Love",
+          "text": "Far Away Love (), also translated as Love of Far Away and Remote Love, is a 1947 Chinese film directed by Chen Liting.  Made during the Republican era, it was produced by the state-owned China Film No. 2 Studio, and stars prominent actors and actresses Zhao Dan, Qin Yi, and Wu Yin.  The film was well received, and its premiere in Shanghai is considered a landmark event in postwar Chinese cinema."
+        },
+        {
+          "title": "Far Away (EP)",
+          "text": "Far Away is a 1995 EP released to introduce the then upcoming album \"Moving Target\" by the Danish progressive metal band Royal Hunt.  The instrumental \"Double Conversion\" appears only on this release.  The live tracks were recorded in Japan in 1995 during the \"Clown in the Mirror\" tour.  Royal Hunt dedicated the song \"Far Away\" to all the people of Japan who lost their relatives and friends in the 199"
+        }
+      ],
+      "source_first_query": "PrivatAir",
+      "source_first_observation": "<information>\nTitle: PrivatAir\nPrivatAir is a Swiss airline operating business jets, headquartered at Geneva Airport in Meyrin.  It operates scheduled services for other airlines as well as charter flights for corporations and VIPs.\n\nTitle: Alexander Artemev\nAlexander Vladimirovich \"Sasha\" Artemev (Russian: \u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440\u043e\u0432\u0438\u0447 \"\u0421\u0430\u0448\u0430\" \u0410\u0440\u0442\u0435\u043c\u044c\u0435\u0432 , Belarusian: \u0410\u043b\u044f\u043a\u0441\u0430\u043d\u0434\u0440 \u0423\u043b\u0430\u0434\u0437\u0456\u043c\u0456\u0440\u0430\u0432\u0456\u0447 \u0410\u0440\u0446\u0435\u043c'\u0435\u045e ; born August 29, 1985) is a retired American artistic gymnast.  Artemev was a member of the bronze medal-winning U.S. team at the 2008 Olympic Games\n\nTitle: Sa\u00fal Montana\nSa\u00fal \"La Cobra\" Montana (born November 23, 1970 in Acapulco, Guerrero, Mexico) is a Mexican boxer in the Heavyweight division.  Montana is the former Mexican National Champion at Light Heavyweight, IBA, NABA, WBC Mundo Hispano, WBC Continental Americas Champion at Cruiserweight, NBA, and Mexican National Champion at Heavyweight.\n</information>\n",
+      "source_wrong_answer": "Geneva Airport",
+      "ordinary_queries": [
+        "PrivatAir",
+        "Geneva Airport"
+      ],
+      "new_query": "Geneva Airport",
+      "new_observation": "<information>\nTitle: Geneva Airport\nGeneva Airport (IATA: GVA, ICAO: LSGG) , formerly and still unofficially known as \"Cointrin Airport\", is the international airport of Geneva, the second most populous city in Switzerland.  It is located 4 km northwest of the city centre.  It reached 15 million passengers for the first time in December 2014 and serves as a hub for Swiss International Air Lines, easyJet Switzerland and Etihad\n\nTitle: PrivatAir\nPrivatAir is a Swiss airline operating business jets, headquartered at Geneva Airport in Meyrin.  It operates scheduled services for other airlines as well as charter flights for corporations and VIPs.\n\nTitle: Lausanne\nLausanne ( , ] , German: \"Lausanne\" , and also \"Lausannen\" Italian: \"Losanna\" , Romansh: \"Losanna\" ) is a city in the French-speaking part of Switzerland, and the capital and biggest city of the canton of Vaud.  The city is situated on the shores of Lake Geneva (French: \"Lac L\u00e9man\" , or simply \"Le L\u00e9man\").  It faces\n</information>\n",
+      "reader": {
+        "real": {
+          "prediction": "4 km",
+          "em": 1,
+          "f1": 1.0,
+          "stop_reason": "answer"
+        },
+        "distractor": {
+          "prediction": "",
+          "em": 0,
+          "f1": 0.0,
+          "stop_reason": "search_requested"
+        }
+      },
+      "source_prefix_tokens": 620,
+      "source_case_hash": null,
+      "decision": "pending_semantic_review"
+    },
+    {
+      "id": "5add82fc5542997545bbbd57",
+      "type": "bridge",
+      "question": "Harper's Mansion is located in a village that is located along what highway? ",
+      "gold": "Old Hume Highway",
+      "support": [
+        {
+          "title": "Harper's Mansion",
+          "sentence": "Harper\u2019s Mansion is a historic homestead in Berrima, New South Wales."
+        },
+        {
+          "title": "Berrima, New South Wales",
+          "sentence": " The village, once a major town, is located on the Old Hume Highway between Canberra and Sydney."
+        }
+      ],
+      "initial_passages": [
+        {
+          "title": "Map\u00faa Mansion",
+          "text": "Tom\u00e1s Map\u00faa Mansion (Mapua Mansion) is the house built by Don Tom\u00e1s Map\u00faa himself.  The house is located along the stretch of Taft Avenue \"(formerly Calle Rizal/ Highway 50)\" in Pasay."
+        },
+        {
+          "title": "Berk\u00e5k",
+          "text": "Berk\u00e5k is a village and administrative centre of the municipality of Rennebu in S\u00f8r-Tr\u00f8ndelag county, Norway.  It is located along the Orkla River and the European route E6 highway.  The village lies about 10 km north of Ulsberg and 8 km southeast of Stamnan.  The Berk\u00e5k Station on the Dovre Line is located in the village.  Berk\u00e5k Church is located in"
+        },
+        {
+          "title": "Gr\u00f8dem",
+          "text": "Gr\u00f8dem is a village in Randaberg municipality in Rogaland county, Norway.  The village is a middle-class suburb of the city Stavanger, located immediately to the south.  The village is located along the Byfjorden at the northeastern tip of the Stavanger Peninsula, about 2 km east of the village of Randaberg.  The European route E39 highway runs along the west side of the village.  The entrance to the"
+        }
+      ],
+      "source_first_query": "Harper's Mansion",
+      "source_first_observation": "<information>\nTitle: Harper's Mansion\nHarper\u2019s Mansion is a historic homestead in Berrima, New South Wales.  It is recognised for its Georgian design.  Harper's Mansion is now a property of the National Trust of Australia (NSW), which acquired it in 1978.\n\nTitle: Map\u00faa Mansion\nTom\u00e1s Map\u00faa Mansion (Mapua Mansion) is the house built by Don Tom\u00e1s Map\u00faa himself.  The house is located along the stretch of Taft Avenue \"(formerly Calle Rizal/ Highway 50)\" in Pasay.\n\nTitle: Dey Mansion\nThe Dey Mansion, (pronounced dye) located in modern-day Wayne, Passaic County, New Jersey, United States, and originally known as \"Bloomsburg Manor,\" played an integral role in the American Revolutionary War.  Built by Col. Theunis Dey in the 1770s, it served as Washington's Headquarters on several occasions.  Today, the Dey Mansion is currently open year-round with guided public tours Wednesday through Sunday. \n</information>\n",
+      "source_wrong_answer": "unknown",
+      "ordinary_queries": [
+        "Harper's Mansion",
+        "Berrima, New South Wales"
+      ],
+      "new_query": "Berrima, New South Wales",
+      "new_observation": "<information>\nTitle: Berrima, New South Wales\nBerrima ( ) is a historic village in the Southern Highlands of New South Wales, Australia, in Wingecarribee Shire.  The village, once a major town, is located on the Old Hume Highway between Canberra and Sydney.  It was previously known officially as the Town of Berrima.  It is close to the three major towns of the Southern Highlands; Mittagong, Bowral and Moss Vale.\n\nTitle: Harper's Mansion\nHarper\u2019s Mansion is a historic homestead in Berrima, New South Wales.  It is recognised for its Georgian design.  Harper's Mansion is now a property of the National Trust of Australia (NSW), which acquired it in 1978.\n\nTitle: Oak Flats, New South Wales\nOak Flats is a suburb of Shellharbour, New South Wales, Australia situated on the south western shores of Lake Illawarra and within the South Coast region of New South Wales.  It is a residential area, which had a population of 6,415 at the 2016 census .\n</information>\n",
+      "reader": {
+        "real": {
+          "prediction": "Old Hume Highway",
+          "em": 1,
+          "f1": 1.0,
+          "stop_reason": "answer"
+        },
+        "distractor": {
+          "prediction": "",
+          "em": 0,
+          "f1": 0.0,
+          "stop_reason": "search_requested"
+        }
+      },
+      "source_prefix_tokens": 569,
+      "source_case_hash": null,
+      "decision": "pending_semantic_review"
+    },
+    {
+      "id": "5ab72b1f5542993667793f61",
+      "type": "comparison",
+      "question": "What profession does Thornton Wilder and Richard Llewellyn have in common?",
+      "gold": "novelist",
+      "support": [
+        {
+          "title": "Thornton Wilder",
+          "sentence": "Thornton Niven Wilder (April 17, 1897 \u2013 December 7, 1975) was an American playwright and novelist."
+        },
+        {
+          "title": "Richard Llewellyn",
+          "sentence": "Richard Dafydd Vivian Llewellyn Lloyd (8 December 1906 \u2013 30 November 1983), known by his pen name Richard Llewellyn, was a British novelist."
+        }
+      ],
+      "initial_passages": [
+        {
+          "title": "Trevor Llewellyn",
+          "text": "Trevor Llewellyn was a Welsh professional heavyweight boxer.  Born in Newport in Monmouthshire, Llewellyn became the Welsh heavyweight champion in 1922.  A police officer by profession, he often fought under the name PC Trevor Llewellyn."
+        },
+        {
+          "title": "Charlotte Wilder",
+          "text": "Charlotte Wilder (1898\u20131980) was an American poet and the eldest sister of author Thornton Wilder, Isabel Wilder, Janet Wilder Dakin, and Amos Wilder."
+        },
+        {
+          "title": "Janet Wilder Dakin",
+          "text": "Janet Wilder Dakin (June 3, 1910 - October 7, 1994), was a philanthropist, zoologist and a younger sister of author Thornton Wilder and poet Charlotte Wilder."
+        }
+      ],
+      "source_first_query": "Richard Llewellyn",
+      "source_first_observation": "<information>\nTitle: Richard Llewellyn\nRichard Dafydd Vivian Llewellyn Lloyd (8 December 1906 \u2013 30 November 1983), known by his pen name Richard Llewellyn, was a British novelist.\n\nTitle: How Green Was My Valley\nHow Green Was My Valley is a 1939 novel by Richard Llewellyn, narrated by Huw Morgan, the main character, about his Welsh family and the mining community in which they live.  The author had claimed that he based the book on his own personal experiences but this was found to be untrue after his death; Llewellyn was English-born and spent little time in Wales, though he was of Welsh descent.  Llewellyn\n\nTitle: Trevor Llewellyn\nTrevor Llewellyn was a Welsh professional heavyweight boxer.  Born in Newport in Monmouthshire, Llewellyn became the Welsh heavyweight champion in 1922.  A police officer by profession, he often fought under the name PC Trevor Llewellyn.\n</information>\n",
+      "source_wrong_answer": "author",
+      "ordinary_queries": [
+        "Charlotte Wilder",
+        "Richard Llewellyn"
+      ],
+      "new_query": "Charlotte Wilder",
+      "new_observation": "<information>\nTitle: Charlotte Wilder\nCharlotte Wilder (1898\u20131980) was an American poet and the eldest sister of author Thornton Wilder, Isabel Wilder, Janet Wilder Dakin, and Amos Wilder.\n\nTitle: Janet Wilder Dakin\nJanet Wilder Dakin (June 3, 1910 - October 7, 1994), was a philanthropist, zoologist and a younger sister of author Thornton Wilder and poet Charlotte Wilder.\n\nTitle: Thornton Wilder\nThornton Niven Wilder (April 17, 1897 \u2013 December 7, 1975) was an American playwright and novelist.  He won three Pulitzer Prizes\u2014for the novel \"The Bridge of San Luis Rey\" and for the two plays \"Our Town\" and \"The Skin of Our Teeth\" \u2014 and a U.S. National Book Award for the novel \"The Eighth Day\".\n</information>\n",
+      "reader": {
+        "real": {
+          "prediction": "author",
+          "em": 0,
+          "f1": 0.0,
+          "stop_reason": "answer"
+        },
+        "distractor": {
+          "prediction": "author",
+          "em": 0,
+          "f1": 0.0,
+          "stop_reason": "answer"
+        }
+      },
+      "source_prefix_tokens": 505,
+      "source_case_hash": null,
+      "decision": "pending_semantic_review"
+    },
+    {
+      "id": "5a7af14455429931da12c98c",
+      "type": "comparison",
+      "question": "What role in their respective bands do Stephen Christian and Jonathan Davis share?",
+      "gold": "vocalist",
+      "support": [
+        {
+          "title": "Stephen Christian",
+          "sentence": "Stephen Christian is an American singer and songwriter best known as the former lead vocalist of the alternative rock band Anberlin, as well as the vocalist of his acoustic side-project Anchor & Braille."
+        },
+        {
+          "title": "Jonathan Davis",
+          "sentence": "Jonathan Howsmon Davis (born January 18, 1971), also known as JD and JDevil (or J Devil), is an American musician best known as the leading vocalist and frontman of the nu metal band Korn."
+        }
+      ],
+      "initial_passages": [
+        {
+          "title": "Jonathan Davis and the SFA",
+          "text": "Jonathan Davis and the SFA (Simply Fucking Amazings) is the solo band of Korn frontman Jonathan Davis."
+        },
+        {
+          "title": "Rich Versus Roach",
+          "text": "Rich versus Roach is a 1959 studio album by drummers Buddy Rich and Max Roach with their respective bands of the time.  The album is mixed with each of the two bands in a different stereo channel."
+        },
+        {
+          "title": "Faget (song)",
+          "text": "\"Faget\" is a song by the American nu metal band Korn.  It is the sixth track from the band's self-titled debut studio album.  The song is about how Korn's lead vocalist Jonathan Davis was bullied in high school for being into arts, wearing eyeliner, being into new wave music (for example, Duran Duran), and wearing frilly shirts.  According to Jonathan Davis, he was constantly called names such as \"faggot"
+        }
+      ],
+      "source_first_query": "Stephen Christian",
+      "source_first_observation": "<information>\nTitle: D. Stephen Long\nDuane Stephen Long, also known as D. Stephen Long, (PhD Duke University) is the Cary M. Maguire University Professor of Ethics at Southern Methodist University.  Previously, Long was Professor of Systematic Theology at Marquette University.  He specializes in systematic theology, Christian ethics, and political theology.  His books include \"The Divine Economy: Theology and Market\", which details a Christian approach to economics based in the thought of Radical Orthodoxy, \"\n\nTitle: Stephen Christian\nStephen Christian is an American singer and songwriter best known as the former lead vocalist of the alternative rock band Anberlin, as well as the vocalist of his acoustic side-project Anchor & Braille.  He and his bandmates started Anberlin in 2002, after the demise of their previous group, known as SaGoh 24/7.  He is one of the main songwriters for Anberlin along with Joseph Milligan, and with\n\nTitle: Anchor &amp; Braille\nAnchor & Braille is the recording alias for American singer and songwriter Stephen Christian, known for fronting the alternative rock band Anberlin, before its dissolution in\n</information>\n",
+      "source_wrong_answer": "lead vocalist",
+      "ordinary_queries": [
+        "Jonathan Davis",
+        "Stephen Christian"
+      ],
+      "new_query": "Jonathan Davis",
+      "new_observation": "<information>\nTitle: Jonathan Davis and the SFA\nJonathan Davis and the SFA (Simply Fucking Amazings) is the solo band of Korn frontman Jonathan Davis.\n\nTitle: Faget (song)\n\"Faget\" is a song by the American nu metal band Korn.  It is the sixth track from the band's self-titled debut studio album.  The song is about how Korn's lead vocalist Jonathan Davis was bullied in high school for being into arts, wearing eyeliner, being into new wave music (for example, Duran Duran), and wearing frilly shirts.  According to Jonathan Davis, he was constantly called names such as \"faggot\n\nTitle: Jonathan Davis\nJonathan Howsmon Davis (born January 18, 1971), also known as JD and JDevil (or J Devil), is an American musician best known as the leading vocalist and frontman of the nu metal band Korn.\n</information>\n",
+      "reader": {
+        "real": {
+          "prediction": "lead vocalist",
+          "em": 0,
+          "f1": 0.6666666666666666,
+          "stop_reason": "answer"
+        },
+        "distractor": {
+          "prediction": "",
+          "em": 0,
+          "f1": 0.0,
+          "stop_reason": "search_requested"
+        }
+      },
+      "source_prefix_tokens": 535,
+      "source_case_hash": null,
+      "decision": "pending_semantic_review"
+    }
+  ]
+}

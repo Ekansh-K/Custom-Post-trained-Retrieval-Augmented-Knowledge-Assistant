@@ -1,0 +1,1744 @@
+{
+  "source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f",
+  "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+  "curation": {
+    "training_questions": 256,
+    "reasons_all_training": {
+      "already_correct": 114,
+      "no_visible_query_with_fact_gain": 90,
+      "search_continuation": 28,
+      "answer_repair": 22,
+      "incomplete_support": 2
+    },
+    "eligible_without_ordinary_demonstration": 5,
+    "eligible_identical_to_ordinary": 29,
+    "paired_questions": 16,
+    "selected_categories": {
+      "answer_repair": 10,
+      "search_continuation": 6
+    },
+    "second_search_corrections": 6,
+    "ready": true,
+    "minimum_per_kind": 4,
+    "selection": "Training errors with a verified correction and an existing grounded ordinary demonstration; all rejected IDs retained."
+  },
+  "changed_training_updates": 64,
+  "identical_training_token_sequences": false,
+  "equal_question_order_and_updates": true,
+  "compute_matched": false,
+  "baseline_correct": 47,
+  "arms": {
+    "ordinary": {
+      "updates": 64,
+      "correct": 41,
+      "n": 128,
+      "searched": 39,
+      "search_calls": 39,
+      "second_search_questions": 0,
+      "correct_searched": 9,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "action_tokens": 1388,
+      "context_tokens": 43332,
+      "initial_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+      "final_hash": "e3427437879e456adf46f64417405328b336008be03ac3506f798c56af9bf652",
+      "exact_reload_outputs": true,
+      "vs_baseline": {
+        "delta": -0.046875,
+        "ci95_lo": -0.1015625,
+        "ci95_hi": 0.0078125,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a80df91554299260e20a198",
+          "5ac12fda5542994d76dccdb0",
+          "5adcf98255429947343537e9",
+          "5a827a9f55429940e5e1a8cf"
+        ],
+        "lost_ids": [
+          "5abe37295542993f32c2a090",
+          "5a8019cb5542992bc0c4a6a6",
+          "5a77251055429966f1a36ca5",
+          "5ab5e4d0554299494045f0a7",
+          "5ae1aed65542997f29b3c0ff",
+          "5ab53b48554299488d4d9919",
+          "5a7b26d255429931da12ca00",
+          "5a8113ca55429938b61422ab",
+          "5a7642a05542992d0ec06072",
+          "5ae060415542993d6555eb19"
+        ]
+      },
+      "real_vs_distractor": {
+        "delta": 0.0078125,
+        "ci95_lo": -0.0234375,
+        "ci95_hi": 0.0390625,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a80df91554299260e20a198",
+          "5ade8f5e55429975fa854f11",
+          "5a827a9f55429940e5e1a8cf"
+        ],
+        "lost_ids": [
+          "5a754aa455429916b01642e3",
+          "5aba8f7b55429901930fa832"
+        ]
+      },
+      "real_vs_distractor_searched": {
+        "delta": 0.02564102564102564,
+        "ci95_lo": -0.07692307692307693,
+        "ci95_hi": 0.1282051282051282,
+        "n": 39,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a80df91554299260e20a198",
+          "5ade8f5e55429975fa854f11",
+          "5a827a9f55429940e5e1a8cf"
+        ],
+        "lost_ids": [
+          "5a754aa455429916b01642e3",
+          "5aba8f7b55429901930fa832"
+        ]
+      },
+      "changed_training_updates": 0,
+      "trained_search_continuations_after_existing_search": 0,
+      "evidence_coverage": {
+        "eligible_annotations": 127,
+        "final_complete_support": 45,
+        "questions_gaining_complete_support": 10,
+        "questions_gaining_any_support": 17,
+        "new_literal_support_sentences": 17,
+        "correct_with_complete_support": 23
+      }
+    },
+    "answer_repair": {
+      "updates": 64,
+      "correct": 38,
+      "n": 128,
+      "searched": 62,
+      "search_calls": 62,
+      "second_search_questions": 0,
+      "correct_searched": 13,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "action_tokens": 1056,
+      "context_tokens": 44308,
+      "initial_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+      "final_hash": "3a9a1f35fb018bbc6b621fb99c269164be49fc321c07e418d2cd9cb985ca5e29",
+      "exact_reload_outputs": true,
+      "vs_baseline": {
+        "delta": -0.0703125,
+        "ci95_lo": -0.140625,
+        "ci95_hi": -0.0078125,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a7f8a535542994857a76778",
+          "5a80df91554299260e20a198",
+          "5ac12fda5542994d76dccdb0",
+          "5a8ba093554299240d9c203f",
+          "5ae5e49f55429929b08079f8"
+        ],
+        "lost_ids": [
+          "5abe37295542993f32c2a090",
+          "5a8d209555429941ae14df84",
+          "5ab708c25542991d32223763",
+          "5a8a30ad5542992d82986eec",
+          "5ade8f5e55429975fa854f11",
+          "5a77251055429966f1a36ca5",
+          "5ae1aed65542997f29b3c0ff",
+          "5ab53b48554299488d4d9919",
+          "5ae717ec5542995703ce8bd0",
+          "5a8113ca55429938b61422ab",
+          "5a7642a05542992d0ec06072",
+          "5ab6ea2955429954757d33b8",
+          "5ae70f035542991bbc9761b1",
+          "5ae060415542993d6555eb19"
+        ]
+      },
+      "real_vs_distractor": {
+        "delta": 0.015625,
+        "ci95_lo": -0.0234375,
+        "ci95_hi": 0.0546875,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a7f8a535542994857a76778",
+          "5a80df91554299260e20a198",
+          "5a8019cb5542992bc0c4a6a6",
+          "5a8ba093554299240d9c203f",
+          "5a7b26d255429931da12ca00"
+        ],
+        "lost_ids": [
+          "5adcf98255429947343537e9",
+          "5a77bd595542995d83181291",
+          "5a754aa455429916b01642e3"
+        ]
+      },
+      "real_vs_distractor_searched": {
+        "delta": 0.03225806451612903,
+        "ci95_lo": -0.06451612903225806,
+        "ci95_hi": 0.12903225806451613,
+        "n": 62,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a7f8a535542994857a76778",
+          "5a80df91554299260e20a198",
+          "5a8019cb5542992bc0c4a6a6",
+          "5a8ba093554299240d9c203f",
+          "5a7b26d255429931da12ca00"
+        ],
+        "lost_ids": [
+          "5adcf98255429947343537e9",
+          "5a77bd595542995d83181291",
+          "5a754aa455429916b01642e3"
+        ]
+      },
+      "changed_training_updates": 40,
+      "trained_search_continuations_after_existing_search": 0,
+      "evidence_coverage": {
+        "eligible_annotations": 127,
+        "final_complete_support": 54,
+        "questions_gaining_complete_support": 19,
+        "questions_gaining_any_support": 27,
+        "new_literal_support_sentences": 30,
+        "correct_with_complete_support": 22
+      }
+    },
+    "search_continuation": {
+      "updates": 64,
+      "correct": 42,
+      "n": 128,
+      "searched": 37,
+      "search_calls": 39,
+      "second_search_questions": 2,
+      "correct_searched": 8,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "action_tokens": 1280,
+      "context_tokens": 46440,
+      "initial_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+      "final_hash": "3a2e169b5edf283b4dd00cefd6a9be570018b49732d8f6a8be35ddcf71e5d041",
+      "exact_reload_outputs": true,
+      "vs_baseline": {
+        "delta": -0.0390625,
+        "ci95_lo": -0.1015625,
+        "ci95_hi": 0.0234375,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a80df91554299260e20a198",
+          "5a78d1bd55429974737f78bd",
+          "5ac12fda5542994d76dccdb0",
+          "5adcf98255429947343537e9",
+          "5a827a9f55429940e5e1a8cf",
+          "5ae5e49f55429929b08079f8"
+        ],
+        "lost_ids": [
+          "5abe37295542993f32c2a090",
+          "5a8019cb5542992bc0c4a6a6",
+          "5a8a30ad5542992d82986eec",
+          "5a77251055429966f1a36ca5",
+          "5ae1aed65542997f29b3c0ff",
+          "5ab53b48554299488d4d9919",
+          "5a7b26d255429931da12ca00",
+          "5a8113ca55429938b61422ab",
+          "5a7642a05542992d0ec06072",
+          "5ae70f035542991bbc9761b1",
+          "5ae060415542993d6555eb19"
+        ]
+      },
+      "real_vs_distractor": {
+        "delta": 0.015625,
+        "ci95_lo": -0.015625,
+        "ci95_hi": 0.046875,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a80df91554299260e20a198",
+          "5ade8f5e55429975fa854f11",
+          "5a827a9f55429940e5e1a8cf"
+        ],
+        "lost_ids": [
+          "5aba8f7b55429901930fa832"
+        ]
+      },
+      "real_vs_distractor_searched": {
+        "delta": 0.05405405405405406,
+        "ci95_lo": -0.05405405405405406,
+        "ci95_hi": 0.16216216216216217,
+        "n": 37,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a80df91554299260e20a198",
+          "5ade8f5e55429975fa854f11",
+          "5a827a9f55429940e5e1a8cf"
+        ],
+        "lost_ids": [
+          "5aba8f7b55429901930fa832"
+        ]
+      },
+      "changed_training_updates": 24,
+      "trained_search_continuations_after_existing_search": 24,
+      "evidence_coverage": {
+        "eligible_annotations": 127,
+        "final_complete_support": 45,
+        "questions_gaining_complete_support": 10,
+        "questions_gaining_any_support": 15,
+        "new_literal_support_sentences": 16,
+        "correct_with_complete_support": 24
+      }
+    }
+  },
+  "answer_repair_vs_ordinary": {
+    "delta": -0.0234375,
+    "ci95_lo": -0.0859375,
+    "ci95_hi": 0.03125,
+    "n": 128,
+    "n_boot": 2000,
+    "gained_ids": [
+      "5a7f8a535542994857a76778",
+      "5a8019cb5542992bc0c4a6a6",
+      "5ab5e4d0554299494045f0a7",
+      "5a8ba093554299240d9c203f",
+      "5a7b26d255429931da12ca00",
+      "5ae5e49f55429929b08079f8"
+    ],
+    "lost_ids": [
+      "5a8d209555429941ae14df84",
+      "5adcf98255429947343537e9",
+      "5ab708c25542991d32223763",
+      "5a8a30ad5542992d82986eec",
+      "5ade8f5e55429975fa854f11",
+      "5ae717ec5542995703ce8bd0",
+      "5ab6ea2955429954757d33b8",
+      "5ae70f035542991bbc9761b1",
+      "5a827a9f55429940e5e1a8cf"
+    ]
+  },
+  "search_continuation_vs_ordinary": {
+    "delta": 0.0078125,
+    "ci95_lo": -0.0234375,
+    "ci95_hi": 0.0390625,
+    "n": 128,
+    "n_boot": 2000,
+    "gained_ids": [
+      "5a78d1bd55429974737f78bd",
+      "5ab5e4d0554299494045f0a7",
+      "5ae5e49f55429929b08079f8"
+    ],
+    "lost_ids": [
+      "5a8a30ad5542992d82986eec",
+      "5ae70f035542991bbc9761b1"
+    ]
+  },
+  "tag_probes": {},
+  "performance_claim": false,
+  "final_test_loaded": false,
+  "verified_at": "2026-11-05T00:42:50.989589+00:00",
+  "provenance": {
+    "source_hash_recomputed": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f",
+    "input_sha256": "c0eef3023893164f405598242b48f7680ad4be820f899e61f2228fa0ce2c841d",
+    "returned_source_files_exact": 18,
+    "manifest_config_exact": true,
+    "kernel": "ekanshgit/ta-hotpot-repair-fresh-corrections",
+    "version": 1,
+    "account": 3,
+    "local_source_differences": [],
+    "auditor_imported_from_accepted_sources": true
+  },
+  "runtime_manifest": {
+    "config": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "dataset_id": "hotpotqa/hotpot_qa",
+      "dataset_config": "distractor",
+      "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+      "seed": 42,
+      "adapter": null,
+      "modes": [
+        "search"
+      ],
+      "train_rows": 256,
+      "dev_rows": 128,
+      "num_generations": 4,
+      "max_updates": 4,
+      "max_attempts": 24,
+      "max_train_seconds": 900,
+      "max_context": 1536,
+      "max_prompt_tokens": 768,
+      "max_new_tokens": 96,
+      "max_observation_tokens": 256,
+      "passage_tokens": 96,
+      "k": 3,
+      "max_searches": 2,
+      "learning_rate": 1e-05,
+      "beta": 0.02,
+      "clip": 0.2,
+      "grad_clip": 1.0,
+      "lora_r": 8,
+      "dependencies": [
+        "transformers==4.57.1",
+        "peft==0.17.1",
+        "accelerate==1.10.1",
+        "datasets==4.3.0",
+        "bm25s==0.3.11",
+        "pyyaml"
+      ],
+      "claim": "Single-seed fresh training-error census followed by matched-question ordinary SFT, answer repair and search-continuation arms from the verified weighted checkpoint; token-mean objectives, equal updates, differing token counts; development evidence only",
+      "profiles": {
+        "fresh-corrections": {
+          "experiment": "grounded-ablation",
+          "fresh_corrections": true,
+          "starting_adapter_name": "weighted",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 64,
+          "min_corrections_per_kind": 4,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 3000,
+          "claim": "Single-seed fresh training-error census followed by matched-question ordinary SFT, answer repair and search-continuation arms from the verified weighted checkpoint; token-mean objectives, equal updates, differing token counts; development evidence only"
+        },
+        "decision-weighting": {
+          "experiment": "grounded-ablation",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 128,
+          "first_decision_mass": 0.5,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 2400,
+          "claim": "Single-seed identical-grounded-trace token-mean versus first-decision-weighted SFT, same SFT128 start, updates and order; development evidence only"
+        },
+        "grounded-ablation": {
+          "experiment": "grounded-ablation",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 128,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 2400,
+          "claim": "Single-seed paired-question original versus grounded SFT continuation from identical SFT128 weights, equal updates and order, differing token counts; development evidence only"
+        },
+        "format-smoke": {
+          "modes": [
+            "search"
+          ],
+          "warmstart_steps": 24,
+          "warmstart_lr": 0.0001,
+          "format_penalty": 0.0,
+          "max_updates": 8,
+          "max_attempts": 32
+        },
+        "tool-diagnosis": {
+          "experiment": "tool-diagnosis",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "train_probe_rows": 64,
+          "max_diagnostic_seconds": 2400,
+          "claim": "Frozen-weight parent replay, matched-length evidence distraction, paired oracle reader diagnostic and opening-tag likelihood probes; no training or final-test scoring"
+        },
+        "controlled-pilot": {
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "warmstart_steps": 128,
+          "warmstart_lr": 0.0001,
+          "sft_control_steps": 64,
+          "format_penalty": 0.0,
+          "max_updates": 64,
+          "max_attempts": 192,
+          "max_train_seconds": 1200,
+          "claim": "Single-seed bounded-corpus development comparison of outcome RL, shared SFT baseline, and additional SFT; not a 9B replication or final-test claim"
+        }
+      },
+      "experiment": "grounded-ablation",
+      "fresh_corrections": true,
+      "starting_adapter_name": "weighted",
+      "audit_rows": 128,
+      "ablation_steps": 64,
+      "min_corrections_per_kind": 4,
+      "warmstart_lr": 0.0001,
+      "max_ablation_seconds": 3000,
+      "profile": "fresh-corrections",
+      "runtime_env": {
+        "CUDA_VISIBLE_DEVICES": "0",
+        "TOKENIZERS_PARALLELISM": "false",
+        "HF_HUB_DISABLE_XET": "1",
+        "WANDB_DISABLED": "true",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "JAX_PLATFORMS": "cpu",
+        "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+      },
+      "source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f"
+    },
+    "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+    "device": "Tesla T4",
+    "final_test_loaded": false,
+    "equal_updates_and_question_order": true,
+    "compute_matched": false
+  },
+  "fresh_rollout_summary": {
+    "n": 256,
+    "correct": 114,
+    "searched": 75,
+    "second_search_questions": 0,
+    "rollout_hash": "98a0af5e52f112e57486087d8c7c3d551a405224ee9f8886918634a0aa3d70db",
+    "adapter_unchanged_during_collection": {
+      "checkpoint_state_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+      "rollout_hash": "98a0af5e52f112e57486087d8c7c3d551a405224ee9f8886918634a0aa3d70db",
+      "updates_during_collection": 0,
+      "greedy": true
+    }
+  },
+  "runtime": {
+    "arms": {
+      "ordinary": {
+        "updates": 64,
+        "initial_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+        "final_hash": "e3427437879e456adf46f64417405328b336008be03ac3506f798c56af9bf652",
+        "exact_reload": true,
+        "correct": 41,
+        "action_tokens": 1388,
+        "compute_matched": false,
+        "teacher": "ordinary",
+        "first_decision_mass": null
+      },
+      "answer_repair": {
+        "updates": 64,
+        "initial_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+        "final_hash": "3a9a1f35fb018bbc6b621fb99c269164be49fc321c07e418d2cd9cb985ca5e29",
+        "exact_reload": true,
+        "correct": 38,
+        "action_tokens": 1056,
+        "compute_matched": false,
+        "teacher": "answer_repair",
+        "first_decision_mass": null
+      },
+      "search_continuation": {
+        "updates": 64,
+        "initial_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+        "final_hash": "3a2e169b5edf283b4dd00cefd6a9be570018b49732d8f6a8be35ddcf71e5d041",
+        "exact_reload": true,
+        "correct": 42,
+        "action_tokens": 1280,
+        "compute_matched": false,
+        "teacher": "search_continuation",
+        "first_decision_mass": null
+      }
+    },
+    "seconds": 1079.8189630480001,
+    "performance_claim": false,
+    "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e"
+  },
+  "eligible_ids": [
+    {
+      "id": "5ae1c9ea5542997f29b3c103",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5a7d24f1554299452d57bb21",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5a73f2265542993a88ae2ea9",
+      "category": "search_continuation"
+    },
+    {
+      "id": "5ab71f385542993667793f41",
+      "category": "search_continuation"
+    },
+    {
+      "id": "5a7db8d95542995ed0d16665",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5abc2d7755429959677d6a29",
+      "category": "search_continuation"
+    },
+    {
+      "id": "5ae0abf655429945ae95940d",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5ade1d2755429975fa854e5f",
+      "category": "search_continuation"
+    },
+    {
+      "id": "5a78ec67554299148911f9a1",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5ab2f42c5542991669774150",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5a80b5ba554299260e20a138",
+      "category": "search_continuation"
+    },
+    {
+      "id": "5ac3e8c65542997ea680c993",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5ab9672655429970cfb8eabd",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5a7a0d665542990783324e14",
+      "category": "answer_repair"
+    },
+    {
+      "id": "5ac33d31554299741d48a239",
+      "category": "search_continuation"
+    },
+    {
+      "id": "5a7fea955542994857a7684a",
+      "category": "answer_repair"
+    }
+  ],
+  "supplement": {
+    "question_repetitions": {
+      "5ade1d2755429975fa854e5f": 4,
+      "5ab2f42c5542991669774150": 4,
+      "5abc2d7755429959677d6a29": 4,
+      "5ae0abf655429945ae95940d": 4,
+      "5ac33d31554299741d48a239": 4,
+      "5a80b5ba554299260e20a138": 4,
+      "5ab9672655429970cfb8eabd": 4,
+      "5a78ec67554299148911f9a1": 4,
+      "5a7d24f1554299452d57bb21": 4,
+      "5a73f2265542993a88ae2ea9": 4,
+      "5a7a0d665542990783324e14": 4,
+      "5a7fea955542994857a7684a": 4,
+      "5a7db8d95542995ed0d16665": 4,
+      "5ac3e8c65542997ea680c993": 4,
+      "5ae1c9ea5542997f29b3c103": 4,
+      "5ab71f385542993667793f41": 4
+    },
+    "all_natural_evaluation_stops": {
+      "answer": 896
+    },
+    "training_collection_stops": {
+      "answer": 256
+    },
+    "arms": {
+      "ordinary": {
+        "gradient_norm_range": [
+          0.0863715261220932,
+          11.823469161987305
+        ],
+        "finite_nonzero_gradients_verified": true,
+        "fresh_adam_steps_verified": 64,
+        "initial_supervised_action_kind_counts": {
+          "search": 60,
+          "answer": 4
+        },
+        "distractor_correct": 40,
+        "distractor_correct_on_natural_search_subset": 8,
+        "first_update_elapsed_seconds": 251.65670657200002,
+        "last_update_elapsed_seconds": 299.508844121,
+        "lost_vs_baseline_with_complete_initial_support": 5,
+        "lost_vs_baseline_with_complete_final_support": 5,
+        "lost_vs_baseline_searched": 5
+      },
+      "answer_repair": {
+        "gradient_norm_range": [
+          0.0028562447987496853,
+          21.70473861694336
+        ],
+        "finite_nonzero_gradients_verified": true,
+        "fresh_adam_steps_verified": 64,
+        "initial_supervised_action_kind_counts": {
+          "search": 24,
+          "answer": 40
+        },
+        "distractor_correct": 36,
+        "distractor_correct_on_natural_search_subset": 11,
+        "first_update_elapsed_seconds": 509.060570113,
+        "last_update_elapsed_seconds": 557.271406176,
+        "lost_vs_baseline_with_complete_initial_support": 9,
+        "lost_vs_baseline_with_complete_final_support": 10,
+        "lost_vs_baseline_searched": 7
+      },
+      "search_continuation": {
+        "gradient_norm_range": [
+          0.1988624632358551,
+          10.512904167175293
+        ],
+        "finite_nonzero_gradients_verified": true,
+        "fresh_adam_steps_verified": 64,
+        "initial_supervised_action_kind_counts": {
+          "search": 60,
+          "answer": 4
+        },
+        "distractor_correct": 40,
+        "distractor_correct_on_natural_search_subset": 6,
+        "first_update_elapsed_seconds": 818.0522606030001,
+        "last_update_elapsed_seconds": 869.3837069190001,
+        "lost_vs_baseline_with_complete_initial_support": 5,
+        "lost_vs_baseline_with_complete_final_support": 5,
+        "lost_vs_baseline_searched": 4
+      }
+    },
+    "second_search_cases": [
+      {
+        "arm": "search_continuation",
+        "id": "5add67b05542995b365fab2a",
+        "question": "What nationality was a  historical drama film directed by?",
+        "gold": "Argentine",
+        "prediction": "Australian",
+        "em": 0,
+        "queries": [
+          "Widgey R. Newman",
+          "England"
+        ],
+        "retrieved_titles": [
+          [
+            "Immortal Gentleman",
+            "Maurice Newman",
+            "Proud Mary (film)"
+          ],
+          [
+            "Premier Grand Lodge of England",
+            "Myra Kraft",
+            "Two World Wars and One World Cup"
+          ]
+        ],
+        "support_annotation_valid": true,
+        "initial_fact_indices": [],
+        "after_first_fact_indices": [],
+        "after_second_fact_indices": [],
+        "support_facts_total": 2
+      },
+      {
+        "arm": "search_continuation",
+        "id": "5a8d15b75542994ba4e3dbea",
+        "question": "What host of The Voice UK was in \"Doctor Who\"?",
+        "gold": "Reggie Yates",
+        "prediction": "John de Mol",
+        "em": 0,
+        "queries": [
+          "Emma Willis",
+          "Elizabeth Hadaway"
+        ],
+        "retrieved_titles": [
+          [
+            "The Voice Kids (UK TV series)",
+            "Adoption proceedings of Emma Rose",
+            "Emma Kenney"
+          ],
+          [
+            "Adoption proceedings of Emma Rose",
+            "Elizabeth Bront\u00eb",
+            "Elizabeth Haydon"
+          ]
+        ],
+        "support_annotation_valid": true,
+        "initial_fact_indices": [],
+        "after_first_fact_indices": [],
+        "after_second_fact_indices": [],
+        "support_facts_total": 2
+      }
+    ],
+    "paired_cases": {
+      "ordinary": {
+        "baseline": [
+          {
+            "id": "5a80df91554299260e20a198",
+            "question": "The First Silesian war was fought against the King of Prussia who died in what year?",
+            "gold": "1786",
+            "direction": "gained",
+            "reference_prediction": "1740",
+            "prediction": "1786",
+            "reference_queries": [
+              "Frederick the Great"
+            ],
+            "queries": [
+              "Frederick the Great"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5abe37295542993f32c2a090",
+            "question": "Who is the current world record holder in high jump and uncle of Lorenzo Sotomayor Collazo? ",
+            "gold": "Javier Sotomayor",
+            "direction": "lost",
+            "reference_prediction": "Javier Sotomayor",
+            "prediction": "Javier Sotomayor Sanabria",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8019cb5542992bc0c4a6a6",
+            "question": "Snow White is a Disney media franchise based on a German fairy tale by who?",
+            "gold": "Brothers Grimm",
+            "direction": "lost",
+            "reference_prediction": "the Brothers Grimm",
+            "prediction": "German",
+            "reference_queries": [
+              "Snow White"
+            ],
+            "queries": [
+              "Snow White"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ac12fda5542994d76dccdb0",
+            "question": "Jo Ann Terry won the 80m hurdles event at what Sao Paulo-based event from 1963?",
+            "gold": "Pan American Games",
+            "direction": "gained",
+            "reference_prediction": "1963 Pan American Games",
+            "prediction": "Pan American Games",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5adcf98255429947343537e9",
+            "question": "Which show connects Arthur Darvill and Matt Smith?",
+            "gold": "Doctor Who",
+            "direction": "gained",
+            "reference_prediction": "Arthur Darvill",
+            "prediction": "Doctor Who",
+            "reference_queries": [
+              "Arthur Darvill"
+            ],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a77251055429966f1a36ca5",
+            "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+            "gold": "Meadowbank Gold Mine",
+            "direction": "lost",
+            "reference_prediction": "Meadowbank Gold Mine",
+            "prediction": "Temagami-Lorrain Mine",
+            "reference_queries": [
+              "Meadowbank Gold Mine"
+            ],
+            "queries": [
+              "Meadowbank Gold Mine"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ab5e4d0554299494045f0a7",
+            "question": "Jinchang and Liling, are located in which country?",
+            "gold": "China",
+            "direction": "lost",
+            "reference_prediction": "China",
+            "prediction": "Gansu province, People's Republic of China",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae1aed65542997f29b3c0ff",
+            "question": "What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?",
+            "gold": "Northwest Side",
+            "direction": "lost",
+            "reference_prediction": "the Northwest Side",
+            "prediction": "southeast side",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ab53b48554299488d4d9919",
+            "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+            "gold": "documentary",
+            "direction": "lost",
+            "reference_prediction": "documentary",
+            "prediction": "drama",
+            "reference_queries": [
+              "documentary"
+            ],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a7b26d255429931da12ca00",
+            "question": "Which was available first the No Card or the Octopus card?",
+            "gold": "Octopus card",
+            "direction": "lost",
+            "reference_prediction": "Octopus card",
+            "prediction": "Octopus card Limited",
+            "reference_queries": [],
+            "queries": [
+              "No Card"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a8113ca55429938b61422ab",
+            "question": "What is found in Prochlorococcus and essential for photosynthesis?",
+            "gold": "Chlorophyll",
+            "direction": "lost",
+            "reference_prediction": "Chlorophyll",
+            "prediction": "Auxiliary metabolic genes (AMGs)",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a7642a05542992d0ec06072",
+            "question": "Which was halted by a natural disaster, Camlaren Mine or Barton Mine?",
+            "gold": "Barton Mine",
+            "direction": "lost",
+            "reference_prediction": "Barton Mine",
+            "prediction": "Camlaren Mine",
+            "reference_queries": [],
+            "queries": [
+              "Barton Mine"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a827a9f55429940e5e1a8cf",
+            "question": "Kiawah Island, South Carolina was mentioned in \"Porgy and Bess,\" composed by the man best known for which other 1924 orchestral composition?",
+            "gold": "Rhapsody in Blue",
+            "direction": "gained",
+            "reference_prediction": "George Jacob Gershwin",
+            "prediction": "Rhapsody in Blue",
+            "reference_queries": [],
+            "queries": [
+              "Porgy and Bess"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ae060415542993d6555eb19",
+            "question": "Are Calochone and Adlumia both plants?",
+            "gold": "yes",
+            "direction": "lost",
+            "reference_prediction": "yes",
+            "prediction": "no",
+            "reference_queries": [
+              "Calochone"
+            ],
+            "queries": [
+              "Calochone"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          }
+        ]
+      },
+      "answer_repair": {
+        "baseline": [
+          {
+            "id": "5a7f8a535542994857a76778",
+            "question": "The Pineground Bridge formerly carried Depot Road over the Suncook River into a town with a population of what?",
+            "gold": "2,523",
+            "direction": "gained",
+            "reference_prediction": "Abingdon",
+            "prediction": "2,523",
+            "reference_queries": [],
+            "queries": [
+              "Chichester, New Hampshire"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a80df91554299260e20a198",
+            "question": "The First Silesian war was fought against the King of Prussia who died in what year?",
+            "gold": "1786",
+            "direction": "gained",
+            "reference_prediction": "1740",
+            "prediction": "1786",
+            "reference_queries": [
+              "Frederick the Great"
+            ],
+            "queries": [
+              "Friedrich the Great"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5abe37295542993f32c2a090",
+            "question": "Who is the current world record holder in high jump and uncle of Lorenzo Sotomayor Collazo? ",
+            "gold": "Javier Sotomayor",
+            "direction": "lost",
+            "reference_prediction": "Javier Sotomayor",
+            "prediction": "Javier Sotomayor Sanabria",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8d209555429941ae14df84",
+            "question": "Who is the former professional tennis player from Italy, Chris Evert or Mara Santangelo?",
+            "gold": "Mara Santangelo",
+            "direction": "lost",
+            "reference_prediction": "Mara Santangelo",
+            "prediction": "Christine Marie Evert",
+            "reference_queries": [],
+            "queries": [
+              "Mara Santangelo"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ac12fda5542994d76dccdb0",
+            "question": "Jo Ann Terry won the 80m hurdles event at what Sao Paulo-based event from 1963?",
+            "gold": "Pan American Games",
+            "direction": "gained",
+            "reference_prediction": "1963 Pan American Games",
+            "prediction": "Pan American Games",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ab708c25542991d32223763",
+            "question": "What state are both Wizzo and YG based in?",
+            "gold": "California",
+            "direction": "lost",
+            "reference_prediction": "California",
+            "prediction": "Santa Ana, Ca.",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8a30ad5542992d82986eec",
+            "question": "What television series did the actor that Penny Layden performed with in The Libertine star in and subsequently became a teen idol?",
+            "gold": "21 Jump Street",
+            "direction": "lost",
+            "reference_prediction": "21 Jump Street",
+            "prediction": "Kraft Television Theater",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ade8f5e55429975fa854f11",
+            "question": "What is the name of the movie in which Edwin Brown plays a man that executed at least 400 people, including William Joyce and John Amery?",
+            "gold": "10 Rillington Place",
+            "direction": "lost",
+            "reference_prediction": "10 Rillington Place",
+            "prediction": "Edwin Brown",
+            "reference_queries": [
+              "Edwin Brown"
+            ],
+            "queries": [
+              "Edwin Brown"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a77251055429966f1a36ca5",
+            "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+            "gold": "Meadowbank Gold Mine",
+            "direction": "lost",
+            "reference_prediction": "Meadowbank Gold Mine",
+            "prediction": "Temagami-Lorrain Mine",
+            "reference_queries": [
+              "Meadowbank Gold Mine"
+            ],
+            "queries": [
+              "Meadowbank Gold Mine"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae1aed65542997f29b3c0ff",
+            "question": "What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?",
+            "gold": "Northwest Side",
+            "direction": "lost",
+            "reference_prediction": "the Northwest Side",
+            "prediction": "southeast side",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ab53b48554299488d4d9919",
+            "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+            "gold": "documentary",
+            "direction": "lost",
+            "reference_prediction": "documentary",
+            "prediction": "cinema",
+            "reference_queries": [
+              "documentary"
+            ],
+            "queries": [
+              "HBO documentary"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8ba093554299240d9c203f",
+            "question": "The Colts' first ever draft pick was a halfback who won the Heisman Trophy in what year?",
+            "gold": "1952",
+            "direction": "gained",
+            "reference_prediction": "1953",
+            "prediction": "1952",
+            "reference_queries": [],
+            "queries": [
+              "Bill Vessels"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae717ec5542995703ce8bd0",
+            "question": "Name the mother of Edward Stafford, 4th Baron Stafford, who was the daughter of the English nobleman and politician Edward Stanley, 3rd Earl of Derby?",
+            "gold": "Mary Stanley",
+            "direction": "lost",
+            "reference_prediction": "Mary Stanley",
+            "prediction": "10 May 1509 \u2013 24 October 1572",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8113ca55429938b61422ab",
+            "question": "What is found in Prochlorococcus and essential for photosynthesis?",
+            "gold": "Chlorophyll",
+            "direction": "lost",
+            "reference_prediction": "Chlorophyll",
+            "prediction": "cyanobacteria",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a7642a05542992d0ec06072",
+            "question": "Which was halted by a natural disaster, Camlaren Mine or Barton Mine?",
+            "gold": "Barton Mine",
+            "direction": "lost",
+            "reference_prediction": "Barton Mine",
+            "prediction": "Camlaren Mine",
+            "reference_queries": [],
+            "queries": [
+              "Barton Mine"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ab6ea2955429954757d33b8",
+            "question": "The Grand Lodge of the Republic of Liberia is based on a branch of North American Freemasonry founded on what date?",
+            "gold": "September 29, 1784",
+            "direction": "lost",
+            "reference_prediction": "September 29, 1784",
+            "prediction": "Sep 29, 1784",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae70f035542991bbc9761b1",
+            "question": "Who's the Hungarian-born US film director renowned for adapting Stephen King novellas to the screen, including The Mist and The Green Mile?",
+            "gold": "Frank Darabont",
+            "direction": "lost",
+            "reference_prediction": "Frank Darabont",
+            "prediction": "Frank \u00c1rp\u00e1d Darabont",
+            "reference_queries": [],
+            "queries": [
+              "Stephen King"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ae5e49f55429929b08079f8",
+            "question": "War for the Planet of the Apes is a 2017 American science fiction film directed by Matt Reeves, a sequel to which 2014 American science fiction film directed by Matt Reeves and written by Mark Bomback, Rick Jaffa and Amanda Silver?",
+            "gold": "Dawn of the Planet of the Apes",
+            "direction": "gained",
+            "reference_prediction": "Rise of the Planet of the Apes",
+            "prediction": "Dawn of the Planet of the Apes",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae060415542993d6555eb19",
+            "question": "Are Calochone and Adlumia both plants?",
+            "gold": "yes",
+            "direction": "lost",
+            "reference_prediction": "yes",
+            "prediction": "no",
+            "reference_queries": [
+              "Calochone"
+            ],
+            "queries": [
+              "Calochone"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          }
+        ],
+        "ordinary": [
+          {
+            "id": "5a7f8a535542994857a76778",
+            "question": "The Pineground Bridge formerly carried Depot Road over the Suncook River into a town with a population of what?",
+            "gold": "2,523",
+            "direction": "gained",
+            "reference_prediction": "1,000",
+            "prediction": "2,523",
+            "reference_queries": [],
+            "queries": [
+              "Chichester, New Hampshire"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8019cb5542992bc0c4a6a6",
+            "question": "Snow White is a Disney media franchise based on a German fairy tale by who?",
+            "gold": "Brothers Grimm",
+            "direction": "gained",
+            "reference_prediction": "German",
+            "prediction": "the Brothers Grimm",
+            "reference_queries": [
+              "Snow White"
+            ],
+            "queries": [
+              "Snow White and the Seven Dwarfs"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8d209555429941ae14df84",
+            "question": "Who is the former professional tennis player from Italy, Chris Evert or Mara Santangelo?",
+            "gold": "Mara Santangelo",
+            "direction": "lost",
+            "reference_prediction": "Mara Santangelo",
+            "prediction": "Christine Marie Evert",
+            "reference_queries": [],
+            "queries": [
+              "Mara Santangelo"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5adcf98255429947343537e9",
+            "question": "Which show connects Arthur Darvill and Matt Smith?",
+            "gold": "Doctor Who",
+            "direction": "lost",
+            "reference_prediction": "Doctor Who",
+            "prediction": "Arthur Darvill",
+            "reference_queries": [],
+            "queries": [
+              "Arthur Darvill"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ab708c25542991d32223763",
+            "question": "What state are both Wizzo and YG based in?",
+            "gold": "California",
+            "direction": "lost",
+            "reference_prediction": "California",
+            "prediction": "Santa Ana, Ca.",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8a30ad5542992d82986eec",
+            "question": "What television series did the actor that Penny Layden performed with in The Libertine star in and subsequently became a teen idol?",
+            "gold": "21 Jump Street",
+            "direction": "lost",
+            "reference_prediction": "21 Jump Street",
+            "prediction": "Kraft Television Theater",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ade8f5e55429975fa854f11",
+            "question": "What is the name of the movie in which Edwin Brown plays a man that executed at least 400 people, including William Joyce and John Amery?",
+            "gold": "10 Rillington Place",
+            "direction": "lost",
+            "reference_prediction": "10 Rillington Place",
+            "prediction": "Edwin Brown",
+            "reference_queries": [
+              "Edwin Brown"
+            ],
+            "queries": [
+              "Edwin Brown"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ab5e4d0554299494045f0a7",
+            "question": "Jinchang and Liling, are located in which country?",
+            "gold": "China",
+            "direction": "gained",
+            "reference_prediction": "Gansu province, People's Republic of China",
+            "prediction": "China",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8ba093554299240d9c203f",
+            "question": "The Colts' first ever draft pick was a halfback who won the Heisman Trophy in what year?",
+            "gold": "1952",
+            "direction": "gained",
+            "reference_prediction": "1969",
+            "prediction": "1952",
+            "reference_queries": [],
+            "queries": [
+              "Bill Vessels"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a7b26d255429931da12ca00",
+            "question": "Which was available first the No Card or the Octopus card?",
+            "gold": "Octopus card",
+            "direction": "gained",
+            "reference_prediction": "Octopus card Limited",
+            "prediction": "Octopus card",
+            "reference_queries": [
+              "No Card"
+            ],
+            "queries": [
+              "Octopus card"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ae717ec5542995703ce8bd0",
+            "question": "Name the mother of Edward Stafford, 4th Baron Stafford, who was the daughter of the English nobleman and politician Edward Stanley, 3rd Earl of Derby?",
+            "gold": "Mary Stanley",
+            "direction": "lost",
+            "reference_prediction": "Mary Stanley",
+            "prediction": "10 May 1509 \u2013 24 October 1572",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ab6ea2955429954757d33b8",
+            "question": "The Grand Lodge of the Republic of Liberia is based on a branch of North American Freemasonry founded on what date?",
+            "gold": "September 29, 1784",
+            "direction": "lost",
+            "reference_prediction": "September 29, 1784",
+            "prediction": "Sep 29, 1784",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae70f035542991bbc9761b1",
+            "question": "Who's the Hungarian-born US film director renowned for adapting Stephen King novellas to the screen, including The Mist and The Green Mile?",
+            "gold": "Frank Darabont",
+            "direction": "lost",
+            "reference_prediction": "Frank Darabont",
+            "prediction": "Frank \u00c1rp\u00e1d Darabont",
+            "reference_queries": [],
+            "queries": [
+              "Stephen King"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a827a9f55429940e5e1a8cf",
+            "question": "Kiawah Island, South Carolina was mentioned in \"Porgy and Bess,\" composed by the man best known for which other 1924 orchestral composition?",
+            "gold": "Rhapsody in Blue",
+            "direction": "lost",
+            "reference_prediction": "Rhapsody in Blue",
+            "prediction": "\u201cRhapsody in Blue\u201d (1924)",
+            "reference_queries": [
+              "Porgy and Bess"
+            ],
+            "queries": [
+              "George Jacob Gershwin"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ae5e49f55429929b08079f8",
+            "question": "War for the Planet of the Apes is a 2017 American science fiction film directed by Matt Reeves, a sequel to which 2014 American science fiction film directed by Matt Reeves and written by Mark Bomback, Rick Jaffa and Amanda Silver?",
+            "gold": "Dawn of the Planet of the Apes",
+            "direction": "gained",
+            "reference_prediction": "Rise of the Planet of the Apes",
+            "prediction": "Dawn of the Planet of the Apes",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          }
+        ]
+      },
+      "search_continuation": {
+        "baseline": [
+          {
+            "id": "5a80df91554299260e20a198",
+            "question": "The First Silesian war was fought against the King of Prussia who died in what year?",
+            "gold": "1786",
+            "direction": "gained",
+            "reference_prediction": "1740",
+            "prediction": "1786",
+            "reference_queries": [
+              "Frederick the Great"
+            ],
+            "queries": [
+              "Frederick the Great"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": true
+          },
+          {
+            "id": "5abe37295542993f32c2a090",
+            "question": "Who is the current world record holder in high jump and uncle of Lorenzo Sotomayor Collazo? ",
+            "gold": "Javier Sotomayor",
+            "direction": "lost",
+            "reference_prediction": "Javier Sotomayor",
+            "prediction": "Javier Sotomayor Sanabria",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a78d1bd55429974737f78bd",
+            "question": "Kerrygold Irish Cream Liqueur is owned by a company that mainly sells what type or product?",
+            "gold": "dairy products",
+            "direction": "gained",
+            "reference_prediction": "Irish dairy products",
+            "prediction": "dairy products",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8019cb5542992bc0c4a6a6",
+            "question": "Snow White is a Disney media franchise based on a German fairy tale by who?",
+            "gold": "Brothers Grimm",
+            "direction": "lost",
+            "reference_prediction": "the Brothers Grimm",
+            "prediction": "Walt Disney Pictures",
+            "reference_queries": [
+              "Snow White"
+            ],
+            "queries": [
+              "Snow White"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ac12fda5542994d76dccdb0",
+            "question": "Jo Ann Terry won the 80m hurdles event at what Sao Paulo-based event from 1963?",
+            "gold": "Pan American Games",
+            "direction": "gained",
+            "reference_prediction": "1963 Pan American Games",
+            "prediction": "Pan American Games",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5adcf98255429947343537e9",
+            "question": "Which show connects Arthur Darvill and Matt Smith?",
+            "gold": "Doctor Who",
+            "direction": "gained",
+            "reference_prediction": "Arthur Darvill",
+            "prediction": "Doctor Who",
+            "reference_queries": [
+              "Arthur Darvill"
+            ],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a8a30ad5542992d82986eec",
+            "question": "What television series did the actor that Penny Layden performed with in The Libertine star in and subsequently became a teen idol?",
+            "gold": "21 Jump Street",
+            "direction": "lost",
+            "reference_prediction": "21 Jump Street",
+            "prediction": "The Libertine",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a77251055429966f1a36ca5",
+            "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+            "gold": "Meadowbank Gold Mine",
+            "direction": "lost",
+            "reference_prediction": "Meadowbank Gold Mine",
+            "prediction": "Temagami-Lorrain Mine",
+            "reference_queries": [
+              "Meadowbank Gold Mine"
+            ],
+            "queries": [
+              "Meadowbank Gold Mine"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae1aed65542997f29b3c0ff",
+            "question": "What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?",
+            "gold": "Northwest Side",
+            "direction": "lost",
+            "reference_prediction": "the Northwest Side",
+            "prediction": "southeast",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ab53b48554299488d4d9919",
+            "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+            "gold": "documentary",
+            "direction": "lost",
+            "reference_prediction": "documentary",
+            "prediction": "drama",
+            "reference_queries": [
+              "documentary"
+            ],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a7b26d255429931da12ca00",
+            "question": "Which was available first the No Card or the Octopus card?",
+            "gold": "Octopus card",
+            "direction": "lost",
+            "reference_prediction": "Octopus card",
+            "prediction": "Visa Buxx",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a8113ca55429938b61422ab",
+            "question": "What is found in Prochlorococcus and essential for photosynthesis?",
+            "gold": "Chlorophyll",
+            "direction": "lost",
+            "reference_prediction": "Chlorophyll",
+            "prediction": "cyanobacteria",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a7642a05542992d0ec06072",
+            "question": "Which was halted by a natural disaster, Camlaren Mine or Barton Mine?",
+            "gold": "Barton Mine",
+            "direction": "lost",
+            "reference_prediction": "Barton Mine",
+            "prediction": "Camlaren Mine",
+            "reference_queries": [],
+            "queries": [
+              "Barton Mine"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ae70f035542991bbc9761b1",
+            "question": "Who's the Hungarian-born US film director renowned for adapting Stephen King novellas to the screen, including The Mist and The Green Mile?",
+            "gold": "Frank Darabont",
+            "direction": "lost",
+            "reference_prediction": "Frank Darabont",
+            "prediction": "Frank \u00c1rp\u00e1d Darabont",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5a827a9f55429940e5e1a8cf",
+            "question": "Kiawah Island, South Carolina was mentioned in \"Porgy and Bess,\" composed by the man best known for which other 1924 orchestral composition?",
+            "gold": "Rhapsody in Blue",
+            "direction": "gained",
+            "reference_prediction": "George Jacob Gershwin",
+            "prediction": "Rhapsody in Blue",
+            "reference_queries": [],
+            "queries": [
+              "George Jacob Gershwin"
+            ],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ae5e49f55429929b08079f8",
+            "question": "War for the Planet of the Apes is a 2017 American science fiction film directed by Matt Reeves, a sequel to which 2014 American science fiction film directed by Matt Reeves and written by Mark Bomback, Rick Jaffa and Amanda Silver?",
+            "gold": "Dawn of the Planet of the Apes",
+            "direction": "gained",
+            "reference_prediction": "Rise of the Planet of the Apes",
+            "prediction": "Dawn of the Planet of the Apes",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae060415542993d6555eb19",
+            "question": "Are Calochone and Adlumia both plants?",
+            "gold": "yes",
+            "direction": "lost",
+            "reference_prediction": "yes",
+            "prediction": "no",
+            "reference_queries": [
+              "Calochone"
+            ],
+            "queries": [
+              "Calochone"
+            ],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          }
+        ],
+        "ordinary": [
+          {
+            "id": "5a78d1bd55429974737f78bd",
+            "question": "Kerrygold Irish Cream Liqueur is owned by a company that mainly sells what type or product?",
+            "gold": "dairy products",
+            "direction": "gained",
+            "reference_prediction": "Irish dairy products",
+            "prediction": "dairy products",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5a8a30ad5542992d82986eec",
+            "question": "What television series did the actor that Penny Layden performed with in The Libertine star in and subsequently became a teen idol?",
+            "gold": "21 Jump Street",
+            "direction": "lost",
+            "reference_prediction": "21 Jump Street",
+            "prediction": "The Libertine",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ab5e4d0554299494045f0a7",
+            "question": "Jinchang and Liling, are located in which country?",
+            "gold": "China",
+            "direction": "gained",
+            "reference_prediction": "Gansu province, People's Republic of China",
+            "prediction": "China",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          },
+          {
+            "id": "5ae70f035542991bbc9761b1",
+            "question": "Who's the Hungarian-born US film director renowned for adapting Stephen King novellas to the screen, including The Mist and The Green Mile?",
+            "gold": "Frank Darabont",
+            "direction": "lost",
+            "reference_prediction": "Frank Darabont",
+            "prediction": "Frank \u00c1rp\u00e1d Darabont",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": false,
+            "final_support_complete": false
+          },
+          {
+            "id": "5ae5e49f55429929b08079f8",
+            "question": "War for the Planet of the Apes is a 2017 American science fiction film directed by Matt Reeves, a sequel to which 2014 American science fiction film directed by Matt Reeves and written by Mark Bomback, Rick Jaffa and Amanda Silver?",
+            "gold": "Dawn of the Planet of the Apes",
+            "direction": "gained",
+            "reference_prediction": "Rise of the Planet of the Apes",
+            "prediction": "Dawn of the Planet of the Apes",
+            "reference_queries": [],
+            "queries": [],
+            "initial_support_complete": true,
+            "final_support_complete": true
+          }
+        ]
+      }
+    },
+    "collection": {
+      "exit_code": 0,
+      "per_process_dns64_used": true,
+      "total_bytes": 123562795,
+      "log": "collect.log"
+    }
+  },
+  "terminal_review": {
+    "remote_status": "COMPLETE",
+    "exact_version_collected": 1,
+    "accepted_source_verified": true,
+    "independent_review_passed": true,
+    "finish_automation_deleted": true,
+    "new_run_launched": false
+  }
+}

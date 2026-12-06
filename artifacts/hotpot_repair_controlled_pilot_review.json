@@ -1,0 +1,374 @@
+{
+  "source_hash": "27b885afc48c7b714c31a892db761867dd07d3e6ade0b86b86c54e7144246d3b",
+  "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+  "modes": {
+    "search": {
+      "updates": 62,
+      "attempts": 192,
+      "updates_with_mixed_em": 62,
+      "format_only_updates": 0,
+      "generated_training_tokens": 10453,
+      "total_search_calls": 193,
+      "correct_search_episodes": 42,
+      "correct_trained_search_episodes": 25,
+      "trained_search_calls": 65,
+      "search_learning_exercised": true,
+      "baseline_em": 0.3515625,
+      "after_em": 0.34375,
+      "paired_em": {
+        "delta": -0.0078125,
+        "ci95_lo": -0.0234375,
+        "ci95_hi": 0.0,
+        "n": 128,
+        "n_boot": 2000
+      },
+      "same_reload_outputs": true,
+      "reported_exact_tensor_reload": true,
+      "reported_adapter_changed": true,
+      "evaluations": {
+        "baseline": {
+          "n": 128,
+          "correct": 45,
+          "searched": 0,
+          "correct_with_search": 0,
+          "stop_reasons": {
+            "answer": 128
+          }
+        },
+        "after": {
+          "n": 128,
+          "correct": 44,
+          "searched": 0,
+          "correct_with_search": 0,
+          "stop_reasons": {
+            "answer": 128
+          }
+        },
+        "reload": {
+          "n": 128,
+          "correct": 44,
+          "searched": 0,
+          "correct_with_search": 0,
+          "stop_reasons": {
+            "answer": 128
+          }
+        },
+        "sft_control/after": {
+          "n": 128,
+          "correct": 51,
+          "searched": 43,
+          "correct_with_search": 14,
+          "stop_reasons": {
+            "answer": 128
+          }
+        }
+      },
+      "gained": 0,
+      "lost": 1,
+      "verified_supervised_traces": 170,
+      "verified_adapter_changed_from_warmstart": true,
+      "before_warmstart_em": 0.09375,
+      "sft_control": {
+        "steps": 64,
+        "after_em": 0.3984375,
+        "paired_vs_baseline": {
+          "delta": 0.046875,
+          "ci95_lo": -0.015625,
+          "ci95_hi": 0.109375,
+          "n": 128,
+          "n_boot": 2000
+        },
+        "rl_minus_sft": {
+          "delta": -0.0546875,
+          "ci95_lo": -0.1171875,
+          "ci95_hi": 0.0078125,
+          "n": 128,
+          "n_boot": 2000
+        },
+        "compute_matched": false,
+        "verified_adapter_changed": true
+      }
+    }
+  },
+  "reserved_audit_rows": 128,
+  "performance_claim": false,
+  "final_test_loaded": false,
+  "reviewed_at": "2026-11-01T21:08:24.482249+00:00",
+  "kaggle": {
+    "account": 1,
+    "kernel": "ekanshkhullar/ta-hotpot-repair-controlled-pilot",
+    "version": 1
+  },
+  "remote_status": "COMPLETE",
+  "retained_outputs": "/data/TA_Project/scratch/hotpot-repair/controlled-pilot-v2/outputs",
+  "runtime": {
+    "device": "Tesla T4",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "datasets": "4.3.0",
+      "bm25s": "0.3.11"
+    },
+    "model_memory": {
+      "tensorflow_loaded": false,
+      "free_gb": 12.50469970703125,
+      "total_gb": 14.56219482421875,
+      "torch_allocated_gb": 1.8451156616210938
+    },
+    "retrieval_memory": {
+      "jax_loaded": true,
+      "jax_devices": [
+        "cpu:0"
+      ],
+      "free_gb": 12.50469970703125,
+      "torch_allocated_gb": 1.8451156616210938
+    }
+  },
+  "provenance": {
+    "returned_source_files_verified": 15,
+    "frozen_source_hash_recomputed": true,
+    "entire_input_checksum_verified": "85b9290d57f8c998b7fa59e12790162a469709517ceddba193f39435a78166a2",
+    "initial_evidence_packs_recomputed_exact": 383,
+    "development_evidence_packs_recomputed_exact": 128,
+    "training_pack_tie_difference_ids": [
+      "5aba8365554299232ef4a319"
+    ],
+    "training_pack_difference_has_identical_rankwise_scores": true,
+    "every_rollout_prefix_matches_saved_evidence_pack": true,
+    "saved_warmstart_matches_initial_adapter_hash": true,
+    "control_restore_assertions_in_verified_source": true,
+    "supervised_update_order_verified": true,
+    "optimizer_steps_verified": true,
+    "raw_sampled_tokens_and_decoded_actions_verified": true
+  },
+  "evaluations": {
+    "before_warmstart": {
+      "n": 128,
+      "correct": 12,
+      "searched": 115,
+      "correct_with_search": 12,
+      "stop_reasons": {
+        "answer": 123,
+        "completion_limit": 4,
+        "malformed": 1
+      },
+      "initial_title_groups": {
+        "both_initial_titles": {
+          "n": 49,
+          "correct": 5
+        },
+        "missing_initial_title": {
+          "n": 79,
+          "correct": 7
+        }
+      },
+      "visible_fact_groups": {
+        "all_supporting_sentences_visible": {
+          "n": 38,
+          "correct": 6
+        },
+        "supporting_sentence_missing": {
+          "n": 90,
+          "correct": 6
+        }
+      }
+    },
+    "baseline": {
+      "n": 128,
+      "correct": 45,
+      "searched": 0,
+      "correct_with_search": 0,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "initial_title_groups": {
+        "both_initial_titles": {
+          "n": 49,
+          "correct": 29
+        },
+        "missing_initial_title": {
+          "n": 79,
+          "correct": 16
+        }
+      },
+      "visible_fact_groups": {
+        "all_supporting_sentences_visible": {
+          "n": 35,
+          "correct": 24
+        },
+        "supporting_sentence_missing": {
+          "n": 93,
+          "correct": 21
+        }
+      }
+    },
+    "after": {
+      "n": 128,
+      "correct": 44,
+      "searched": 0,
+      "correct_with_search": 0,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "initial_title_groups": {
+        "both_initial_titles": {
+          "n": 49,
+          "correct": 28
+        },
+        "missing_initial_title": {
+          "n": 79,
+          "correct": 16
+        }
+      },
+      "visible_fact_groups": {
+        "all_supporting_sentences_visible": {
+          "n": 35,
+          "correct": 23
+        },
+        "supporting_sentence_missing": {
+          "n": 93,
+          "correct": 21
+        }
+      }
+    },
+    "sft_control/after": {
+      "n": 128,
+      "correct": 51,
+      "searched": 43,
+      "correct_with_search": 14,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "initial_title_groups": {
+        "both_initial_titles": {
+          "n": 49,
+          "correct": 29
+        },
+        "missing_initial_title": {
+          "n": 79,
+          "correct": 22
+        }
+      },
+      "visible_fact_groups": {
+        "all_supporting_sentences_visible": {
+          "n": 46,
+          "correct": 27
+        },
+        "supporting_sentence_missing": {
+          "n": 82,
+          "correct": 24
+        }
+      }
+    },
+    "reload": {
+      "n": 128,
+      "correct": 44,
+      "searched": 0,
+      "correct_with_search": 0,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "initial_title_groups": {
+        "both_initial_titles": {
+          "n": 49,
+          "correct": 28
+        },
+        "missing_initial_title": {
+          "n": 79,
+          "correct": 16
+        }
+      },
+      "visible_fact_groups": {
+        "all_supporting_sentences_visible": {
+          "n": 35,
+          "correct": 23
+        },
+        "supporting_sentence_missing": {
+          "n": 93,
+          "correct": 21
+        }
+      }
+    }
+  },
+  "training_diagnostics": {
+    "unique_questions": 192,
+    "homogeneous_all_wrong_groups": 105,
+    "homogeneous_all_correct_groups": 25,
+    "same_question_sampled_comparison": {
+      "equal": 89,
+      "direct_better": 22,
+      "search_better": 20
+    },
+    "stop_reasons": {
+      "answer": 761,
+      "malformed": 5,
+      "completion_limit": 2
+    },
+    "searched": {
+      "episodes": 185,
+      "correct": 42,
+      "mean_action_tokens": 23.254054054054055
+    },
+    "direct": {
+      "episodes": 583,
+      "correct": 167,
+      "mean_action_tokens": 10.550600343053173
+    }
+  },
+  "comparisons": {
+    "supervision_minus_base": {
+      "delta": 0.2578125,
+      "ci95_lo": 0.1796875,
+      "ci95_hi": 0.34375,
+      "n": 128,
+      "n_boot": 2000,
+      "gained": 34,
+      "lost": 1
+    },
+    "rl_minus_baseline": {
+      "delta": -0.0078125,
+      "ci95_lo": -0.0234375,
+      "ci95_hi": 0.0,
+      "n": 128,
+      "n_boot": 2000,
+      "gained": 0,
+      "lost": 1
+    },
+    "extra_sft_minus_baseline": {
+      "delta": 0.046875,
+      "ci95_lo": -0.015625,
+      "ci95_hi": 0.109375,
+      "n": 128,
+      "n_boot": 2000,
+      "gained": 12,
+      "lost": 6
+    },
+    "rl_minus_extra_sft": {
+      "delta": -0.0546875,
+      "ci95_lo": -0.1171875,
+      "ci95_hi": 0.0078125,
+      "n": 128,
+      "n_boot": 2000,
+      "gained": 5,
+      "lost": 12
+    }
+  },
+  "timing": {
+    "rl_seconds": 732.51098204,
+    "initial_supervised_seconds": 71.37643759700006,
+    "extra_supervised_seconds": 36.90894353099998
+  },
+  "adapter_sha256": {
+    "baseline": "24634a6e58e019faea722cd2c5be2dea500a2cde255f337e3b82798b004005f6",
+    "rl": "db6746e95cb9b3864440d1e9e42c35d70da99b7be1376d048270bc5719244ee5",
+    "extra_sft": "acb060d5dfce7f9ccbef40e6ebf5d837b218e635828d7918e3a960d1747a4618"
+  },
+  "decision": {
+    "rl_expansion_gate_passed": false,
+    "reason": "RL lost one development answer and made no greedy searches; additional SFT scored seven more answers and searched on 43 questions. Paired intervals do not establish additional-SFT superiority. Diagnose the tool-use starting policy before expanding RL.",
+    "new_experiment_launched": false,
+    "reserved_audit_scored": false,
+    "original_final_scored": false
+  }
+}

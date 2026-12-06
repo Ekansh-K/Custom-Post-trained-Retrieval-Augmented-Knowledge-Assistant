@@ -1,0 +1,247 @@
+{
+  "provenance": {
+    "source_hash": "d6e2e1269a66e3ddafc727472262b0c03fe6d572d9e93b799bb56dae075bd89b",
+    "input_sha256": "ed9c2323b80402e0333c1eebfc697613dfe2e0e032cc54ea8187a1ff36b4b712",
+    "source_files_exact": 29,
+    "local_source_differences": [],
+    "kernel": "ekanshkhullar/ta-hotpot-qwen35-training-preflight",
+    "account": 1,
+    "version": 2
+  },
+  "verified_at": "2026-11-22T02:09:23.685223+00:00",
+  "notebook": "https://www.kaggle.com/code/ekanshkhullar/ta-hotpot-qwen35-training-preflight",
+  "summary": {
+    "updates": 4,
+    "changed_adapter_tensors": 496,
+    "profile_lengths": [
+      371,
+      683,
+      1536,
+      3072
+    ],
+    "target_tokens": [
+      87,
+      25,
+      25,
+      25
+    ],
+    "base_unchanged": true,
+    "reload_exact": true,
+    "gradient_tensors_checked": 1984,
+    "development_questions_evaluated": 0,
+    "performance_claim": false
+  },
+  "completion": {
+    "optimizer_updates": 4,
+    "base_hash": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "zero_adapter_noop_exact": true,
+    "disabled_adapter_exact": true,
+    "reload_scores_exact": true,
+    "reload_generation_exact": true,
+    "development_questions_evaluated": 0,
+    "seconds": 593.889181049,
+    "performance_claim": false
+  },
+  "profiles": [
+    {
+      "step": 1,
+      "profile": "real_answer",
+      "tokens": 371,
+      "target_tokens": 87,
+      "loss": 0.06368565559387207,
+      "grad_norm": 0.833377480506897,
+      "step_seconds": 4.0477481990000115,
+      "memory": [
+        {
+          "device": 0,
+          "name": "Tesla T4",
+          "allocated": 7376875520,
+          "reserved": 7807696896,
+          "peak_allocated": 7623892992,
+          "peak_reserved": 7807696896,
+          "total": 15636037632
+        },
+        {
+          "device": 1,
+          "name": "Tesla T4",
+          "allocated": 10917147136,
+          "reserved": 11324620800,
+          "peak_allocated": 11130420224,
+          "peak_reserved": 11324620800,
+          "total": 15636037632
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "profile": "real_search_answer",
+      "tokens": 683,
+      "target_tokens": 25,
+      "loss": 0.13647834956645966,
+      "grad_norm": 3.04469895362854,
+      "step_seconds": 4.082036037999956,
+      "memory": [
+        {
+          "device": 0,
+          "name": "Tesla T4",
+          "allocated": 7382470144,
+          "reserved": 8065646592,
+          "peak_allocated": 7985247744,
+          "peak_reserved": 8065646592,
+          "total": 15636037632
+        },
+        {
+          "device": 1,
+          "name": "Tesla T4",
+          "allocated": 10917147136,
+          "reserved": 11660165120,
+          "peak_allocated": 11545418240,
+          "peak_reserved": 11660165120,
+          "total": 15636037632
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "profile": "memory_1536",
+      "tokens": 1536,
+      "target_tokens": 25,
+      "loss": 0.22414569556713104,
+      "grad_norm": 2.9314284324645996,
+      "step_seconds": 9.022472247999985,
+      "memory": [
+        {
+          "device": 0,
+          "name": "Tesla T4",
+          "allocated": 7395962368,
+          "reserved": 8852078592,
+          "peak_allocated": 8764186112,
+          "peak_reserved": 8852078592,
+          "total": 15636037632
+        },
+        {
+          "device": 1,
+          "name": "Tesla T4",
+          "allocated": 10917147136,
+          "reserved": 12559843328,
+          "peak_allocated": 12379151872,
+          "peak_reserved": 12559843328,
+          "total": 15636037632
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "profile": "memory_3072",
+      "tokens": 3072,
+      "target_tokens": 25,
+      "loss": 0.22449755668640137,
+      "grad_norm": 3.6122217178344727,
+      "step_seconds": 20.502967464999983,
+      "memory": [
+        {
+          "device": 0,
+          "name": "Tesla T4",
+          "allocated": 7421128192,
+          "reserved": 11551113216,
+          "peak_allocated": 10449748480,
+          "peak_reserved": 11551113216,
+          "total": 15636037632
+        },
+        {
+          "device": 1,
+          "name": "Tesla T4",
+          "allocated": 10917147136,
+          "reserved": 15292432384,
+          "peak_allocated": 14150595072,
+          "peak_reserved": 15292432384,
+          "total": 15636037632
+        }
+      ]
+    }
+  ],
+  "trainable_parameters": 21639168,
+  "trainable_dtypes": [
+    "torch.float32"
+  ],
+  "base_hash": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+  "initial_adapter_sha256": "4459ca959ef8a7bff8d445ca7137e7cfe86c3f8d207c4c2452fb9191c5f5b242",
+  "final_adapter_sha256": "93b08b597f4292f8d4952755318085e9752ccee90a0a0cab5a37b70c990770f9",
+  "previous_attempt": {
+    "version": 1,
+    "state": "terminal_failure_independently_reviewed",
+    "optimizer_updates": 0,
+    "source_hash": "c01686d96351bcc714a93338becfaf45e04b9be44815a6c6ae06ec8edd8156e1",
+    "error": "indices should be either on cpu or on the same device as the indexed tensor (cuda:1)",
+    "repair": "Python positions list, unchanged objective and input, v2 bounded retry."
+  },
+  "replay_preparation": {
+    "training_ids": 256,
+    "quarantined": 4,
+    "broad_candidates": 119,
+    "broad_search_candidates": 56,
+    "correction_candidates": 43,
+    "correction_categories": {
+      "answer_repair": 23,
+      "search_continuation": 20
+    },
+    "broad_mechanism_holds": 2,
+    "correction_mechanism_holds": 2,
+    "correction_ids_without_ordinary": 5,
+    "ordinary_reasons": {
+      "eligible": 119,
+      "no_visible_query_with_fact_gain": 133,
+      "quarantined": 4
+    },
+    "correction_reasons": {
+      "already_correct": 121,
+      "source_not_answered": 31,
+      "answer_repair": 23,
+      "no_visible_query_with_fact_gain": 55,
+      "search_continuation": 20,
+      "incomplete_support": 2,
+      "quarantined": 4
+    },
+    "optimizer_updates": 0,
+    "development_questions_evaluated": 0,
+    "training_schedule_frozen": false,
+    "target_approval": "Candidates only. Pending case and mixture review. Training-profile readiness is recorded separately."
+  },
+  "quarantined_training_targets": {
+    "5a7a1bb25542996a35c170d2": "binary_question_biography_label_requires_adjudication",
+    "5ac3e8c65542997ea680c993": "canal_measurement_scope_requires_adjudication",
+    "5ae7c7355542993210983f46": "who_question_biography_fragment_requires_adjudication",
+    "5ab9672655429970cfb8eabd": "industry_question_rock_band_label_requires_adjudication"
+  },
+  "mechanism_holds": {
+    "5a78ec67554299148911f9a1": "Initial Jack Kevorkian passage already states the gold full name and requested relation. Do not teach a Christy Canyon search merely to complete annotation coverage.",
+    "5ae79c2b5542993210983eae": "Initial Mr. Vain passage already states ten weeks and its album relation. Review canonical answer repair rather than an annotation-completion search."
+  },
+  "candidate_bounds": {
+    "broad_candidates": {
+      "without_mechanism_hold": 117,
+      "max_history": 927,
+      "max_targets": 32
+    },
+    "correction_candidates": {
+      "without_mechanism_hold": 41,
+      "max_history": 931,
+      "max_targets": 29
+    }
+  },
+  "verified_review_sha256": "0d0da61a6de718e97d956fb3cb62afab12db303ed5237f58fd3b0b815c36e712",
+  "candidate_artifact_sha256": "4f5865b6722316684301f62cd84acecd90e2f41a265c2ff696d3d399a941749c",
+  "summary_script_sha256": "d7d46adf673c06cfe27772efa86e82e7943b2e0492cf46f2324364e2720cbb59",
+  "validation": {
+    "project_tests": 169,
+    "isolated_tests": 2,
+    "actual_tokenizer_parent_episode_audit": true
+  },
+  "limits": [
+    "Four mechanics updates, no accuracy gain demonstrated and no held-out scoring.",
+    "The3072-token stress profile has25 action targets. Larger batches, target-dense RL and other placement/precision profiles are not validated.",
+    "This adapter contains synthetic memory-profile updates and is not a candidate production checkpoint. Future comparisons start from the untouched verified reference with identical fresh adapters.",
+    "Replay candidates remain pending target/mixture review, not approved teachers. No new SFT comparison or RL campaign launched.",
+    "No job-tracking automations were created. Exact failed version1 outputs remain preserved."
+  ]
+}

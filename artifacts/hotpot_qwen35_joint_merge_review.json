@@ -1,0 +1,1329 @@
+{
+  "provenance": {
+    "source_hash": "2b291eec689689da4d7cdcae203218d8890f3231684c533665464f85491e6e34",
+    "input_sha256": "bf86b7810773c21215291f33e230839f7c3a76064f572ddb55255b1f05632129",
+    "source_files_exact": 34,
+    "local_source_differences": [
+      "review.py"
+    ],
+    "kernel": "ekanshkhullar/ta-hotpot-qwen35-joint-and-merge",
+    "account": 1,
+    "version": 1
+  },
+  "verified_at": "2026-12-02T20:25:13.996116+00:00",
+  "summary": {
+    "baseline": {
+      "n": 128,
+      "correct": 73,
+      "mean_f1": 0.6284114323176824,
+      "searched_questions": 34,
+      "search_calls": 44,
+      "second_search_questions": 10,
+      "stop_reasons": {
+        "answer": 115,
+        "search_limit": 8,
+        "completion_limit": 4,
+        "malformed": 1
+      },
+      "action_tokens": 13457,
+      "context_tokens": 56081,
+      "mean_answer_words": 3.5703125,
+      "coverage_eligible": 128,
+      "questions_adding_facts": 24,
+      "questions_completing_support": 19,
+      "evidence_control_n": 64,
+      "evidence_control_searched_n": 14,
+      "real_minus_distractor": {
+        "delta": 0.125,
+        "ci95_lo": 0.046875,
+        "ci95_hi": 0.21875,
+        "n": 64,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5adcd8985542992c1e3a242d",
+          "5adc55925542996e68525311",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ab2b46c5542992953946832",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.5714285714285714,
+        "ci95_lo": 0.2857142857142857,
+        "ci95_hi": 0.7857142857142857,
+        "n": 14,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5adcd8985542992c1e3a242d",
+          "5adc55925542996e68525311",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ab2b46c5542992953946832",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "added_support_and_real_better_ids": [
+        "5adc55925542996e68525311",
+        "5a7f1e2a55429934daa2fce7",
+        "5ab5e6d65542997d4ad1f232",
+        "5ab2b46c5542992953946832",
+        "5ae60dec554299546bf83044",
+        "5a85a9625542997b5ce40015",
+        "5a864aa05542996432c571ba"
+      ]
+    },
+    "ordinary": {
+      "n": 128,
+      "correct": 84,
+      "mean_f1": 0.7086140422077922,
+      "searched_questions": 60,
+      "search_calls": 69,
+      "second_search_questions": 9,
+      "stop_reasons": {
+        "answer": 119,
+        "search_limit": 9
+      },
+      "action_tokens": 1852,
+      "context_tokens": 62367,
+      "mean_answer_words": 1.78125,
+      "coverage_eligible": 128,
+      "questions_adding_facts": 37,
+      "questions_completing_support": 26,
+      "evidence_control_n": 64,
+      "evidence_control_searched_n": 30,
+      "real_minus_distractor": {
+        "delta": 0.171875,
+        "ci95_lo": 0.078125,
+        "ci95_hi": 0.265625,
+        "n": 64,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5abb99c85542992ccd8e7f5b",
+          "5adc55925542996e68525311",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.36666666666666664,
+        "ci95_lo": 0.2,
+        "ci95_hi": 0.5333333333333333,
+        "n": 30,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5abb99c85542992ccd8e7f5b",
+          "5adc55925542996e68525311",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "added_support_and_real_better_ids": [
+        "5abb99c85542992ccd8e7f5b",
+        "5adc55925542996e68525311",
+        "5ab6ea57554299710c8d1fb4",
+        "5a7f1e2a55429934daa2fce7",
+        "5ab5e6d65542997d4ad1f232",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5ae60dec554299546bf83044",
+        "5a85a9625542997b5ce40015",
+        "5a864aa05542996432c571ba"
+      ]
+    },
+    "answer_repair": {
+      "n": 128,
+      "correct": 83,
+      "mean_f1": 0.7048735119047619,
+      "searched_questions": 61,
+      "search_calls": 70,
+      "second_search_questions": 9,
+      "stop_reasons": {
+        "answer": 119,
+        "search_limit": 9
+      },
+      "action_tokens": 1837,
+      "context_tokens": 62647,
+      "mean_answer_words": 1.78125,
+      "coverage_eligible": 128,
+      "questions_adding_facts": 36,
+      "questions_completing_support": 26,
+      "evidence_control_n": 64,
+      "evidence_control_searched_n": 30,
+      "real_minus_distractor": {
+        "delta": 0.171875,
+        "ci95_lo": 0.078125,
+        "ci95_hi": 0.265625,
+        "n": 64,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5abb99c85542992ccd8e7f5b",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba",
+          "5a775b8b5542994aec3b72a7"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.36666666666666664,
+        "ci95_lo": 0.2,
+        "ci95_hi": 0.5333333333333333,
+        "n": 30,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5abb99c85542992ccd8e7f5b",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba",
+          "5a775b8b5542994aec3b72a7"
+        ],
+        "lost_ids": []
+      },
+      "added_support_and_real_better_ids": [
+        "5abb99c85542992ccd8e7f5b",
+        "5ab6ea57554299710c8d1fb4",
+        "5a7f1e2a55429934daa2fce7",
+        "5ab5e6d65542997d4ad1f232",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5ae60dec554299546bf83044",
+        "5a85a9625542997b5ce40015",
+        "5a864aa05542996432c571ba",
+        "5a775b8b5542994aec3b72a7"
+      ]
+    },
+    "search_continuation": {
+      "n": 128,
+      "correct": 79,
+      "mean_f1": 0.6877063041125541,
+      "searched_questions": 60,
+      "search_calls": 74,
+      "second_search_questions": 14,
+      "stop_reasons": {
+        "answer": 117,
+        "search_limit": 11
+      },
+      "action_tokens": 1912,
+      "context_tokens": 63731,
+      "mean_answer_words": 1.84375,
+      "coverage_eligible": 128,
+      "questions_adding_facts": 34,
+      "questions_completing_support": 25,
+      "evidence_control_n": 64,
+      "evidence_control_searched_n": 30,
+      "real_minus_distractor": {
+        "delta": 0.171875,
+        "ci95_lo": 0.078125,
+        "ci95_hi": 0.28125,
+        "n": 64,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5ac2ffa9554299218029dbb2",
+          "5adcd8985542992c1e3a242d",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.36666666666666664,
+        "ci95_lo": 0.2,
+        "ci95_hi": 0.5333333333333333,
+        "n": 30,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5ac2ffa9554299218029dbb2",
+          "5adcd8985542992c1e3a242d",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "added_support_and_real_better_ids": [
+        "5ac2ffa9554299218029dbb2",
+        "5adcd8985542992c1e3a242d",
+        "5ab6ea57554299710c8d1fb4",
+        "5a7f1e2a55429934daa2fce7",
+        "5ab5e6d65542997d4ad1f232",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5ae60dec554299546bf83044",
+        "5a85a9625542997b5ce40015",
+        "5a864aa05542996432c571ba"
+      ]
+    },
+    "joint": {
+      "n": 128,
+      "correct": 81,
+      "mean_f1": 0.7037777326839827,
+      "searched_questions": 68,
+      "search_calls": 80,
+      "second_search_questions": 12,
+      "stop_reasons": {
+        "answer": 117,
+        "search_limit": 11
+      },
+      "action_tokens": 1958,
+      "context_tokens": 65176,
+      "mean_answer_words": 1.7578125,
+      "coverage_eligible": 128,
+      "questions_adding_facts": 37,
+      "questions_completing_support": 28,
+      "evidence_control_n": 64,
+      "evidence_control_searched_n": 36,
+      "real_minus_distractor": {
+        "delta": 0.171875,
+        "ci95_lo": 0.078125,
+        "ci95_hi": 0.265625,
+        "n": 64,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5ac2ffa9554299218029dbb2",
+          "5abb99c85542992ccd8e7f5b",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.3055555555555556,
+        "ci95_lo": 0.16666666666666666,
+        "ci95_hi": 0.4722222222222222,
+        "n": 36,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5ac2ffa9554299218029dbb2",
+          "5abb99c85542992ccd8e7f5b",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "added_support_and_real_better_ids": [
+        "5ac2ffa9554299218029dbb2",
+        "5abb99c85542992ccd8e7f5b",
+        "5ab6ea57554299710c8d1fb4",
+        "5a7f1e2a55429934daa2fce7",
+        "5ab5e6d65542997d4ad1f232",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5ae60dec554299546bf83044",
+        "5a85a9625542997b5ce40015",
+        "5a864aa05542996432c571ba"
+      ]
+    },
+    "merged": {
+      "n": 128,
+      "correct": 83,
+      "mean_f1": 0.7127063041125541,
+      "searched_questions": 60,
+      "search_calls": 70,
+      "second_search_questions": 10,
+      "stop_reasons": {
+        "answer": 118,
+        "search_limit": 10
+      },
+      "action_tokens": 1862,
+      "context_tokens": 62708,
+      "mean_answer_words": 1.7734375,
+      "coverage_eligible": 128,
+      "questions_adding_facts": 35,
+      "questions_completing_support": 25,
+      "evidence_control_n": 64,
+      "evidence_control_searched_n": 30,
+      "real_minus_distractor": {
+        "delta": 0.171875,
+        "ci95_lo": 0.078125,
+        "ci95_hi": 0.265625,
+        "n": 64,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5ac2ffa9554299218029dbb2",
+          "5abb99c85542992ccd8e7f5b",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.36666666666666664,
+        "ci95_lo": 0.2,
+        "ci95_hi": 0.5333333333333333,
+        "n": 30,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5ac2ffa9554299218029dbb2",
+          "5abb99c85542992ccd8e7f5b",
+          "5ab6ea57554299710c8d1fb4",
+          "5a7f1e2a55429934daa2fce7",
+          "5ab5e6d65542997d4ad1f232",
+          "5ac2ac6c55429921a00ab02a",
+          "5ac1ce855542996366519910",
+          "5a8d4eb35542994ba4e3dc64",
+          "5ae60dec554299546bf83044",
+          "5a85a9625542997b5ce40015",
+          "5a864aa05542996432c571ba"
+        ],
+        "lost_ids": []
+      },
+      "added_support_and_real_better_ids": [
+        "5ac2ffa9554299218029dbb2",
+        "5abb99c85542992ccd8e7f5b",
+        "5ab6ea57554299710c8d1fb4",
+        "5a7f1e2a55429934daa2fce7",
+        "5ab5e6d65542997d4ad1f232",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5ae60dec554299546bf83044",
+        "5a85a9625542997b5ce40015",
+        "5a864aa05542996432c571ba"
+      ]
+    }
+  },
+  "paired": {
+    "ordinary_minus_baseline": {
+      "delta": 0.0859375,
+      "ci95_lo": 0.0234375,
+      "ci95_hi": 0.15625,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae377155542991a06ce99c7",
+        "5ac2663b55429951e9e685a2",
+        "5ac2ffa9554299218029dbb2",
+        "5abb99c85542992ccd8e7f5b",
+        "5ab6ea57554299710c8d1fb4",
+        "5ae61f2755429929b0807ae3",
+        "5ae7f293554299540e5a56d6",
+        "5a8902995542995153361260",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5a90771e55429916514e74cc",
+        "5a8c5b3e5542995e66a475d2",
+        "5ab429b0554299753aec5a3f",
+        "5a7c931f5542990527d554d5",
+        "5ab277485542997061209613"
+      ],
+      "lost_ids": [
+        "5add7d055542990dbb2f7e61",
+        "5ab581565542992aa134a335",
+        "5a84327f5542996488c2e50f",
+        "5ac4c2255542997ea680cab9",
+        "5a775b8b5542994aec3b72a7"
+      ]
+    },
+    "answer_repair_minus_baseline": {
+      "delta": 0.078125,
+      "ci95_lo": 0.015625,
+      "ci95_hi": 0.1484375,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae377155542991a06ce99c7",
+        "5ac2663b55429951e9e685a2",
+        "5ac2ffa9554299218029dbb2",
+        "5abb99c85542992ccd8e7f5b",
+        "5ab6ea57554299710c8d1fb4",
+        "5ae61f2755429929b0807ae3",
+        "5a8902995542995153361260",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5a90771e55429916514e74cc",
+        "5a8c5b3e5542995e66a475d2",
+        "5ab429b0554299753aec5a3f",
+        "5a7c931f5542990527d554d5",
+        "5ab277485542997061209613"
+      ],
+      "lost_ids": [
+        "5add7d055542990dbb2f7e61",
+        "5adc55925542996e68525311",
+        "5ab581565542992aa134a335",
+        "5a84327f5542996488c2e50f",
+        "5ac4c2255542997ea680cab9"
+      ]
+    },
+    "search_continuation_minus_baseline": {
+      "delta": 0.046875,
+      "ci95_lo": -0.0234375,
+      "ci95_hi": 0.1171875,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae377155542991a06ce99c7",
+        "5ac2663b55429951e9e685a2",
+        "5ac2ffa9554299218029dbb2",
+        "5ab6ea57554299710c8d1fb4",
+        "5ae7f293554299540e5a56d6",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5a90771e55429916514e74cc",
+        "5a8c5b3e5542995e66a475d2",
+        "5ab429b0554299753aec5a3f",
+        "5a7c931f5542990527d554d5",
+        "5ab277485542997061209613"
+      ],
+      "lost_ids": [
+        "5add7d055542990dbb2f7e61",
+        "5adc55925542996e68525311",
+        "5ab581565542992aa134a335",
+        "5ae228865542996483e64910",
+        "5a7ca7b455429907fabeefec",
+        "5a84327f5542996488c2e50f",
+        "5ac4c2255542997ea680cab9"
+      ]
+    },
+    "joint_minus_baseline": {
+      "delta": 0.0625,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.1328125,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae377155542991a06ce99c7",
+        "5ac2663b55429951e9e685a2",
+        "5ac2ffa9554299218029dbb2",
+        "5abb99c85542992ccd8e7f5b",
+        "5ab6ea57554299710c8d1fb4",
+        "5a8902995542995153361260",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5a90771e55429916514e74cc",
+        "5a8c5b3e5542995e66a475d2",
+        "5ab429b0554299753aec5a3f",
+        "5a7c931f5542990527d554d5",
+        "5ab277485542997061209613"
+      ],
+      "lost_ids": [
+        "5add7d055542990dbb2f7e61",
+        "5adc55925542996e68525311",
+        "5ab581565542992aa134a335",
+        "5a84327f5542996488c2e50f",
+        "5ac4c2255542997ea680cab9",
+        "5a775b8b5542994aec3b72a7"
+      ]
+    },
+    "merged_minus_baseline": {
+      "delta": 0.078125,
+      "ci95_lo": 0.015625,
+      "ci95_hi": 0.1484375,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae377155542991a06ce99c7",
+        "5ac2663b55429951e9e685a2",
+        "5ac2ffa9554299218029dbb2",
+        "5abb99c85542992ccd8e7f5b",
+        "5ab6ea57554299710c8d1fb4",
+        "5ae7f293554299540e5a56d6",
+        "5a8902995542995153361260",
+        "5ac2ac6c55429921a00ab02a",
+        "5ac1ce855542996366519910",
+        "5a8d4eb35542994ba4e3dc64",
+        "5a90771e55429916514e74cc",
+        "5a8c5b3e5542995e66a475d2",
+        "5ab429b0554299753aec5a3f",
+        "5a7c931f5542990527d554d5",
+        "5ab277485542997061209613"
+      ],
+      "lost_ids": [
+        "5add7d055542990dbb2f7e61",
+        "5adc55925542996e68525311",
+        "5ab581565542992aa134a335",
+        "5a84327f5542996488c2e50f",
+        "5ac4c2255542997ea680cab9"
+      ]
+    },
+    "answer_repair_minus_ordinary": {
+      "delta": -0.0078125,
+      "ci95_lo": -0.03125,
+      "ci95_hi": 0.015625,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a775b8b5542994aec3b72a7"
+      ],
+      "lost_ids": [
+        "5adc55925542996e68525311",
+        "5ae7f293554299540e5a56d6"
+      ]
+    },
+    "search_continuation_minus_ordinary": {
+      "delta": -0.0390625,
+      "ci95_lo": -0.0859375,
+      "ci95_hi": 0.0,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a775b8b5542994aec3b72a7"
+      ],
+      "lost_ids": [
+        "5abb99c85542992ccd8e7f5b",
+        "5adc55925542996e68525311",
+        "5ae61f2755429929b0807ae3",
+        "5a8902995542995153361260",
+        "5ae228865542996483e64910",
+        "5a7ca7b455429907fabeefec"
+      ]
+    },
+    "joint_minus_ordinary": {
+      "delta": -0.0234375,
+      "ci95_lo": -0.0546875,
+      "ci95_hi": 0.0,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [],
+      "lost_ids": [
+        "5adc55925542996e68525311",
+        "5ae61f2755429929b0807ae3",
+        "5ae7f293554299540e5a56d6"
+      ]
+    },
+    "merged_minus_ordinary": {
+      "delta": -0.0078125,
+      "ci95_lo": -0.0390625,
+      "ci95_hi": 0.015625,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a775b8b5542994aec3b72a7"
+      ],
+      "lost_ids": [
+        "5adc55925542996e68525311",
+        "5ae61f2755429929b0807ae3"
+      ]
+    },
+    "search_continuation_minus_answer_repair": {
+      "delta": -0.03125,
+      "ci95_lo": -0.0703125,
+      "ci95_hi": 0.0078125,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae7f293554299540e5a56d6"
+      ],
+      "lost_ids": [
+        "5abb99c85542992ccd8e7f5b",
+        "5ae61f2755429929b0807ae3",
+        "5a8902995542995153361260",
+        "5ae228865542996483e64910",
+        "5a7ca7b455429907fabeefec"
+      ]
+    },
+    "joint_minus_answer_repair": {
+      "delta": -0.015625,
+      "ci95_lo": -0.0390625,
+      "ci95_hi": 0.0,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [],
+      "lost_ids": [
+        "5ae61f2755429929b0807ae3",
+        "5a775b8b5542994aec3b72a7"
+      ]
+    },
+    "merged_minus_answer_repair": {
+      "delta": 0.0,
+      "ci95_lo": -0.0234375,
+      "ci95_hi": 0.0234375,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae7f293554299540e5a56d6"
+      ],
+      "lost_ids": [
+        "5ae61f2755429929b0807ae3"
+      ]
+    },
+    "joint_minus_search_continuation": {
+      "delta": 0.015625,
+      "ci95_lo": -0.0234375,
+      "ci95_hi": 0.0546875,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5abb99c85542992ccd8e7f5b",
+        "5a8902995542995153361260",
+        "5ae228865542996483e64910",
+        "5a7ca7b455429907fabeefec"
+      ],
+      "lost_ids": [
+        "5ae7f293554299540e5a56d6",
+        "5a775b8b5542994aec3b72a7"
+      ]
+    },
+    "merged_minus_search_continuation": {
+      "delta": 0.03125,
+      "ci95_lo": 0.0078125,
+      "ci95_hi": 0.0625,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5abb99c85542992ccd8e7f5b",
+        "5a8902995542995153361260",
+        "5ae228865542996483e64910",
+        "5a7ca7b455429907fabeefec"
+      ],
+      "lost_ids": []
+    },
+    "merged_minus_joint": {
+      "delta": 0.015625,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0390625,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ae7f293554299540e5a56d6",
+        "5a775b8b5542994aec3b72a7"
+      ],
+      "lost_ids": []
+    }
+  },
+  "training": {
+    "updates": 128,
+    "changed_updates": 16,
+    "target_tokens": 1866,
+    "context_tokens": 58393,
+    "final_adapter_hash": "daf03af4254d48003e75d828d4848f7cdfcba0950b7b98aa0260a19830cedfee",
+    "category_updates": {
+      "search_continuation": 8,
+      "answer_repair": 8
+    },
+    "changed_adapter_tensors": 496,
+    "overflow_retries": 2,
+    "final_amp_scale": 32.0
+  },
+  "merge": {
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "rank": 16,
+    "alpha": 32,
+    "optimizer_updates": 0,
+    "source_parent_updates": [
+      128,
+      128
+    ],
+    "state_hash": "a539a4d0e6576d716fa1c2eb0033522faa4f911ac52f53b32dae21e45d2e3254",
+    "projections_checked": 248,
+    "max_sampled_delta_error": 3.3881317890172014e-21
+  },
+  "completion": {
+    "new_optimizer_updates": 128,
+    "arms": [
+      "baseline",
+      "ordinary",
+      "answer_repair",
+      "search_continuation",
+      "joint",
+      "merged"
+    ],
+    "base_hash": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "initial_adapter_hash": "2fc7423c31ec1d5934f4d4bf13de7f185d48ea82deb3105895860e861016c6f7",
+    "final_adapter_hashes": {
+      "joint": "daf03af4254d48003e75d828d4848f7cdfcba0950b7b98aa0260a19830cedfee",
+      "ordinary": "34f04b1f860236ac6d12e2775b5d380b94cc0682de46e8aafce5b0cd550e3512",
+      "answer_repair": "e8a2b13f4f46f0e9087a20c280849532bdc2dd3c4f4a66d57db7e6a0732edf2c",
+      "search_continuation": "78196b28a10740370dfedb833d8612880fde756eceb0332db570e07f463e4b10",
+      "merged": "a539a4d0e6576d716fa1c2eb0033522faa4f911ac52f53b32dae21e45d2e3254"
+    },
+    "zero_adapter_replay_rows": 8,
+    "parent_replay_rows_per_checkpoint": 8,
+    "fresh_base_reload_rows_per_arm": 8,
+    "single_fresh_base_reused_with_verified_unloads": true,
+    "seconds": 7140.929304161001,
+    "reserved_questions_scored": false
+  },
+  "support_and_common_no_search_strata": {
+    "joint": {
+      "baseline": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": 0.08888888888888889,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.18888888888888888,
+          "gained_ids": [
+            "5ae377155542991a06ce99c7",
+            "5ac2663b55429951e9e685a2",
+            "5ac2ffa9554299218029dbb2",
+            "5abb99c85542992ccd8e7f5b",
+            "5ab6ea57554299710c8d1fb4",
+            "5a8902995542995153361260",
+            "5ac2ac6c55429921a00ab02a",
+            "5ac1ce855542996366519910",
+            "5a8d4eb35542994ba4e3dc64",
+            "5a90771e55429916514e74cc",
+            "5a8c5b3e5542995e66a475d2",
+            "5ab429b0554299753aec5a3f",
+            "5a7c931f5542990527d554d5",
+            "5ab277485542997061209613"
+          ],
+          "lost_ids": [
+            "5add7d055542990dbb2f7e61",
+            "5adc55925542996e68525311",
+            "5ab581565542992aa134a335",
+            "5a84327f5542996488c2e50f",
+            "5ac4c2255542997ea680cab9",
+            "5a775b8b5542994aec3b72a7"
+          ]
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": -0.0821917808219178,
+          "ci95_lo": -0.1506849315068493,
+          "ci95_hi": -0.0273972602739726,
+          "gained_ids": [],
+          "lost_ids": [
+            "5add7d055542990dbb2f7e61",
+            "5adc55925542996e68525311",
+            "5ab581565542992aa134a335",
+            "5a84327f5542996488c2e50f",
+            "5ac4c2255542997ea680cab9",
+            "5a775b8b5542994aec3b72a7"
+          ]
+        },
+        "common_no_search": {
+          "n": 59,
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": []
+        }
+      },
+      "ordinary": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": -0.02631578947368421,
+          "ci95_lo": -0.07894736842105263,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": -0.022222222222222223,
+          "ci95_lo": -0.05555555555555555,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5adc55925542996e68525311",
+            "5ae7f293554299540e5a56d6"
+          ]
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": -0.0136986301369863,
+          "ci95_lo": -0.0410958904109589,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5adc55925542996e68525311"
+          ]
+        },
+        "common_no_search": {
+          "n": 60,
+          "delta": -0.016666666666666666,
+          "ci95_lo": -0.05,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        }
+      },
+      "answer_repair": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": -0.02631578947368421,
+          "ci95_lo": -0.07894736842105263,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": -0.011111111111111112,
+          "ci95_lo": -0.03333333333333333,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5a775b8b5542994aec3b72a7"
+          ]
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": -0.0136986301369863,
+          "ci95_lo": -0.0410958904109589,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5a775b8b5542994aec3b72a7"
+          ]
+        },
+        "common_no_search": {
+          "n": 60,
+          "delta": -0.016666666666666666,
+          "ci95_lo": -0.05,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        }
+      },
+      "search_continuation": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": 0.022222222222222223,
+          "ci95_lo": -0.03333333333333333,
+          "ci95_hi": 0.07777777777777778,
+          "gained_ids": [
+            "5abb99c85542992ccd8e7f5b",
+            "5a8902995542995153361260",
+            "5ae228865542996483e64910",
+            "5a7ca7b455429907fabeefec"
+          ],
+          "lost_ids": [
+            "5ae7f293554299540e5a56d6",
+            "5a775b8b5542994aec3b72a7"
+          ]
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": 0.0136986301369863,
+          "ci95_lo": -0.0273972602739726,
+          "ci95_hi": 0.0684931506849315,
+          "gained_ids": [
+            "5ae228865542996483e64910",
+            "5a7ca7b455429907fabeefec"
+          ],
+          "lost_ids": [
+            "5a775b8b5542994aec3b72a7"
+          ]
+        },
+        "common_no_search": {
+          "n": 60,
+          "delta": 0.016666666666666666,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.05,
+          "gained_ids": [
+            "5ae228865542996483e64910"
+          ],
+          "lost_ids": []
+        }
+      }
+    },
+    "merged": {
+      "baseline": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": 0.1111111111111111,
+          "ci95_lo": 0.022222222222222223,
+          "ci95_hi": 0.2,
+          "gained_ids": [
+            "5ae377155542991a06ce99c7",
+            "5ac2663b55429951e9e685a2",
+            "5ac2ffa9554299218029dbb2",
+            "5abb99c85542992ccd8e7f5b",
+            "5ab6ea57554299710c8d1fb4",
+            "5ae7f293554299540e5a56d6",
+            "5a8902995542995153361260",
+            "5ac2ac6c55429921a00ab02a",
+            "5ac1ce855542996366519910",
+            "5a8d4eb35542994ba4e3dc64",
+            "5a90771e55429916514e74cc",
+            "5a8c5b3e5542995e66a475d2",
+            "5ab429b0554299753aec5a3f",
+            "5a7c931f5542990527d554d5",
+            "5ab277485542997061209613"
+          ],
+          "lost_ids": [
+            "5add7d055542990dbb2f7e61",
+            "5adc55925542996e68525311",
+            "5ab581565542992aa134a335",
+            "5a84327f5542996488c2e50f",
+            "5ac4c2255542997ea680cab9"
+          ]
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": -0.0684931506849315,
+          "ci95_lo": -0.1232876712328767,
+          "ci95_hi": -0.0136986301369863,
+          "gained_ids": [],
+          "lost_ids": [
+            "5add7d055542990dbb2f7e61",
+            "5adc55925542996e68525311",
+            "5ab581565542992aa134a335",
+            "5a84327f5542996488c2e50f",
+            "5ac4c2255542997ea680cab9"
+          ]
+        },
+        "common_no_search": {
+          "n": 67,
+          "delta": 0.014925373134328358,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.04477611940298507,
+          "gained_ids": [
+            "5ae7f293554299540e5a56d6"
+          ],
+          "lost_ids": []
+        }
+      },
+      "ordinary": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": -0.02631578947368421,
+          "ci95_lo": -0.07894736842105263,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": 0.0,
+          "ci95_lo": -0.03333333333333333,
+          "ci95_hi": 0.03333333333333333,
+          "gained_ids": [
+            "5a775b8b5542994aec3b72a7"
+          ],
+          "lost_ids": [
+            "5adc55925542996e68525311"
+          ]
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": 0.0,
+          "ci95_lo": -0.0410958904109589,
+          "ci95_hi": 0.0410958904109589,
+          "gained_ids": [
+            "5a775b8b5542994aec3b72a7"
+          ],
+          "lost_ids": [
+            "5adc55925542996e68525311"
+          ]
+        },
+        "common_no_search": {
+          "n": 67,
+          "delta": -0.014925373134328358,
+          "ci95_lo": -0.04477611940298507,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        }
+      },
+      "answer_repair": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": -0.02631578947368421,
+          "ci95_lo": -0.07894736842105263,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": 0.011111111111111112,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.03333333333333333,
+          "gained_ids": [
+            "5ae7f293554299540e5a56d6"
+          ],
+          "lost_ids": []
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "common_no_search": {
+          "n": 66,
+          "delta": -0.015151515151515152,
+          "ci95_lo": -0.045454545454545456,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": [
+            "5ae61f2755429929b0807ae3"
+          ]
+        }
+      },
+      "search_continuation": {
+        "initial_support_complete": {
+          "n": 38,
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "initial_support_incomplete": {
+          "n": 90,
+          "delta": 0.044444444444444446,
+          "ci95_lo": 0.011111111111111112,
+          "ci95_hi": 0.08888888888888889,
+          "gained_ids": [
+            "5abb99c85542992ccd8e7f5b",
+            "5a8902995542995153361260",
+            "5ae228865542996483e64910",
+            "5a7ca7b455429907fabeefec"
+          ],
+          "lost_ids": []
+        },
+        "baseline_correct": {
+          "n": 73,
+          "delta": 0.0273972602739726,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0684931506849315,
+          "gained_ids": [
+            "5ae228865542996483e64910",
+            "5a7ca7b455429907fabeefec"
+          ],
+          "lost_ids": []
+        },
+        "common_no_search": {
+          "n": 68,
+          "delta": 0.014705882352941176,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.04411764705882353,
+          "gained_ids": [
+            "5ae228865542996483e64910"
+          ],
+          "lost_ids": []
+        }
+      }
+    }
+  },
+  "fixed64_evidence_effect_differences": {
+    "joint_minus_ordinary": {
+      "n": 64,
+      "delta": 0.0,
+      "ci95_lo": -0.046875,
+      "ci95_hi": 0.046875,
+      "effect_increased_ids": [
+        "5ac2ffa9554299218029dbb2"
+      ],
+      "effect_decreased_ids": [
+        "5adc55925542996e68525311"
+      ]
+    },
+    "joint_minus_answer_repair": {
+      "n": 64,
+      "delta": 0.0,
+      "ci95_lo": -0.046875,
+      "ci95_hi": 0.046875,
+      "effect_increased_ids": [
+        "5ac2ffa9554299218029dbb2"
+      ],
+      "effect_decreased_ids": [
+        "5a775b8b5542994aec3b72a7"
+      ]
+    },
+    "joint_minus_search_continuation": {
+      "n": 64,
+      "delta": 0.0,
+      "ci95_lo": -0.046875,
+      "ci95_hi": 0.046875,
+      "effect_increased_ids": [
+        "5abb99c85542992ccd8e7f5b"
+      ],
+      "effect_decreased_ids": [
+        "5adcd8985542992c1e3a242d"
+      ]
+    },
+    "merged_minus_ordinary": {
+      "n": 64,
+      "delta": 0.0,
+      "ci95_lo": -0.046875,
+      "ci95_hi": 0.046875,
+      "effect_increased_ids": [
+        "5ac2ffa9554299218029dbb2"
+      ],
+      "effect_decreased_ids": [
+        "5adc55925542996e68525311"
+      ]
+    },
+    "merged_minus_answer_repair": {
+      "n": 64,
+      "delta": 0.0,
+      "ci95_lo": -0.046875,
+      "ci95_hi": 0.046875,
+      "effect_increased_ids": [
+        "5ac2ffa9554299218029dbb2"
+      ],
+      "effect_decreased_ids": [
+        "5a775b8b5542994aec3b72a7"
+      ]
+    },
+    "merged_minus_search_continuation": {
+      "n": 64,
+      "delta": 0.0,
+      "ci95_lo": -0.046875,
+      "ci95_hi": 0.046875,
+      "effect_increased_ids": [
+        "5abb99c85542992ccd8e7f5b"
+      ],
+      "effect_decreased_ids": [
+        "5adcd8985542992c1e3a242d"
+      ]
+    }
+  },
+  "qualification": {
+    "joint": {
+      "point_em_exceeds_ordinary": false,
+      "point_em_exceeds_both_parent_corrections": false,
+      "search_exercised": true,
+      "own_real_evidence_effect_positive": true,
+      "automatic_next_campaign": false
+    },
+    "merged": {
+      "point_em_exceeds_ordinary": false,
+      "point_em_exceeds_both_parent_corrections": false,
+      "search_exercised": true,
+      "own_real_evidence_effect_positive": true,
+      "automatic_next_campaign": false
+    }
+  },
+  "independently_rechecked_saved_rows": 1240,
+  "fresh_split": {
+    "n": 128,
+    "hash": "27715c4a92d9fcd1b30e228f35e80f84758d38c4a224d293f76f336546e8b5ed",
+    "excluded_ids": 1896,
+    "training_corpus": 8754,
+    "evaluation_corpus": 11214
+  },
+  "review_sha256": "6f4b2c4baa5e0ebac6668dc1da09f4d75bbcb117b6e11aa0ee2cf97139e9aa51",
+  "summary_script_sha256": "665dd5a4037a599a3d864c846c87320d388c8025245504522582726e33cbf2c7",
+  "joint_adapter_sha256": "35306c7346d407b85c9c5d38da7efa30b076b62a52b6985b8272f87950ef309e",
+  "merged_adapter_sha256": "bf838101acbf61c93b8b5d71c7fb82102e77447c243fba6ec90532f816d22a41",
+  "paired_cases": "/data/TA_Project/scratch/hotpot-repair/qwen35-joint-merge-v1/outputs/access-results/paired-joint-merge-cases.json",
+  "posthoc_case_review": "/data/TA_Project/scratch/hotpot-repair/qwen35-joint-merge-v1/paired-case-review.json",
+  "posthoc_case_review_sha256": "e73413d6f5c048f69b274293b77d4d01a0244005f864b5fd2a0f24a0a38ad88a",
+  "review_decision": {
+    "retain_reference": "ordinary",
+    "joint_beats_ordinary": false,
+    "merge_beats_ordinary": false,
+    "reason": "Joint has zero gains and three losses against ordinary; merge has one gain and two losses, with double rank. Extra support coverage did not yield an EM gain.",
+    "all_adapters_retained": true,
+    "additional_experiment_started": false,
+    "future_check_required": false
+  },
+  "interpretation": "Fresh128 development questions, one original training seed. Existing controls are frozen. Joint128updates versus a rank16 fixed50/50 delta merge inheriting two parent runs. Compute is not matched. Fixed64 whole-trajectory evidence controls; descriptive intervals without multiplicity adjustment. No final-test, deployment or RL claim.",
+  "limits": "One original training seed; controls are frozen and not independently retrained. Different rank, targets, conditioning, parent training cost and realized compute. Original EM unchanged. Fixed64 whole-trajectory interventions, not per-query causal effects. Descriptive intervals without multiplicity adjustment. Reserved audit/final questions unscored. No automatic ratio search, RL or scaling."
+}

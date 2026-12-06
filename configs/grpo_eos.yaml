@@ -1,0 +1,17 @@
+max_rows: 4000
+seed: 42
+lr: 5.0e-6
+max_steps: 200
+num_generations: 4
+max_completion_length: 24
+max_prompt_length: 1536
+beta: 0.04
+temperature: 1.0
+batch_size: 4
+grad_accum: 1
+max_seq_len: 2048
+lora_r: 16
+lora_alpha: 32
+s1_adapter: artifacts/s4_grpo
+data: data/s4/hotpot_grpo.jsonl
+output_dir: artifacts/s4_eos

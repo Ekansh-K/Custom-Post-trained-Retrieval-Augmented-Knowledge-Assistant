@@ -1,0 +1,72 @@
+{
+  "source_hash": "93d4a5666591883ad6ceb4712d69ab88042e1425b38ed1a6237daa61d351bb9f",
+  "data_hash": "54e066254f46c1f50408d94402b073034231e59517a4ede284f1bb64ecb8883d",
+  "modes": {
+    "reader": {
+      "updates": 3,
+      "attempts": 24,
+      "updates_with_mixed_em": 2,
+      "format_only_updates": 1,
+      "generated_training_tokens": 4771,
+      "total_search_calls": 0,
+      "correct_search_episodes": 0,
+      "correct_trained_search_episodes": 0,
+      "trained_search_calls": 0,
+      "search_learning_exercised": false,
+      "baseline_em": 0.0,
+      "after_em": 0.0,
+      "paired_em": {
+        "delta": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "n": 8,
+        "n_boot": 2000
+      },
+      "same_reload_outputs": true,
+      "reported_exact_tensor_reload": true,
+      "reported_adapter_changed": true
+    },
+    "search": {
+      "updates": 4,
+      "attempts": 10,
+      "updates_with_mixed_em": 0,
+      "format_only_updates": 4,
+      "generated_training_tokens": 2202,
+      "total_search_calls": 23,
+      "correct_search_episodes": 0,
+      "correct_trained_search_episodes": 0,
+      "trained_search_calls": 12,
+      "search_learning_exercised": true,
+      "baseline_em": 0.25,
+      "after_em": 0.25,
+      "paired_em": {
+        "delta": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "n": 8,
+        "n_boot": 2000
+      },
+      "same_reload_outputs": true,
+      "reported_exact_tensor_reload": true,
+      "reported_adapter_changed": true
+    }
+  },
+  "performance_claim": false,
+  "final_test_loaded": false,
+  "kaggle": {
+    "account": 5,
+    "kernel": "ek0998/ta-hotpot-repair-smoke",
+    "version": 2
+  },
+  "retained_outputs": "/data/TA_Project/scratch/hotpot-repair/smoke-v3/outputs",
+  "runtime": {
+    "device": "Tesla T4",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "datasets": "4.3.0",
+      "bm25s": "0.2.14"
+    }
+  }
+}

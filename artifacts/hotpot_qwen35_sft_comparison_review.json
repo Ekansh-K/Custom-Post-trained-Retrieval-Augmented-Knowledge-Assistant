@@ -1,0 +1,1239 @@
+{
+  "state": "verified_terminal_failure",
+  "verified_at": "2026-11-22T06:30:54.642196+00:00",
+  "provenance": {
+    "source_hash": "f6492d87193cd970a19c3b87cb0aeb15630222fa45ee77a182713143b5cf8064",
+    "input_sha256": "2a02809589c60a5126fbad15f958df602d6bc89a2d320fbf910bb666fe6b4eb8",
+    "source_files_exact": 32,
+    "local_source_differences": [
+      "src/posttrain/rl/training_preflight.py"
+    ],
+    "kernel": "ekanshkhullar/ta-hotpot-qwen35-sft-comparison",
+    "account": 1,
+    "version": 1
+  },
+  "failure": {
+    "type": "FloatingPointError",
+    "error": "Nonfinite adapter gradient: base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight",
+    "traceback": "Traceback (most recent call last):\n  File \"/kaggle/src/script.py\", line 19, in <module>\n    run(CONFIG,json.loads(payload),'/kaggle/working/access-results')\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/access-code/runner.py\", line 202, in run\n    results[arm]=train(model,tok,data,cfg,plan,arm,folder,budget,started)\n                 ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/access-code/runner.py\", line 123, in train\n    gradients=gradient_report(model)\n  File \"/kaggle/working/access-code/src/posttrain/rl/training_preflight.py\", line 100, in gradient_report\n    raise FloatingPointError(\"Nonfinite adapter gradient: \" + name)\nFloatingPointError: Nonfinite adapter gradient: base_model.model.model.layers.0.linear_attn.in_proj_qkv.lora_A.default.weight\n"
+  },
+  "baseline": {
+    "n": 128,
+    "correct": 64,
+    "mean_f1": 0.5648830498192527,
+    "searched_questions": 32,
+    "search_calls": 41,
+    "second_search_questions": 9,
+    "stop_reasons": {
+      "answer": 114,
+      "search_limit": 8,
+      "completion_limit": 5,
+      "malformed": 1
+    },
+    "action_tokens": 15546,
+    "context_tokens": 56440,
+    "mean_answer_words": 4.609375,
+    "coverage_eligible": 128,
+    "questions_adding_facts": 23,
+    "questions_completing_support": 14,
+    "evidence_control_n": 64,
+    "evidence_control_searched_n": 11,
+    "real_minus_distractor": {
+      "delta": 0.078125,
+      "ci95_lo": 0.015625,
+      "ci95_hi": 0.15625,
+      "n": 64,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a81e13255429903bc27b9fb",
+        "5abdde8f5542991f66106082",
+        "5a825f0f55429940e5e1a88d",
+        "5ab96191554299743d22eb29",
+        "5aba0b025542994dbf01989b"
+      ],
+      "lost_ids": []
+    },
+    "real_minus_distractor_searched": {
+      "delta": 0.45454545454545453,
+      "ci95_lo": 0.18181818181818182,
+      "ci95_hi": 0.7272727272727273,
+      "n": 11,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a81e13255429903bc27b9fb",
+        "5abdde8f5542991f66106082",
+        "5a825f0f55429940e5e1a88d",
+        "5ab96191554299743d22eb29",
+        "5aba0b025542994dbf01989b"
+      ],
+      "lost_ids": []
+    },
+    "added_support_and_real_better_ids": [
+      "5a81e13255429903bc27b9fb",
+      "5abdde8f5542991f66106082",
+      "5a825f0f55429940e5e1a88d",
+      "5ab96191554299743d22eb29",
+      "5aba0b025542994dbf01989b"
+    ],
+    "coverage": [
+      {
+        "id": "5adceda45542990d50227d65",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae60ec35542996de7b71b12",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae1146055429901ffe4ad57",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ade24a15542992fa25da6e3",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ac46c0c554299204fd21f44",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a81e13255429903bc27b9fb",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 2,
+        "em": 1
+      },
+      {
+        "id": "5ae5401d5542992663a4f1a0",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ac42df25542997ea680ca1d",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a74be4d55429929fddd84e3",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a8bab4e554299240d9c207c",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5abfbb455542997ec76fd440",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab58448554299494045effb",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae55c8155429960a22e02c9",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a8ee0a35542990e94052ba0",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a7e39515542995ed0d166da",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5abd8eba55429924427fd055",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 2,
+        "em": 1
+      },
+      {
+        "id": "5ae1f8cc5542997f29b3c1d7",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ae2aba15542996483e64a32",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a8ba6385542997f31a41d99",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ac51af155429924173fb5ae",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5abbdc135542993f40c73bf6",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a778fef5542992a6e59def5",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a8b20d355429949d91db4c3",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5abe4dec5542991f66106136",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab67a8955429954757d32e6",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a89c1375542992e4fca83be",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5adee51f5542995ec70e8f3e",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae2a9c3554299492dc91c41",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a86662155429960ec39b68e",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5abdde8f5542991f66106082",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 2,
+        "em": 1
+      },
+      {
+        "id": "5a84734b554299123d8c2258",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab58ae15542992aa134a357",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a8e3cdc554299068b959e7b",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5adfc88e554299025d62a353",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab207e255429970612095b1",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a7294355542992359bc3116",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a8b38c255429950cd6afc81",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ab7a29f5542995dae37e97f",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a81ff4e55429926c1cdaddd",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a79e0445542994f819ef0e7",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 0
+      },
+      {
+        "id": "5adf9dfd554299025d62a2e7",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a8f09055542995085b374df",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a7f481f5542992e7d278ce3",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 0
+      },
+      {
+        "id": "5ae451bf5542995dadf2431e",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5add21705542990d50227dfb",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5ac05c085542992a796dece4",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ae5c3ff5542990ba0bbb2d7",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ac0a765554299012d1db612",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a75ea4655429976ec32bca2",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5abd15b955429933744ab718",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a7629605542992d0ec06035",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ac31c9d554299741d48a203",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5ae021bd554299025d62a422",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a81f94d55429903bc27ba14",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae407635542996836b02c1d",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a825006554299676cceb257",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ade552f55429939a52fe889",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5a762b24554299109176e699",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a825f0f55429940e5e1a88d",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5ab96191554299743d22eb29",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5a78cdf7554299029c4b5e9f",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ac4bfac5542997ea680caaa",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 0
+      },
+      {
+        "id": "5ae136f655429920d5234325",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab423955542991751b4d687",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae81a7755429952e35eaa1b",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a7281c45542997f827839ef",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5abedf2d5542990832d3a10a",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ac265055542992f1f2b38a9",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae68fb55542996d980e7c00",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ab2bce25542991669774080",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ac3a596554299391541387b",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a84d4285542997b5ce3ff6e",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab2f9ad55429976abd1bbe4",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae0b92b55429924de1b714b",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a8b30c45542995d1e6f1305",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a8ccf10554299653c1aa129",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a77732b55429967ab105183",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ab48f8f55429942dd415f6b",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5abc775b554299700f9d78d6",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ab415485542996a3a969f25",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 2,
+        "em": 0
+      },
+      {
+        "id": "5ae26c32554299495565da65",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5abaf5545542996cc5e49f39",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a77431355429972597f14de",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 0
+      },
+      {
+        "id": "5a78b59d554299148911f958",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a75fa4355429976ec32bcd9",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 0
+      },
+      {
+        "id": "5ae31eb15542992decbdcddb",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a85ffb55542994c784ddbb5",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a7f4bdd5542994857a766e0",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae232525542992decbdcc44",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab5ef9a554299488d4d9a59",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab504f45542990594ba9cce",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a7fe9975542994857a76847",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5ab20b91554299722f9b4ca4",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a81e239554299676cceb133",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a76a59a5542993569682c72",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5aba0b025542994dbf01989b",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5ab764c05542995dae37e911",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a89e20555429946c8d6e9f7",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a88b7735542993e715ac079",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5abba27f5542996606241708",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ab321f9554299194fa9356e",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a8a4bdc55429930ff3c0d8c",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a8074765542996402f6a52d",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a777aaf5542997042120a85",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ac17f4f5542994ab5c67d70",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a74f2da5542993748c89747",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5a7b291655429927d897bf4b",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ac55e785542993e66e82372",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ae2358b5542992decbdcc62",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ae49b0c5542995ad6573dbb",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5add9a995542997545bbbd88",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5ae4da5855429908b632648d",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab764665542993667793fcb",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a7400255542993a88ae2ee6",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a799fc7554299029c4b5f5e",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5ac07a585542996f0d89cbf0",
+        "initial_complete": false,
+        "final_complete": true,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5ade956b554299728e26c743",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 0
+      },
+      {
+        "id": "5a7a3b0e5542990783324ed0",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 1,
+        "em": 1
+      },
+      {
+        "id": "5a7f3d2c55429930675136cb",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a7755ca5542993735360236",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a7cb48a5542996dd594b9a1",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a901c1d5542995651fb50b4",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5ab3dde2554299753aec59d6",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a8a84775542996c9b8d5f19",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a8650d95542994775f60750",
+        "initial_complete": true,
+        "final_complete": true,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a7e01205542997cc2c474ee",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 0
+      },
+      {
+        "id": "5a906a1155429916514e74b5",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      },
+      {
+        "id": "5a8b56c855429950cd6afcbd",
+        "initial_complete": false,
+        "final_complete": false,
+        "added_facts": 0,
+        "em": 1
+      }
+    ],
+    "query_fact_gains": [
+      {
+        "id": "5a81e13255429903bc27b9fb",
+        "query_index": 1,
+        "query": "Francis Drake adventure film release year",
+        "gained_facts": 2
+      },
+      {
+        "id": "5ac42df25542997ea680ca1d",
+        "query_index": 1,
+        "query": "2000 Oklahoma Sooners football team",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a8ee0a35542990e94052ba0",
+        "query_index": 1,
+        "query": "Tom Hardy Like Mike",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a8ee0a35542990e94052ba0",
+        "query_index": 2,
+        "query": "Like Mike cast",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a7e39515542995ed0d166da",
+        "query_index": 1,
+        "query": "Henry T. Elrod birthplace",
+        "gained_facts": 1
+      },
+      {
+        "id": "5abd8eba55429924427fd055",
+        "query_index": 1,
+        "query": "Amara Karan Canadian drama film upcoming",
+        "gained_facts": 2
+      },
+      {
+        "id": "5a86662155429960ec39b68e",
+        "query_index": 1,
+        "query": "Jon Vitti Angry Birds Movie",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a86662155429960ec39b68e",
+        "query_index": 2,
+        "query": "Jon Vitti Angry Birds Movie writer",
+        "gained_facts": 0
+      },
+      {
+        "id": "5abdde8f5542991f66106082",
+        "query_index": 1,
+        "query": "Plastic film cast",
+        "gained_facts": 2
+      },
+      {
+        "id": "5adfc88e554299025d62a353",
+        "query_index": 1,
+        "query": "Sarfraz Ahmed captain after Azhar Ali stepped down",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a79e0445542994f819ef0e7",
+        "query_index": 1,
+        "query": "Yevgeny Kafelnikov birth date",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a79e0445542994f819ef0e7",
+        "query_index": 2,
+        "query": "Allan Stone birth date",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a7f481f5542992e7d278ce3",
+        "query_index": 1,
+        "query": "Baltimore Orioles official name change year",
+        "gained_facts": 1
+      },
+      {
+        "id": "5add21705542990d50227dfb",
+        "query_index": 1,
+        "query": "Who directed Banlieue 13",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ac31c9d554299741d48a203",
+        "query_index": 1,
+        "query": "Leonard Nimoy birth date",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ade552f55429939a52fe889",
+        "query_index": 1,
+        "query": "Sigiriya location country",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a825f0f55429940e5e1a88d",
+        "query_index": 1,
+        "query": "Who hosts The Chase and what was her first TV role?",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a825f0f55429940e5e1a88d",
+        "query_index": 2,
+        "query": "Who hosts The Chase US version?",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ab96191554299743d22eb29",
+        "query_index": 1,
+        "query": "West Ham United move to new home year",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ac4bfac5542997ea680caaa",
+        "query_index": 1,
+        "query": "Onew singer",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ab2f9ad55429976abd1bbe4",
+        "query_index": 1,
+        "query": "Harvey Milk band April Fool's Day 40 Watt Reckoning",
+        "gained_facts": 0
+      },
+      {
+        "id": "5ab2f9ad55429976abd1bbe4",
+        "query_index": 2,
+        "query": "Harvey Milk band April Fools Day 40 Watt Reckoning R.E.M.",
+        "gained_facts": 0
+      },
+      {
+        "id": "5ab415485542996a3a969f25",
+        "query_index": 1,
+        "query": "2001 NFL Draft location",
+        "gained_facts": 2
+      },
+      {
+        "id": "5ae26c32554299495565da65",
+        "query_index": 1,
+        "query": "Third Eye Blind formed city",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a77431355429972597f14de",
+        "query_index": 1,
+        "query": "Rohan Bopanna birth date",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a77431355429972597f14de",
+        "query_index": 2,
+        "query": "Sherwood Stewart birth date",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a75fa4355429976ec32bcd9",
+        "query_index": 1,
+        "query": "Priyanka Chopra Don 2 Time 100",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a75fa4355429976ec32bcd9",
+        "query_index": 2,
+        "query": "Priyanka Chopra Time 100 2016",
+        "gained_facts": 0
+      },
+      {
+        "id": "5ae31eb15542992decbdcddb",
+        "query_index": 1,
+        "query": "Inna college education",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a7f4bdd5542994857a766e0",
+        "query_index": 1,
+        "query": "band lead singer won season finale reality game show premiered 2010 NBC",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a7f4bdd5542994857a766e0",
+        "query_index": 2,
+        "query": "celebrity apprentice season 9 winner",
+        "gained_facts": 0
+      },
+      {
+        "id": "5a7fe9975542994857a76847",
+        "query_index": 1,
+        "query": "Frank Leslie's Illustrated Newspaper founded year",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ab20b91554299722f9b4ca4",
+        "query_index": 1,
+        "query": "Arthur 3: The War of the Two Worlds box office",
+        "gained_facts": 0
+      },
+      {
+        "id": "5ab20b91554299722f9b4ca4",
+        "query_index": 2,
+        "query": "Arthur and the Revenge of Maltazard box office",
+        "gained_facts": 0
+      },
+      {
+        "id": "5aba0b025542994dbf01989b",
+        "query_index": 1,
+        "query": "Freida Pinto birthplace",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a74f2da5542993748c89747",
+        "query_index": 1,
+        "query": "Henry Joost Ariel Schulman Catfish Nev Schulman birth date",
+        "gained_facts": 1
+      },
+      {
+        "id": "5add9a995542997545bbbd88",
+        "query_index": 1,
+        "query": "opening year of Bridgewater Canal",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ac07a585542996f0d89cbf0",
+        "query_index": 1,
+        "query": "Black Gold documentary release year",
+        "gained_facts": 1
+      },
+      {
+        "id": "5ade956b554299728e26c743",
+        "query_index": 1,
+        "query": "High Dyke road runs between it and Colsterworth",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a7a3b0e5542990783324ed0",
+        "query_index": 1,
+        "query": "Walter Camp All-American 1920 Notre Dame Gipper",
+        "gained_facts": 1
+      },
+      {
+        "id": "5a901c1d5542995651fb50b4",
+        "query_index": 1,
+        "query": "query",
+        "gained_facts": 0
+      }
+    ]
+  },
+  "training": {
+    "completed_optimizer_updates": 0,
+    "adam_state_entries": 0,
+    "adapter_tensors_unchanged": 496,
+    "initial_adapter_state_hash": "2fc7423c31ec1d5934f4d4bf13de7f185d48ea82deb3105895860e861016c6f7",
+    "ordinary_first_id": "5ade4b7f55429939a52fe877"
+  },
+  "zero_adapter_exact_replay_rows": 8,
+  "limits": [
+    "No trained-arm evaluations or training gain exists.",
+    "No post-training base hash or fresh-base reload was reached.",
+    "The original run did not retain first-backward gradient values or loss; scale overflow remains a hypothesis.",
+    "Baseline-only fresh development evidence, not a reserved-test result."
+  ]
+}

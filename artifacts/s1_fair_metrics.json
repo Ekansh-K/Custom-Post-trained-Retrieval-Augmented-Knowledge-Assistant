@@ -1,0 +1,28 @@
+{
+  "hybrid": {
+    "retriever": "hybrid",
+    "recall@2": 0.5533333333333333,
+    "recall@5": 0.6816666666666666,
+    "recall@10": 0.7433333333333333,
+    "hit@10": 0.9533333333333334,
+    "em": 0.4666666666666667,
+    "f1": 0.6042201317201317,
+    "citation_support": 0.74375,
+    "n": 300,
+    "n_citation": 80,
+    "model": "Qwen/Qwen3.5-9B"
+  },
+  "closed_book": {
+    "retriever": "closed_book",
+    "recall@2": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "hit@10": 0.0,
+    "em": 0.20666666666666667,
+    "f1": 0.3078740119529593,
+    "citation_support": 0.0,
+    "n": 300,
+    "n_citation": 80,
+    "model": "Qwen/Qwen3.5-9B"
+  }
+}

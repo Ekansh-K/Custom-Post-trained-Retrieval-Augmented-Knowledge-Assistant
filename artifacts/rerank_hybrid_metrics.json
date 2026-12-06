@@ -1,0 +1,23 @@
+{
+  "tag": "rerank_hybrid",
+  "adapter": "artifacts/s1_sft",
+  "reranker": "BAAI/bge-reranker-base",
+  "pool_retriever": "hybrid",
+  "pool_k": 100,
+  "k": 10,
+  "em": 0.5,
+  "f1": 0.6307016132016132,
+  "rerank_sec": 98.37319135665894,
+  "gen_sec": 288.95309019088745,
+  "n": 300,
+  "recall": 0.85,
+  "hit": 0.9866666666666667,
+  "ndcg": 0.844970789412397,
+  "both_gold_rate": 0.7133333333333334,
+  "slices": {
+    "all": 214,
+    "partial": 82,
+    "zero": 4,
+    "empty": 0
+  }
+}

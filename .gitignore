@@ -1,0 +1,61 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Secrets, tokens & credentials (never commit)
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Large generated data, indexes, checkpoints, model weights & scratch runs
+scratch/
+data/processed/
+data/indexes/
+data/raw/
+data/s1/
+data/s2/
+data/s3/
+data/s4/
+data/s5/
+data/rag_sft/
+data/rft/
+checkpoints/
+wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.zip
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# OS & editor files
+.DS_Store
+*.swp
+*.swo
+*~

@@ -1,0 +1,367 @@
+{
+  "source_hash": "6b91f602dc7e7410cf26a921e4025a3080621ca25478ab6736416d52eb56f56b",
+  "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+  "curation": {
+    "reasons": {
+      "eligible": 119,
+      "no_original_verified_trace": 86,
+      "no_visible_query_with_fact_gain": 51
+    },
+    "paired_questions": 119,
+    "changed_questions": 13,
+    "original_search_questions": 58,
+    "grounded_search_questions": 58
+  },
+  "changed_training_updates": 13,
+  "equal_question_order_and_updates": true,
+  "compute_matched": false,
+  "baseline_correct": 45,
+  "arms": {
+    "original": {
+      "updates": 128,
+      "correct": 45,
+      "n": 128,
+      "searched": 0,
+      "search_calls": 0,
+      "correct_searched": 0,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "action_tokens": 2146,
+      "context_tokens": 64743,
+      "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+      "final_hash": "7920651f96c1f494d346b6c68aa38b4f893d6995af0dea3cdcc308e60f381427",
+      "exact_reload_outputs": true,
+      "vs_baseline": {
+        "delta": 0.0,
+        "ci95_lo": -0.0546875,
+        "ci95_hi": 0.0546875,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5adcf98255429947343537e9",
+          "5ae1aed65542997f29b3c0ff",
+          "5ab413e55542996a3a969f1b",
+          "5ab373d6554299233954ff53",
+          "5a7642a05542992d0ec06072",
+          "5aba8f7b55429901930fa832"
+        ],
+        "lost_ids": [
+          "5abba5e75542992ccd8e7f64",
+          "5ab708c25542991d32223763",
+          "5a77251055429966f1a36ca5",
+          "5ab53b48554299488d4d9919",
+          "5ae73a195542991e8301cbfd",
+          "5ae060415542993d6555eb19"
+        ]
+      },
+      "real_vs_distractor": {
+        "delta": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [],
+        "lost_ids": []
+      },
+      "real_vs_distractor_searched": null,
+      "gradient_norm_range": [
+        0.30697426199913025,
+        23.6451473236084
+      ],
+      "first_update_elapsed_seconds": 60.06603777700002,
+      "last_update_elapsed_seconds": 131.20640595700002
+    },
+    "grounded": {
+      "updates": 128,
+      "correct": 47,
+      "n": 128,
+      "searched": 0,
+      "search_calls": 0,
+      "correct_searched": 0,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "action_tokens": 2138,
+      "context_tokens": 64662,
+      "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+      "final_hash": "a55877ce4eecd7f6fefb2d1e5f8413826f7847f96d3ff903599665e3ed9c487a",
+      "exact_reload_outputs": true,
+      "vs_baseline": {
+        "delta": 0.015625,
+        "ci95_lo": -0.0234375,
+        "ci95_hi": 0.0625,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8a30ad5542992d82986eec",
+          "5ab413e55542996a3a969f1b",
+          "5ab373d6554299233954ff53",
+          "5a7642a05542992d0ec06072",
+          "5aba8f7b55429901930fa832"
+        ],
+        "lost_ids": [
+          "5a8f11fd554299458435d544",
+          "5ab53b48554299488d4d9919",
+          "5ae73a195542991e8301cbfd"
+        ]
+      },
+      "real_vs_distractor": {
+        "delta": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [],
+        "lost_ids": []
+      },
+      "real_vs_distractor_searched": null,
+      "gradient_norm_range": [
+        0.2530186176300049,
+        20.253175735473633
+      ],
+      "first_update_elapsed_seconds": 255.9136671660001,
+      "last_update_elapsed_seconds": 332.308403042
+    }
+  },
+  "grounded_vs_original": {
+    "delta": 0.015625,
+    "ci95_lo": -0.0234375,
+    "ci95_hi": 0.0625,
+    "n": 128,
+    "n_boot": 2000,
+    "gained_ids": [
+      "5abba5e75542992ccd8e7f64",
+      "5ab708c25542991d32223763",
+      "5a8a30ad5542992d82986eec",
+      "5a77251055429966f1a36ca5",
+      "5ae060415542993d6555eb19"
+    ],
+    "lost_ids": [
+      "5adcf98255429947343537e9",
+      "5a8f11fd554299458435d544",
+      "5ae1aed65542997f29b3c0ff"
+    ]
+  },
+  "performance_claim": false,
+  "final_test_loaded": false,
+  "provenance": {
+    "source_hash_recomputed": "6b91f602dc7e7410cf26a921e4025a3080621ca25478ab6736416d52eb56f56b",
+    "input_sha256": "06337d2b0fc6f2be92a783ecf00524562752c13fc3ab9fa49546dc53c0bdb32f",
+    "returned_source_files_exact": 17,
+    "manifest_config_exact": true,
+    "kernel": "ekanshgit/ta-hotpot-repair-grounded-ablation",
+    "version": 1,
+    "account": 3,
+    "local_source_differences": [
+      "src/posttrain/rl/grounded.py"
+    ],
+    "auditor_imported_from_accepted_sources": true,
+    "collection": {
+      "first_transfer_exit": 143,
+      "resumed_transfer_exit": 0,
+      "kernel_failure": false,
+      "first_log": "collect.log",
+      "resumed_log": "collect-resume.log"
+    }
+  },
+  "runtime": {
+    "arms": {
+      "original": {
+        "updates": 128,
+        "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+        "final_hash": "7920651f96c1f494d346b6c68aa38b4f893d6995af0dea3cdcc308e60f381427",
+        "exact_reload": true,
+        "correct": 45,
+        "action_tokens": 2146,
+        "compute_matched": false
+      },
+      "grounded": {
+        "updates": 128,
+        "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+        "final_hash": "a55877ce4eecd7f6fefb2d1e5f8413826f7847f96d3ff903599665e3ed9c487a",
+        "exact_reload": true,
+        "correct": 47,
+        "action_tokens": 2138,
+        "compute_matched": false
+      }
+    },
+    "seconds": 456.1771101469999,
+    "performance_claim": false,
+    "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e"
+  },
+  "runtime_manifest": {
+    "config": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "dataset_id": "hotpotqa/hotpot_qa",
+      "dataset_config": "distractor",
+      "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+      "seed": 42,
+      "adapter": null,
+      "modes": [
+        "search"
+      ],
+      "train_rows": 256,
+      "dev_rows": 128,
+      "num_generations": 4,
+      "max_updates": 4,
+      "max_attempts": 24,
+      "max_train_seconds": 900,
+      "max_context": 1536,
+      "max_prompt_tokens": 768,
+      "max_new_tokens": 96,
+      "max_observation_tokens": 256,
+      "passage_tokens": 96,
+      "k": 3,
+      "max_searches": 2,
+      "learning_rate": 1e-05,
+      "beta": 0.02,
+      "clip": 0.2,
+      "grad_clip": 1.0,
+      "lora_r": 8,
+      "dependencies": [
+        "transformers==4.57.1",
+        "peft==0.17.1",
+        "accelerate==1.10.1",
+        "datasets==4.3.0",
+        "bm25s==0.3.11",
+        "pyyaml"
+      ],
+      "claim": "Single-seed paired-question original versus grounded SFT continuation from identical SFT128 weights, equal updates and order, differing token counts; development evidence only",
+      "profiles": {
+        "grounded-ablation": {
+          "experiment": "grounded-ablation",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 128,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 2400,
+          "claim": "Single-seed paired-question original versus grounded SFT continuation from identical SFT128 weights, equal updates and order, differing token counts; development evidence only"
+        },
+        "format-smoke": {
+          "modes": [
+            "search"
+          ],
+          "warmstart_steps": 24,
+          "warmstart_lr": 0.0001,
+          "format_penalty": 0.0,
+          "max_updates": 8,
+          "max_attempts": 32
+        },
+        "tool-diagnosis": {
+          "experiment": "tool-diagnosis",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "train_probe_rows": 64,
+          "max_diagnostic_seconds": 2400,
+          "claim": "Frozen-weight parent replay, matched-length evidence distraction, paired oracle reader diagnostic and opening-tag likelihood probes; no training or final-test scoring"
+        },
+        "controlled-pilot": {
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "warmstart_steps": 128,
+          "warmstart_lr": 0.0001,
+          "sft_control_steps": 64,
+          "format_penalty": 0.0,
+          "max_updates": 64,
+          "max_attempts": 192,
+          "max_train_seconds": 1200,
+          "claim": "Single-seed bounded-corpus development comparison of outcome RL, shared SFT baseline, and additional SFT; not a 9B replication or final-test claim"
+        }
+      },
+      "experiment": "grounded-ablation",
+      "audit_rows": 128,
+      "ablation_steps": 128,
+      "warmstart_lr": 0.0001,
+      "max_ablation_seconds": 2400,
+      "profile": "grounded-ablation",
+      "runtime_env": {
+        "CUDA_VISIBLE_DEVICES": "0",
+        "TOKENIZERS_PARALLELISM": "false",
+        "HF_HUB_DISABLE_XET": "1",
+        "WANDB_DISABLED": "true",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "JAX_PLATFORMS": "cpu",
+        "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+      },
+      "source_hash": "6b91f602dc7e7410cf26a921e4025a3080621ca25478ab6736416d52eb56f56b"
+    },
+    "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+    "device": "Tesla T4",
+    "final_test_loaded": false,
+    "equal_updates_and_question_order": true,
+    "compute_matched": false
+  },
+  "training_loss_allocation": {
+    "original": {
+      "updates": 128,
+      "first_action_counts": {
+        "search": 63,
+        "answer": 65
+      },
+      "first_decision_loss_coefficient_sums": {
+        "search": 2.991307537367234,
+        "answer": 6.277456693633161
+      },
+      "search_fraction_of_first_decision_coefficients": 0.32272991984869775,
+      "interpretation": "Coefficients in token-mean supervised loss; neither search probabilities nor measured gradients."
+    },
+    "grounded": {
+      "updates": 128,
+      "first_action_counts": {
+        "search": 63,
+        "answer": 65
+      },
+      "first_decision_loss_coefficient_sums": {
+        "search": 3.012593634618489,
+        "answer": 6.277456693633161
+      },
+      "search_fraction_of_first_decision_coefficients": 0.32428173456251314,
+      "interpretation": "Coefficients in token-mean supervised loss; neither search probabilities nor measured gradients."
+    }
+  },
+  "first_tool_decision": {
+    "opening_tag_ids": {
+      "search": [
+        27,
+        1836,
+        29
+      ],
+      "answer": [
+        27,
+        9217,
+        29
+      ]
+    },
+    "decision_token_offset": 1,
+    "contexts_and_targets_identical_across_arms": true
+  },
+  "earlier_full_pool_control_training_mix": {
+    "updates": 64,
+    "first_action_counts": {
+      "search": 41,
+      "answer": 23
+    },
+    "first_decision_loss_coefficient_sums": {
+      "search": 1.911862555281872,
+      "answer": 2.310620343708579
+    },
+    "search_fraction_of_first_decision_coefficients": 0.4527815981774555,
+    "interpretation": "Coefficients in token-mean supervised loss; neither search probabilities nor measured gradients."
+  },
+  "excluded_original_search_demonstrations": 51
+}

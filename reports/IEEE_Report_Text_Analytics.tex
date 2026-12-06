@@ -1,0 +1,356 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{mathptmx}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{url}
+\usepackage{microtype}
+\usepackage{flushend}
+
+\graphicspath{{figures/}}
+
+\begin{document}
+
+\title{LLM Post-Training and Performance Optimization for a Retrieval-Augmented Knowledge Assistant}
+
+\author{%
+{\small\setlength{\tabcolsep}{7pt}%
+\begin{tabular}{@{}ccc@{}}
+\textbf{Akshita Dindukurthi} & \textbf{C. Harshith Reddy} & \textbf{Ekansh Khullar}\\
+\textit{Artificial Intelligence and Data Science} & \textit{Artificial Intelligence and Data Science} & \textit{Artificial Intelligence and Data Science}\\
+\textit{Amrita Vishwa Vidyapeetham} & \textit{Amrita Vishwa Vidyapeetham} & \textit{Amrita Vishwa Vidyapeetham}\\
+BL.AI.U4AID24004 & BL.AI.U4AID24015 & BL.AI.U4AID24075
+\end{tabular}}%
+}
+
+\maketitle
+
+\begin{abstract}
+Open-book multi-hop question answering exposes severe reliability failures in unadapted language models, including rambling past turn budgets, wasting searches on unfocused queries, premature abstentions, and truncated evidence retrieval. We present an end-to-end post-training and systems optimization pipeline for \texttt{Qwen/Qwen3.5-9B} operating as a retrieval-augmented knowledge assistant over a 20,855-passage HotpotQA corpus. Our methodology combines hybrid lexical-dense retrieval with cross-encoder reranking, 256-token passage preservation, graceful search-cap recovery, and two parameter-efficient LoRA post-training architectures: (i) a unified two-stage policy trained via Rejection-Sampled Reasoning-Trace Fine-Tuning (RFT, 427 verified multi-hop trajectories) followed by native-BF16 multi-turn Dr.~GRPO/DAPO reinforcement learning (\texttt{stage2\_drgrpo\_step\_060}), and (ii) a single-model dynamic LoRA adapter-gated policy (\texttt{g2\_gated\_v2}) that toggles a post-trained extraction adapter on one shared 9B backbone. On a strictly held-out 500-question HotpotQA final test set, the unadapted base checkpoint achieves 28.40\% exact match (EM), 0.3645 token F1, 191 aborts, and 193 abstentions. Unified Dr.~GRPO RL raises final test accuracy to 58.60\% EM (a \textbf{+106.3\%} relative gain, $2.06\times$ the base score) and 0.7295 F1 with 0 aborts and 175 search calls. Adapter-gated post-training reaches 60.80\% EM (a \textbf{+114.1\%} relative gain, $2.14\times$ the base score) and 0.7566 F1 with 0 aborts, 6 abstentions, and 90.6\% gold support visibility.
+\end{abstract}
+
+\begin{IEEEkeywords}
+large language models, post-training, retrieval-augmented generation, reinforcement learning, Dr.~GRPO, LoRA adapter gating, multi-hop question answering
+\end{IEEEkeywords}
+
+\section{Introduction}
+Retrieval-augmented generation (RAG) connects large language models (LLMs) to external document collections so answers stay grounded in verifiable text rather than static pretraining memory \cite{lewis2020rag}. On single-hop lookups, retrieving one top passage often suffices. Multi-hop knowledge tasks such as HotpotQA \cite{yang2018hotpotqa} are substantially harder because answering requires chaining facts across multiple documents: a bridge question requires spotting an intermediate entity in the first passage before issuing a follow-up query, and a comparison question requires gathering attributes for two subjects before returning a concise verdict.
+
+Deploying an unadapted open-weight LLM directly inside an interactive RAG loop fails for four concrete reasons. First, lexical retrieval with short passage truncation frequently cuts off the supporting sentence that names the bridge entity. Second, even when given explicit search and answer instructions, an unadapted model rambles past practical turn-length caps on off-topic reasoning without issuing a search or specific answer. Third, hitting a fixed search cap after unfocused queries causes abrupt empty aborts rather than a grounded fallback reply. Fourth, even when the base model finishes within all limits, it often stops halfway at the bridge entity (e.g., answering \textit{``Alfond Stadium''} when asked for the playing field surface \textit{``FieldTurf''}) or gives up prematurely (\textit{``Information not provided in the text''}) instead of searching.
+
+To solve these failures without training a monolithic model from scratch or serving two separate 9B models in GPU memory, we design a post-training and performance optimization stack around \texttt{Qwen/Qwen3.5-9B} \cite{qwen2025}. Our goal is to post-train and optimize a retrieval-augmented language model so it decides when to search, issues targeted multi-hop queries across large document collections, reads retrieved evidence reliably, and produces concise, grounded answers. Specifically, we develop and compare two parameter-efficient LoRA \cite{hu2022lora} post-training designs:
+\begin{enumerate}
+    \item \textbf{Unified Two-Stage Post-Training (\texttt{stage2\_drgrpo\_step\_060}).} We collect verified multi-hop trajectories from the training set, perform Stage~1 Rejection-Sampled Reasoning-Trace Fine-Tuning (RFT), and apply Stage~2 native-BF16 multi-turn Dr.~GRPO/DAPO reinforcement learning \cite{liu2025drgrpo,yu2025dapo} with a verifiable composite reward.
+    \item \textbf{Single-Model Adapter-Gated Post-Training (\texttt{g2\_gated\_v2}).} We load one shared 9B backbone in GPU memory, disable the LoRA adapter during multi-hop reasoning and search exploration, and dynamically enable a post-trained short-answer SFT LoRA adapter for concise grounded extraction over deduplicated passages.
+\end{enumerate}
+
+All hyperparameter tuning and checkpoint selection stay strictly on our training and validation sets before running a single evaluation on a disjoint 500-question final test set.
+
+\section{Related Work}
+Early RAG architectures paired dense bi-encoders with sequence-to-sequence generators trained end to end \cite{lewis2020rag}. For multi-hop benchmarks such as HotpotQA \cite{yang2018hotpotqa}, interleaving step-by-step reasoning traces with iterative search calls, popularized by ReAct \cite{yao2023react}, allowed models to decompose bridge questions across turns. Subsequent adaptation methods showed that training models to judge retrieved evidence outperforms prompting alone. Self-RAG \cite{asai2024selfrag} introduced reflection tokens for adaptive retrieval and critique, while RAFT \cite{zhang2024raft} trained generators on mixtures of relevant and distractor passages to harden open-book reading.
+
+Recent advances in LLM post-training rely on reinforcement learning with verifiable rewards (RLVR). Group Relative Policy Optimization (GRPO) \cite{shao2024deepseekmath} removed the separate value-critic model by comparing sampled rollouts directly within a group, powering strong reasoning emergence in DeepSeek-R1 \cite{deepseek2025r1}. Search-R1 \cite{jin2025searchr1} extended RLVR to interactive search by masking retrieved passage tokens from policy gradients so training reinforces only assistant queries and answers. Because standard GRPO introduces length and difficulty bias, Dr.~GRPO \cite{liu2025drgrpo} removes standard-deviation division and normalizes gradients by a fixed token-length constant, while DAPO \cite{yu2025dapo} introduces asymmetric clipping (\texttt{clip-higher}) and dynamic skipping of zero-variance prompt groups.
+
+On the retrieval and systems side, combining lexical BM25 \cite{robertson2009bm25} with dense embeddings such as BGE \cite{xiao2024bge} through Reciprocal Rank Fusion (RRF) \cite{cormack2009rrf} improves recall across both exact entity names and paraphrases, while cross-encoder rerankers sharpen top-$k$ precision. Because \texttt{Qwen/Qwen3.5-9B} mixes standard attention with Gated DeltaNet linear-attention layers \cite{yang2025gateddeltanet}, Triton linear-attention kernels and selective logit computation are essential for fast single-GPU RL.
+
+\section{Data, Retrieval, and Post-Training Methods}
+
+\subsection{Dataset Splits and Evaluation Setup}
+To prevent leakage between training, model selection, and final reporting, we partition HotpotQA \cite{yang2018hotpotqa} into three strictly disjoint subsets verified by SHA-256 hashes:
+\begin{itemize}
+    \item \textbf{Training set:} 512 questions paired with a 5,038-passage open-book corpus, used exclusively to harvest verified multi-hop trajectories for Stage~1 RFT and hard mixed-outcome prompt groups for Stage~2 RL. Because we adapt a pretrained 9B model via compact LoRA weights rather than training from scratch, 512 training questions suffice to calibrate search and answering behavior.
+    \item \textbf{Validation set:} 256 questions (hash prefix \texttt{3a07a3ac}) over a 20,855-passage corpus, used for all SFT rank/epoch ablations and RL checkpoint selection.
+    \item \textbf{Final test set:} 500 strictly unseen questions from HotpotQA validation (400 bridge, 100 comparison; ID hash \texttt{86c8105f}, corpus hash \texttt{23b96fcc}) over a 20,855-passage corpus with zero missing gold titles and zero overlap with training or validation. This set is evaluated once after all models are finalized.
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_report.pdf}
+\caption{System inference loop (left) and end-to-end two-stage post-training and evaluation pipeline (right). Both post-trained checkpoints share the same 256-token hybrid retrieval and graceful recovery stack, isolating the trade-off between a single unified RL policy and dynamic LoRA adapter gating.}
+\label{fig:architecture}
+\end{figure*}
+
+\subsection{Structured Action Format and Retrieval Optimizations}
+An open-weight LLM generates text tokens and cannot query a corpus independently; search happens because our runtime loop parses structured XML tags on every turn:
+\begin{itemize}
+    \item \texttt{<think>...</think>}: an internal reasoning scratchpad where the model checks current passages and identifies any missing bridge entity (not scored as the final answer).
+    \item \texttt{<search>...</search>}: a tool call instructing the runtime loop to query the retriever and inject the top-3 new passages into context (capped at 2 hops).
+    \item \texttt{<answer>...</answer>}: the final concise span extracted as the user-facing answer.
+\end{itemize}
+Both the untouched base model and our post-trained models receive these instructions; post-training calibrates \textit{when} to search, how short to keep reasoning, and how to extract concise spans.
+
+Fig.~\ref{fig:architecture}A summarizes the multi-hop inference loop. Whereas the base setup (\texttt{base\_raw\_96\_bm25}) uses lexical BM25 with 96-token passage cropping and stops with empty output when the 2-search cap is hit, our optimized retrieval and environment stack introduces three upgrades:
+\begin{enumerate}
+    \item \textbf{256-token passage preservation:} Expanding passage windows from 96 to 256 tokens (768-token observation cap) retains multi-sentence bridge facts that were previously truncated.
+    \item \textbf{Hybrid BM25 + dense RRF + cross-encoder reranking:} Each query retrieves the top-20 BM25 and top-20 dense \texttt{BAAI/bge-small-en-v1.5} candidates, merges them with Reciprocal Rank Fusion \cite{cormack2009rrf}, and scores the merged candidates with \texttt{BAAI/bge-reranker-v2-m3} to surface the top $k=3$ passages, with query-level caching to avoid duplicate encoding.
+    \item \textbf{Graceful search-cap recovery:} When the assistant reaches its 2-search cap, the environment injects a masked prompt requesting one final grounded \texttt{<answer>} turn rather than aborting with empty output.
+\end{enumerate}
+
+\subsection{Parameter-Efficient LoRA and Stage 1 Rejection-Sampled FT (RFT)}
+Supervised Fine-Tuning (SFT) directly on \texttt{(question -> short answer)} pairs teaches concise formatting but strips away step-by-step reasoning, hurting multi-hop search queries. We therefore use Rejection-Sampled Fine-Tuning (RFT): sampling $G=4$ multi-hop attempts across the 512 training questions and retaining only trajectories that achieve exact match with valid \texttt{<think>}, \texttt{<search>}, and \texttt{<answer>} structure yields 427 unique verified trajectories (167 with search calls).
+
+Rather than updating all 9 billion weights, we freeze the pretrained backbone $W$ and attach low-rank LoRA adapters ($\Delta W = BA$, $r=8$, $\alpha=16$, 86.6~MB on disk) to 12 linear projections per block across attention (\texttt{q, k, v, o}), MLP (\texttt{gate, up, down}), and Gated DeltaNet layers (\texttt{in\_proj\_qkv/z/a/b, out\_proj}). Cross-entropy loss is masked strictly to assistant action tokens ($m_t = 1$) so gradients never memorize retrieved Wikipedia passages:
+\begin{equation}
+\mathcal{L}_{\text{SFT}}(\theta) = -\frac{1}{\sum_{t=1}^{T} m_t} \sum_{t=1}^{T} m_t \log \pi_{\theta}(y_t \mid y_{<t}, x).
+\label{eq:sft}
+\end{equation}
+Training runs on dual T4 GPUs using FP16 \texttt{torch.autocast}, \texttt{enable\_input\_require\_grads()}, and dynamic \texttt{GradScaler} scaling. Over one balanced epoch (427 updates, $\text{lr} = 10^{-5}$), action-masked loss drops smoothly from 0.1701 (first 16 steps) to 0.0920 (last 16 steps) with zero FP16 overflow retries.
+
+\subsection{Stage 2: Native-BF16 Multi-Turn Dr.~GRPO / DAPO RL}
+Stage~1 RFT only copies winning traces; it never explicitly penalizes wasted searches, verbose chains, or hesitant abstentions. From the 512 training questions, we isolate 58 mixed-EM prompt groups (where some rollouts get EM=1 and others get EM=0) and 84 mixed-F1 groups.
+
+Starting from the winning Stage~1 LoRA checkpoint (\texttt{S1-427}), we run critic-free multi-turn RL with $G=4$ rollouts per question. Each completed trajectory $\tau$ receives a verifiable composite reward:
+\begin{equation}
+R(\tau) = 0.5\,\mathrm{EM}(\tau) + 0.5\,\mathrm{F1}(\tau) - \sum_{c \in \mathcal{P}} w_c\,\mathbb{I}_c(\tau),
+\label{eq:reward}
+\end{equation}
+where $\mathcal{P}$ penalizes malformed tags ($0.25$), hitting the 2-search cap ($0.20$), abstentions ($0.15$), and duplicate search queries ($0.05$). Following Dr.~GRPO \cite{liu2025drgrpo}, unbiased group advantages subtract only the group mean without standard-deviation scaling:
+\begin{equation}
+A_i = R(\tau_i) - \frac{1}{G}\sum_{j=1}^{G} R(\tau_j).
+\label{eq:adv}
+\end{equation}
+Groups where all 4 rollouts tie ($\max_i R_i - \min_i R_i < 10^{-6}$) are dynamically skipped \cite{yu2025dapo}. Over each retained group, we optimize the asymmetric DAPO-clipped Dr.~GRPO objective with fixed length normalization $L=64$ and a non-negative $k_3$ KL anchor ($\beta = 0.02$) against the frozen Stage~1 reference LoRA $\pi_{\text{ref}}$:
+\begin{align}
+\mathcal{J}_{\text{RL}}(\theta) &= \frac{1}{G L} \sum_{i=1}^{G} \sum_{t \in \mathcal{A}_i} \Big[ \min\!\big(r_{i,t} A_i,\, \tilde{r}_{i,t} A_i\big) \nonumber\\
+&\qquad\qquad - \beta \big(e^{\Delta_{i,t}} - \Delta_{i,t} - 1\big) \Big],
+\label{eq:drgrpo}
+\end{align}
+where $\tilde{r}_{i,t} = \mathrm{clip}(r_{i,t}, 1-\epsilon_{\text{lo}}, 1+\epsilon_{\text{hi}})$, $\mathcal{A}_i$ denotes assistant action tokens, $r_{i,t} = \pi_{\theta}(y_{i,t}) / \pi_{\text{old}}(y_{i,t})$, $\epsilon_{\text{lo}} = 0.20$, $\epsilon_{\text{hi}} = 0.28$, and $\Delta_{i,t} = \log \pi_{\text{ref}}(y_{i,t}) - \log \pi_{\theta}(y_{i,t})$.
+
+\subsection{Single-Model Dynamic LoRA Adapter Gating}
+Exploratory multi-hop search benefits from broad pretrained world knowledge, while final answer extraction benefits from tight short-span SFT alignment. Rather than loading two separate 9B models in memory, our adapter-gated architecture (\texttt{g2\_gated\_v2}) attaches one 86.6~MB short-answer SFT LoRA adapter to one shared \texttt{Qwen/Qwen3.5-9B} backbone:
+\begin{itemize}
+    \item \textbf{Phase A (Exploration, LoRA disabled):} Using PEFT's \texttt{disable\_adapter()}, the backbone performs multi-hop reasoning and search over the hybrid+rerank retriever, deduplicating all retrieved passages.
+    \item \textbf{Phase B (Grounded Extraction, LoRA enabled):} Re-enabling the post-trained SFT LoRA adapter in-place extracts a short, grounded answer span (10.4 mean tokens) from the deduplicated evidence set.
+\end{itemize}
+
+\section{Experimental Setup and Performance Optimizations}
+
+\subsection{Evaluation Metrics}
+We evaluate all checkpoints with official HotpotQA text normalization (lowercasing, stripping punctuation, English articles, and extra whitespace) across four metrics:
+\begin{itemize}
+    \item \textbf{Exact Match (EM):} Strict binary match after normalization (e.g., for gold \textit{``FieldTurf''}, \textit{``FieldTurf''} scores EM=1.0 while \textit{``FieldTurf artificial surface''} scores EM=0.0).
+    \item \textbf{Token F1 (F1):} Word-level harmonic mean of precision and recall, awarding partial credit when the core answer is present (e.g., \textit{``FieldTurf surface''} scores F1=0.67; \textit{``Alfond Stadium''} scores F1=0.00).
+    \item \textbf{Support visibility:} Share of questions where all gold supporting documents appear in context.
+    \item \textbf{Aborts, abstentions, and search calls:} Operational reliability metrics counting empty turn-cap or search-cap aborts, refusal replies (\textit{``Information not provided''}), and total follow-up search calls.
+\end{itemize}
+Because production RAG systems enforce per-turn token caps (128 tokens on base) and search caps (2 hops) to bound latency, tracking aborts alongside EM and F1 directly exposes whether a model obeys operational budgets.
+
+\subsection{Hardware and Notable Training / Inference Optimizations}
+All experiments use \texttt{Qwen/Qwen3.5-9B} (revision \texttt{c2022362}). Stage~1 RFT SFT and all 500-question final test evaluations run on dual NVIDIA Tesla T4 GPUs (4-bit NF4 base, FP16 compute, FP32 LoRA). Stage~2 multi-turn Dr.~GRPO RL runs in native BF16 on one NVIDIA A100-SXM4-40GB GPU (80 updates from 126 attempted groups with 46 dynamic skips in 39.6 minutes). Four notable optimizations accelerated training and inference without affecting accuracy:
+\begin{itemize}
+    \item \textbf{Fast linear-attention kernels (\texttt{flash-linear-attention} v0.6.1):} Replaced slow PyTorch fallbacks on Qwen3.5 Gated DeltaNet layers, cutting steady-state RL step time from over 75~s down to 11--21~s on an A100.
+    \item \textbf{Batched Turn-1 rollouts:} Generated all $G=4$ initial multi-hop attempts in one padded GPU forward pass instead of sequentially.
+    \item \textbf{Selective action-token logits (\texttt{logits\_to\_keep}):} Projected only the $\sim$55 generated action tokens through the 248K-vocabulary head instead of full 3,000-token contexts, cutting LM-head memory $\sim 40\times$ and capping peak A100 VRAM at 19.89~GiB.
+    \item \textbf{Dual-adapter PEFT and query caching:} Hosted both the trainable RL adapter and frozen Stage~1 reference adapter on one shared BF16 backbone (saving $\sim$18~GB VRAM) and cached repeated retrieval queries.
+\end{itemize}
+
+\section{Results}
+
+\subsection{Post-Training Dynamics and Validation Checkpoint Selection}
+Fig.~\ref{fig:train_curves} shows the training telemetry for both stages. In Stage~1 (Fig.~\ref{fig:train_curves}A), action-masked cross-entropy declines from 0.1701 to 0.0920 over 427 updates with zero FP16 overflows. Across four Stage~1 ablations on the 256-question validation set (Fig.~\ref{fig:dev_ckpts}A and Table~\ref{tab:dev_selection}), one balanced epoch at rank $r=8$ (\texttt{S1-427}) reaches 78.52\% EM and 0.8623 F1, outperforming both truncated search-repeated training (\texttt{S1-256}, 76.17\% EM) and higher-capacity $r=16$ schedules (\texttt{S1-r16-1ep} 77.34\%, \texttt{S1-r16-2ep} 77.73\%).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_report.pdf}
+\caption{Post-training learning curves. Left: Stage~1 Rejection-Sampled LoRA SFT action-masked loss over 427 steps on dual T4 GPUs (0 FP16 overflows). Right: Stage~2 native-BF16 multi-turn Dr.~GRPO RL rolling composite reward, rollout F1, and $k_3$ KL divergence over 80 policy updates on an A100-40GB.}
+\label{fig:train_curves}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig3_report.pdf}
+\caption{Validation-set checkpoint selection (256 questions). Left: Stage~1 LoRA rank and epoch ablations identify \texttt{S1-427} ($r=8$, 1 epoch) as the strongest initializer. Right: Stage~2 Dr.~GRPO RL improves token F1 and peaks at step 60 (78.91\% EM, 0.8682 F1, 0 aborts) while trimming total search calls from 92 to 81.}
+\label{fig:dev_ckpts}
+\end{figure*}
+
+Initializing Stage~2 Dr.~GRPO RL from \texttt{S1-427} yields steady online improvement across 80 updates (Fig.~\ref{fig:train_curves}B): comparing the first 20 versus last 20 updates, mean composite reward rises from 0.3249 to 0.4495, rollout EM rises from 27.5\% to 38.8\%, rollout F1 rises from 0.4473 to 0.5628, and abstentions fall from 14 to 10 while $k_3$ KL stays tightly bounded ($\text{mean KL}_{\text{last 20}} = 0.0103$, $\max \text{KL} = 0.0299$, 0 NaNs). On the validation set (Fig.~\ref{fig:dev_ckpts}B and Table~\ref{tab:dev_selection}), RL improves from Stage~1 BF16 (200/256, 0.8565 F1, 92 calls) to its peak at \texttt{stage2\_drgrpo\_step\_060} (202/256, 78.91\% EM, 0.8682 F1, 0 aborts, 81 calls) before slight over-optimization at step 80. We lock \texttt{stage2\_drgrpo\_step\_060} alongside \texttt{g2\_gated\_v2} (204/256, 79.69\% EM, 0.8747 F1 on validation) for final testing.
+
+\begin{table}[t]
+\centering
+\caption{Post-Training Checkpoint Selection on the Validation Set (256 Qs)}
+\label{tab:dev_selection}
+\setlength{\tabcolsep}{3.5pt}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Checkpoint & EM (\%) & F1 & Calls & Abrt \\
+\midrule
+Stage 1: \texttt{S1-256} ($r=8$, 224q) & 76.17 (195) & 0.8372 & 105 & 0 \\
+Stage 1: \texttt{S1-r16-1ep} ($r=16$, 1ep) & 77.34 (198) & 0.8567 & 98 & 0 \\
+Stage 1: \texttt{S1-r16-2ep} ($r=16$, 2ep) & 77.73 (199) & 0.8554 & 98 & 1 \\
+Stage 1: \texttt{S1-427} ($r=8$, 1ep) & 78.52 (201) & 0.8623 & 90 & 0 \\
+\midrule
+Stage 2: Step 0 (S1 BF16) & 78.13 (200) & 0.8565 & 92 & 0 \\
+Stage 2: Step 20 & 78.13 (200) & 0.8617 & 84 & 0 \\
+Stage 2: Step 40 & 78.13 (200) & 0.8697 & 81 & 0 \\
+\textbf{Stage 2: Step 60 (Selected)} & \textbf{78.91 (202)} & \textbf{0.8682} & \textbf{81} & \textbf{0} \\
+Stage 2: Step 80 & 78.13 (200) & 0.8584 & 78 & 0 \\
+\midrule
+\textbf{Adapter-Gated (\texttt{g2\_gated\_v2})} & \textbf{79.69 (204)} & \textbf{0.8747} & 92 & \textbf{0} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Held-Out 500-Question Final Test Evaluation}
+Table~\ref{tab:final500} and Fig.~\ref{fig:final500} present the final evaluation across our three checkpoints on the 500-question HotpotQA final test set. Because HotpotQA validation contains exclusively hard multi-hop questions (unlike the mixed-difficulty training split used for validation), absolute EM is lower across all models, yet the relative gains over the untouched base model exceed 100\%.
+
+\begin{table*}[t]
+\centering
+\caption{Held-Out 500-Question HotpotQA Final Test Results (20,855-Passage Open-Book Corpus)}
+\label{tab:final500}
+\setlength{\tabcolsep}{5pt}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Checkpoint & Overall EM & F1 & Bridge EM & Comp.\ EM & Relative Gain vs Base & Support & Calls & Aborts & Abst. \\
+\midrule
+\texttt{base\_raw\_96\_bm25} (Untouched 9B) & 28.40\% (142) & 0.3645 & 25.50\% & 40.00\% & Baseline & 32.0\% & 149 & 191 & 193 \\
+\texttt{stage2\_drgrpo\_step\_060} (Unified RL) & 58.60\% (293) & 0.7295 & 55.50\% & 71.00\% & \textbf{+106.3\% (2.06$\times$)} & 89.2\% & \textbf{175} & \textbf{0} & 15 \\
+\texttt{g2\_gated\_v2} (Adapter-Gated) & \textbf{60.80\% (304)} & \textbf{0.7566} & \textbf{57.75\%} & \textbf{73.00\%} & \textbf{+114.1\% (2.14$\times$)} & \textbf{90.6\%} & 225 & \textbf{0} & \textbf{6} \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig4_final500_main_ppt.png}
+\caption{Final 500-question test comparison across the three checkpoints. Unified RL achieves a +106.3\% relative gain (2.06$\times$ base) and Adapter-Gated reaches +114.1\% (2.14$\times$ base) across both bridge ($n=400$) and comparison ($n=100$) questions.}
+\label{fig:final500}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig5_reliability_and_errors.pdf}
+\caption{Error-bucket shift (left) and operational failure elimination (right) on the 500-question final test. Post-training collapses zero-F1 failures from 54.4\% to 15.0--18.2\% and eliminates all 191 aborts, while Stage~2 Dr.~GRPO RL uses 22\% fewer search calls than adapter gating (175 vs.\ 225).}
+\label{fig:reliability}
+\end{figure*}
+
+The untouched base model (\texttt{base\_raw\_96\_bm25}) solves only 142/500 questions (28.40\% EM, 0.3645 F1). Its errors stem from both operational cap violations and poor search discipline: 154 episodes ramble past the 128-token turn cap without issuing a search or specific answer, 31 episodes waste both allowed searches on unfocused queries, 6 emit malformed tags (191 total aborts), 193 responses give up with abstentions, and 272/500 (54.4\%) score zero F1 (Fig.~\ref{fig:reliability}).
+
+\textbf{Unified RL post-training (\texttt{stage2\_drgrpo\_step\_060})} raises accuracy to 293/500 (58.60\% EM, 0.7295 F1), delivering a \textbf{+106.3\%} relative EM gain ($2.06\times$ base; 164 gained vs.\ 13 lost) and doubling token F1 (+100.1\%). Bridge EM rises from 25.50\% to 55.50\% and comparison EM from 40.00\% to 71.00\%. All 191 aborts disappear, abstentions drop from 193 to 15, and 77.8\% of responses (389/500) achieve exact or near-exact ($\text{F1} \ge 0.5$) answers. RL also shortens mean action length from 89.3 to 51.7 tokens and holds total search volume to 175 calls (22\% fewer calls than \texttt{g2\_gated\_v2}).
+
+\textbf{Adapter-gated post-training (\texttt{g2\_gated\_v2})} reaches peak accuracy at 304/500 (60.80\% EM, 0.7566 F1), a \textbf{+114.1\%} relative EM gain ($2.14\times$ base; 171 gained vs.\ 9 lost) and +107.6\% F1 gain. Enabling the short-answer SFT LoRA adapter during Phase~B extraction lifts exact or near-exact coverage to 80.4\% (402/500), cuts zero-F1 failures to 15.0\% (75/500), and reduces abstentions to 6/500 with 0 aborts and 90.6\% gold support visibility. Table~\ref{tab:qualitative} presents real held-out test examples showing how post-training replaces rambling, wasted searches, and premature refusals with targeted bridge queries and exact answers.
+
+\begin{table*}[t]
+\centering
+\caption{Qualitative Multi-Hop Examples from the 500-Question Final Test Set}
+\label{tab:qualitative}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}
+>{\raggedright\arraybackslash}p{4.3cm}
+>{\raggedright\arraybackslash}p{2.0cm}
+>{\raggedright\arraybackslash}p{2.8cm}
+>{\raggedright\arraybackslash}p{4.0cm}
+>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+Final Test Question (Type) & Gold Answer & Base Model (Unadapted) & Unified RL (\texttt{stage2\_drgrpo\_step\_060}) & Adapter-Gated (\texttt{g2\_gated\_v2}) \\
+\midrule
+Who created the NBC sitcom that Johnny Pemberton appears in as Bo Thompson? (Bridge) & \texttt{Justin Spitzer} & Refused to search: \textit{``Information not provided in the text''} & 1 search: \textit{``Superstore creator''} $\to$ \textbf{\texttt{Justin Spitzer}} (EM=1) & 1 search: \textit{``Superstore creator''} $\to$ \textbf{\texttt{Justin Spitzer}} (EM=1) \\
+\midrule
+On what kind of field did the team led by head coach Joe Harasymiak play? (Bridge) & \texttt{FieldTurf} & Stopped at bridge entity: \textit{``Alfond Stadium''} (missed field type) & 1 search: \textit{``Alfond Stadium field surface''} $\to$ \textbf{\texttt{FieldTurf}} (EM=1) & 1 search: \textit{``Alfond Stadium field surface''} $\to$ \textbf{\texttt{FieldTurf}} (EM=1) \\
+\midrule
+How large is the shopping mall where KGOT radio station has its studios? (Bridge) & \texttt{728,000 ft\textsuperscript{2}} & Rambled past 128-token turn cap on off-topic text (no output) & 1 search: \textit{``Dimond Center size''} $\to$ \textbf{\texttt{728,000 ft\textsuperscript{2}}} (EM=1) & 1 search: \textit{``Dimond Center size''} $\to$ \textbf{\texttt{728,000 ft\textsuperscript{2}}} (EM=1) \\
+\midrule
+Who has played in more bands, Kim Wilson or Chino Moreno? (Comparison) & \texttt{Chino Moreno} & Wasted both allowed searches on unfocused queries (no answer) & 1 focused search: \textit{``Kim Wilson band membership''} $\to$ \textbf{\texttt{Chino Moreno}} (EM=1) & Used 2 searches, then extracted on recovery turn $\to$ \textbf{\texttt{Chino Moreno}} (EM=1) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Computational Cost and Parameter Efficiency}
+Table~\ref{tab:compute} summarizes training and evaluation resource footprints. Both post-trained policies modify only compact rank-8 LoRA adapters (86.6~MB on disk) while leaving the 9B backbone frozen. Stage~1 RFT trains in 40.8 minutes on free dual-T4 GPUs, and Stage~2 BF16 Dr.~GRPO RL completes 80 updates in 39.6 minutes on one A100-40GB using 19.89~GiB peak VRAM (80 minutes total GPU training time). On the 500-question final test set, both post-trained checkpoints match the base model's total wall-clock runtime (4,796--4,946~s on 2$\times$ T4 vs.\ 4,652~s for the abort-prone base model) while more than doubling exact-match accuracy and generating far shorter turns (51.7 tokens for RL and 10.4 Phase-B extraction tokens for G2 vs.\ 89.3 tokens for base).
+
+\begin{table}[t]
+\centering
+\caption{Training Footprint and 500-Test Inference Efficiency}
+\label{tab:compute}
+\setlength{\tabcolsep}{3.5pt}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Stage / Checkpoint & Hardware & Time / VRAM & Size / Tokens \\
+\midrule
+Stage 1 RFT LoRA SFT & 2$\times$ T4 FP16 & 40.8 m / $<$15 GiB & 86.6 MB ($r=8$) \\
+Stage 2 Dr.~GRPO (80 upd.) & A100 BF16 & 39.6 m / 19.89 GiB & 86.6 MB ($r=8$) \\
+\midrule
+Test: \texttt{base\_raw\_96\_bm25} & 2$\times$ T4 NF4 & 4,652 s (9.3 s/q) & 89.3 tok/q \\
+Test: \texttt{stage2\_drgrpo\_060} & 2$\times$ T4 NF4 & 4,796 s (9.6 s/q) & 51.7 tok/q \\
+Test: \texttt{g2\_gated\_v2} & 2$\times$ T4 NF4 & 4,946 s (9.9 s/q) & 10.4 Ph-B tok/q \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Discussion and Conclusion}
+Combining parameter-efficient LoRA post-training with hybrid retrieval and inference optimizations resolves the dominant failure modes of an open-book multi-hop RAG assistant. On the held-out 500-question HotpotQA final test set, untouched \texttt{Qwen/Qwen3.5-9B} achieves only 28.40\% EM with 191 aborts and 193 abstentions. Both post-trained systems eliminate aborts completely and more than double exact match and token F1.
+
+Comparing our two post-trained designs clarifies a practical deployment trade-off. The unified RL checkpoint (\texttt{stage2\_drgrpo\_step\_060}, 58.60\% EM, +106.3\% over base) serves a single LoRA adapter end to end with zero orchestration branching and cuts search calls by 22\% (175 vs.\ 225), making it ideal when search latency or API budgets are tight. The adapter-gated checkpoint (\texttt{g2\_gated\_v2}, 60.80\% EM, +114.1\% over base) achieves the highest accuracy and fewest abstentions (6/500) without loading a second 9B backbone, showing that dynamic LoRA toggling cleanly decouples multi-hop exploration from concise grounded answer extraction.
+
+\subsection{Limitations and Future Work}
+Three directions remain for future work. First, scaling the Stage~2 RL training pool beyond 58 mixed-EM and 84 mixed-F1 groups to thousands of hard multi-hop questions should unlock further RL gains past step 60. Second, because HotpotQA draws from Wikipedia, evaluating this exact pipeline on private medical, legal, or enterprise document collections where parametric memory cannot guess will test domain transfer directly. Third, distilling the cross-encoder reranker and deploying BF16 speculative decoding can lower per-query serving latency while preserving grounding quality.
+
+\section*{Acknowledgment}
+The team thanks Prof.~Priyanka Vivek for course guidance. All reported measurements come from verified project artifacts and saved evaluation runs.
+
+\clearpage
+\begin{thebibliography}{16}
+\bibitem{lewis2020rag}
+P. Lewis, E. Perez, A. Piktus, F. Petroni, V. Karpukhin, N. Goyal \textit{et al.}, ``Retrieval-augmented generation for knowledge-intensive NLP tasks,'' in \textit{Advances in Neural Information Processing Systems (NeurIPS)}, vol. 33, pp. 9459--9474, 2020.
+
+\bibitem{yang2018hotpotqa}
+Z. Yang, P. Qi, S. Zhang, Y. Bengio, W. W. Cohen, R. Salakhutdinov, and C. D. Manning, ``HotpotQA: A dataset for diverse, explainable multi-hop question answering,'' in \textit{Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP)}, pp. 2369--2380, 2018.
+
+\bibitem{yao2023react}
+S. Yao, J. Zhao, D. Yu, N. Du, I. Shafran, K. Narasimhan, and Y. Cao, ``ReAct: Synergizing reasoning and acting in language models,'' in \textit{Proc. Int. Conf. Learning Representations (ICLR)}, 2023.
+
+\bibitem{asai2024selfrag}
+A. Asai, Z. Wu, Y. Wang, A. Sil, and H. Hajishirzi, ``Self-RAG: Learning to retrieve, generate, and critique through self-reflection,'' in \textit{Proc. Int. Conf. Learning Representations (ICLR)}, 2024.
+
+\bibitem{zhang2024raft}
+T. Zhang, S. G. Patil, N. Jain, S. Shen, M. Zaharia, I. Stoica, and J. E. Gonzalez, ``RAFT: Adapting language model to domain specific RAG,'' in \textit{Proc. Conf. Language Modeling (COLM)}, 2024.
+
+\bibitem{hu2022lora}
+E. J. Hu, Y. Shen, P. Wallis, Z. Allen-Zhu, Y. Li, S. Wang, L. Wang, and W. Chen, ``LoRA: Low-rank adaptation of large language models,'' in \textit{Proc. Int. Conf. Learning Representations (ICLR)}, 2022.
+
+\bibitem{jin2025searchr1}
+B. Jin, H. Zeng, Z. Yue, J. Yoon, S. Arik, D. Wang, H. Zamani, and J. Han, ``Search-R1: Training LLMs to reason and leverage search engines with reinforcement learning,'' \textit{arXiv preprint arXiv:2503.09516}, 2025.
+
+\bibitem{shao2024deepseekmath}
+Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, X. Bi \textit{et al.}, ``DeepSeekMath: Pushing the limits of mathematical reasoning in open language models,'' \textit{arXiv preprint arXiv:2402.03300}, 2024.
+
+\bibitem{deepseek2025r1}
+DeepSeek-AI, ``DeepSeek-R1: Incentivizing reasoning capability in LLMs via reinforcement learning,'' \textit{arXiv preprint arXiv:2501.12948}, 2025.
+
+\bibitem{liu2025drgrpo}
+Z. Liu, C. Chen, W. Li, P. Qi, T. Pang, C. Du, W. S. Lee, and M. Lin, ``Understanding R1-Zero-like training: A critical perspective,'' \textit{arXiv preprint arXiv:2503.20783}, 2025.
+
+\bibitem{yu2025dapo}
+Q. Yu, Z. Zhang, R. Zhu, Y. Yuan, X. Zuo, Y. Yue \textit{et al.}, ``DAPO: An open-source LLM reinforcement learning system at scale,'' \textit{arXiv preprint arXiv:2503.14476}, 2025.
+
+\bibitem{robertson2009bm25}
+S. Robertson and H. Zaragoza, ``The probabilistic relevance framework: BM25 and beyond,'' \textit{Foundations and Trends in Information Retrieval}, vol. 3, no. 4, pp. 333--389, 2009.
+
+\bibitem{xiao2024bge}
+S. Xiao, Z. Liu, P. Zhang, N. Muennighoff, D. Lian, and J.-Y. Nie, ``C-Pack: Packed resources for general Chinese embeddings,'' in \textit{Proc. ACM SIGIR Conf. Research and Development in Information Retrieval}, pp. 641--649, 2024.
+
+\bibitem{cormack2009rrf}
+G. V. Cormack, C. L. A. Clarke, and S. Buettcher, ``Reciprocal rank fusion outperforms Condorcet and individual rank learning methods,'' in \textit{Proc. ACM SIGIR Conf. Research and Development in Information Retrieval}, pp. 758--759, 2009.
+
+\bibitem{yang2025gateddeltanet}
+S. Yang, J. Kautz, and A. Hatamizadeh, ``Gated Delta Networks: Improving Mamba2 with delta rule,'' in \textit{Proc. Int. Conf. Learning Representations (ICLR)}, 2025.
+
+\bibitem{qwen2025}
+Qwen Team, ``Qwen3 Technical Report,'' \textit{arXiv preprint arXiv:2505.09388}, 2025.
+\end{thebibliography}
+
+\end{document}

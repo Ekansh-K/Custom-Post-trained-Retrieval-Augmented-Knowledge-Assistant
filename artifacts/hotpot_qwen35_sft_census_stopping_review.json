@@ -1,0 +1,315 @@
+{
+  "provenance": {
+    "source_hash": "b51db5378e5ff082174f4031bfea7719bf75df408bc9737c2f124a202da1cb94",
+    "input_sha256": "6c52a2164b1d0ff1fa05807c757114ed891262578ef47190aa7befb90d637c9e",
+    "source_files_exact": 31,
+    "local_source_differences": [
+      "src/posttrain/rl/sft_comparison.py"
+    ],
+    "kernel": "khullarekansh/ta-hotpot-qwen35-sft-census-stopping",
+    "account": 2,
+    "version": 1
+  },
+  "verified_at": "2026-12-03T02:06:36.547660+00:00",
+  "summary": {
+    "training_questions": 101,
+    "greedy_correct": 77,
+    "greedy_mean_f1": 0.8521709313788521,
+    "greedy_searched_questions": 34,
+    "greedy_search_calls": 39,
+    "greedy_second_search_questions": 5,
+    "greedy_stops": {
+      "answer": 98,
+      "search_limit": 3
+    },
+    "queries_with_fact_gain": 32,
+    "placeholder_queries": 0,
+    "repeated_queries": 1,
+    "repeated_observations": 1,
+    "valid_support_indices": 101,
+    "annotation_flags": {
+      "negation_or_contrast_in_support_review_proxy": 3
+    },
+    "missing_fact_causes": {
+      "document_not_selected": 17
+    },
+    "wrong_with_visible_complete_support": 15,
+    "wrong_despite_new_annotated_facts": 10,
+    "incomplete_support_without_search": 8,
+    "questions_with_actionable_nonanswer_literal_probe_gain": 11,
+    "sampled_groups": 64,
+    "sampled_episodes": 256,
+    "sampled_correct": 191,
+    "sampled_stops": {
+      "answer": 254,
+      "search_limit": 2
+    },
+    "sampled_searched_episodes": 80,
+    "sampled_search_calls": 89,
+    "sampled_wrong_despite_new_annotated_facts": 25,
+    "reward_signal_groups": {
+      "em_variable": 16,
+      "f1_variable": 20,
+      "floor_variable": 21,
+      "all_em_zero": 8,
+      "all_em_one": 40,
+      "evidence_progress_variable": 8
+    },
+    "em_tied_but_f1_variable_groups": 4,
+    "f1_tied_but_floor_variable_groups": 1,
+    "training_updates": 0,
+    "development_questions_evaluated": 0
+  },
+  "training_evidence_control": {
+    "fixed_training_questions": 64,
+    "searched_questions": 21,
+    "real_correct": 53,
+    "distractor_correct": 43,
+    "real_minus_distractor": {
+      "delta": 0.15625,
+      "ci95_lo": 0.078125,
+      "ci95_hi": 0.25,
+      "n": 64,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a73589d55429901807dafd1",
+        "5ab6a327554299110f219a45",
+        "5ae1c9ea5542997f29b3c103",
+        "5ae334345542991a06ce9951",
+        "5ae3417e5542990afbd1e0f7",
+        "5a7fea955542994857a7684a",
+        "5a7fb04d55429969796c1b24",
+        "5a90bd6555429933b8a205cf",
+        "5a813d4a554299260e20a277",
+        "5ac0d9e55542992a796ded92"
+      ],
+      "lost_ids": []
+    },
+    "real_minus_distractor_searched": {
+      "delta": 0.47619047619047616,
+      "ci95_lo": 0.2857142857142857,
+      "ci95_hi": 0.6666666666666666,
+      "n": 21,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a73589d55429901807dafd1",
+        "5ab6a327554299110f219a45",
+        "5ae1c9ea5542997f29b3c103",
+        "5ae334345542991a06ce9951",
+        "5ae3417e5542990afbd1e0f7",
+        "5a7fea955542994857a7684a",
+        "5a7fb04d55429969796c1b24",
+        "5a90bd6555429933b8a205cf",
+        "5a813d4a554299260e20a277",
+        "5ac0d9e55542992a796ded92"
+      ],
+      "lost_ids": []
+    }
+  },
+  "multi_search_outcomes": {
+    "greedy": {
+      "trajectories": 101,
+      "two_retrievals": 5,
+      "two_retrievals_correct": 0,
+      "two_retrievals_answered": 2
+    },
+    "sampled": {
+      "trajectories": 256,
+      "two_retrievals": 9,
+      "two_retrievals_correct": 1,
+      "two_retrievals_answered": 7
+    }
+  },
+  "answer_floor_rank_inversions": [],
+  "completion": {
+    "training_updates": 0,
+    "development_questions_evaluated": 0,
+    "weights_before": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "weights_after": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "all_parameters_frozen": true,
+    "adapter_state_hash": "34f04b1f860236ac6d12e2775b5d380b94cc0682de46e8aafce5b0cd550e3512",
+    "recovery_sources": 5,
+    "recovery_reload_exact": 4,
+    "greedy_reload_exact": 8,
+    "sampled_reload_exact": 4,
+    "seconds": 1672.134726838
+  },
+  "review_path": "/data/TA_Project/scratch/hotpot-repair/qwen35-sft-census-stopping-v1/verified-review.json",
+  "review_sha256": "ea53569673416d6fdda9c90f347f213911d7b13f2137364530d08bb138a54f6a",
+  "tokens": {
+    "greedy": {
+      "action_tokens": 1318,
+      "context_tokens": 43689
+    },
+    "sampled": {
+      "action_tokens": 3268,
+      "context_tokens": 109902
+    }
+  },
+  "phase_progress": {
+    "model_loading": {
+      "stage": "model_loading",
+      "seconds": 0
+    },
+    "greedy_training": {
+      "stage": "greedy_training",
+      "evaluated": 101,
+      "total": 101,
+      "seconds": 619.4943897559999
+    },
+    "training_evidence_controls": {
+      "stage": "training_evidence_controls",
+      "evaluated": 64,
+      "total": 64,
+      "seconds": 717.082754879
+    },
+    "sampled_training_groups": {
+      "stage": "sampled_training_groups",
+      "evaluated": 64,
+      "total": 64,
+      "sampled_episodes": 256,
+      "seconds": 1313.72141588
+    },
+    "recovery_branches": {
+      "stage": "recovery_branches",
+      "source_visited": 182,
+      "triggered": 5,
+      "generated": 10,
+      "seconds": 1335.621149167
+    },
+    "reload": {
+      "stage": "reload",
+      "seconds": 1386.003137027
+    },
+    "complete": {
+      "stage": "complete",
+      "seconds": 1672.134902831
+    }
+  },
+  "recovery": {
+    "triggered_sources": 5,
+    "eligible_sources": 5,
+    "generated_branches": 10,
+    "replayed_sources": 4,
+    "trigger_reasons": {
+      "repeated_query": 3,
+      "search_budget_exhausted": 4
+    },
+    "recovery_stops": {
+      "neutral": {
+        "search_requested": 3,
+        "answer": 2
+      },
+      "answer_now": {
+        "answer": 5
+      }
+    },
+    "interpretation": "Frozen training-only common-prefix recovery. Both branches receive one extra action and no new retrieval; neutral extra-turn control separates allowance from the answer-now instruction. This extends the production action budget and is not a deployed-policy or held-out accuracy gain. Question-clustered descriptive intervals."
+  },
+  "recovery_populations": {
+    "greedy": {
+      "questions": 101,
+      "trajectories": 101,
+      "eligible_triggered": 3,
+      "original_correct": 77,
+      "neutral_correct": 78,
+      "answer_now_correct": 78,
+      "answer_now_minus_neutral": {
+        "questions": 101,
+        "trajectories": 101,
+        "delta_question_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "trajectory_gains": 0,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      },
+      "answer_now_minus_original": {
+        "questions": 101,
+        "trajectories": 101,
+        "delta_question_mean": 0.009900990099009901,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0297029702970297,
+        "trajectory_gains": 1,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      },
+      "neutral_minus_original": {
+        "questions": 101,
+        "trajectories": 101,
+        "delta_question_mean": 0.009900990099009901,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0297029702970297,
+        "trajectory_gains": 1,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      },
+      "conditional_answer_now_minus_neutral": {
+        "questions": 3,
+        "trajectories": 3,
+        "delta_question_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "trajectory_gains": 0,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      }
+    },
+    "sample": {
+      "questions": 64,
+      "trajectories": 256,
+      "eligible_triggered": 2,
+      "original_correct": 191,
+      "neutral_correct": 191,
+      "answer_now_correct": 191,
+      "answer_now_minus_neutral": {
+        "questions": 64,
+        "trajectories": 256,
+        "delta_question_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "trajectory_gains": 0,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      },
+      "answer_now_minus_original": {
+        "questions": 64,
+        "trajectories": 256,
+        "delta_question_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "trajectory_gains": 0,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      },
+      "neutral_minus_original": {
+        "questions": 64,
+        "trajectories": 256,
+        "delta_question_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "trajectory_gains": 0,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      },
+      "conditional_answer_now_minus_neutral": {
+        "questions": 2,
+        "trajectories": 2,
+        "delta_question_mean": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "trajectory_gains": 0,
+        "trajectory_losses": 0,
+        "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+      }
+    }
+  },
+  "recovered_greedy_ids": [
+    "5a8f7992554299458435d64c"
+  ],
+  "instruction_gained_ids": [],
+  "instruction_lost_ids": [],
+  "limits": "Approved training101 only, not all256 training rows or held-out accuracy. Four samples are dependent within question. Only five recovery sources on four unique questions. Degenerate observed zero-difference bootstrap intervals do not prove no population effect. Extra recovery action extends production budget. Literal facts and annotation flags are proxies. No optimizer updates or RL gain.",
+  "next_decision": "Keep production stopping policy. There is enough EM/F1 variation for a bounded mechanics check, but this census does not establish useful multi-hop training coverage. Review and improve two-hop training positives before making a multi-hop RL claim. No search-count reward, answer-format floor or deployment change is supported.",
+  "cases_path": "/data/TA_Project/scratch/hotpot-repair/qwen35-sft-census-stopping-v1/reviewed-cases.json"
+}

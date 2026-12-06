@@ -1,0 +1,117 @@
+{
+  "source_hash": "e8d5d6911553d016744b49a63b45f123cbf272b088d02bf2e4544c8f5b2c1f40",
+  "data_hash": "54e066254f46c1f50408d94402b073034231e59517a4ede284f1bb64ecb8883d",
+  "modes": {
+    "search": {
+      "updates": 8,
+      "attempts": 19,
+      "updates_with_mixed_em": 8,
+      "format_only_updates": 0,
+      "generated_training_tokens": 1265,
+      "total_search_calls": 52,
+      "correct_search_episodes": 12,
+      "correct_trained_search_episodes": 8,
+      "trained_search_calls": 20,
+      "search_learning_exercised": true,
+      "baseline_em": 0.25,
+      "after_em": 0.25,
+      "paired_em": {
+        "delta": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "n": 8,
+        "n_boot": 2000
+      },
+      "same_reload_outputs": true,
+      "reported_exact_tensor_reload": true,
+      "reported_adapter_changed": true,
+      "verified_supervised_traces": 42,
+      "verified_adapter_changed_from_warmstart": true,
+      "before_warmstart_em": 0.125,
+      "evaluations": {
+        "baseline": {
+          "n": 8,
+          "correct": 2,
+          "searched": 6,
+          "correct_with_search": 1,
+          "stop_reasons": {
+            "answer": 7,
+            "search_limit": 1
+          }
+        },
+        "after": {
+          "n": 8,
+          "correct": 2,
+          "searched": 5,
+          "correct_with_search": 0,
+          "stop_reasons": {
+            "answer": 8
+          }
+        },
+        "reload": {
+          "n": 8,
+          "correct": 2,
+          "searched": 5,
+          "correct_with_search": 0,
+          "stop_reasons": {
+            "answer": 8
+          }
+        },
+        "before_warmstart": {
+          "n": 8,
+          "correct": 1,
+          "searched": 8,
+          "correct_with_search": 1,
+          "stop_reasons": {
+            "answer": 8
+          }
+        }
+      },
+      "gained": 0,
+      "lost": 0,
+      "answer_changes_after_rl": 1
+    }
+  },
+  "performance_claim": false,
+  "final_test_loaded": false,
+  "kaggle": {
+    "account": 5,
+    "kernel": "ek0998/ta-hotpot-repair-format-smoke",
+    "version": 3
+  },
+  "retained_outputs": "/data/TA_Project/scratch/hotpot-repair/format-smoke-v3/outputs",
+  "runtime": {
+    "device": "Tesla T4",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "datasets": "4.3.0",
+      "bm25s": "0.3.11"
+    }
+  },
+  "memory": {
+    "runtime_memory": {
+      "tensorflow_loaded": false,
+      "free_gb": 12.50469970703125,
+      "total_gb": 14.56219482421875,
+      "torch_allocated_gb": 1.8451156616210938
+    },
+    "retrieval_memory": {
+      "jax_loaded": true,
+      "jax_devices": [
+        "cpu:0"
+      ],
+      "free_gb": 12.50469970703125,
+      "torch_allocated_gb": 1.8451156616210938
+    }
+  },
+  "supervised_stage": {
+    "steps": 24,
+    "verified_traces": 42,
+    "traces_with_search": 25,
+    "seconds": 14.465553544999977,
+    "teacher": "gold supporting titles with all supporting sentences checked in visible evidence"
+  },
+  "training_seconds": 110.50420618200002
+}

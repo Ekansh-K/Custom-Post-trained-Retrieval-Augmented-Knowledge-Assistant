@@ -1,0 +1,595 @@
+{
+  "source_hash": "4654fad47825ee993c871e10d9f5b2d4c71e3cd9e441bcb8206f663e31fb355d",
+  "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+  "curation": {
+    "reasons": {
+      "eligible": 119,
+      "no_original_verified_trace": 86,
+      "no_visible_query_with_fact_gain": 51
+    },
+    "paired_questions": 119,
+    "changed_questions": 13,
+    "original_search_questions": 58,
+    "grounded_search_questions": 58
+  },
+  "changed_training_updates": 128,
+  "identical_training_token_sequences": true,
+  "equal_question_order_and_updates": true,
+  "compute_matched": false,
+  "baseline_correct": 45,
+  "arms": {
+    "token_mean": {
+      "updates": 128,
+      "correct": 47,
+      "n": 128,
+      "searched": 0,
+      "search_calls": 0,
+      "correct_searched": 0,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "action_tokens": 2138,
+      "context_tokens": 64662,
+      "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+      "final_hash": "a55877ce4eecd7f6fefb2d1e5f8413826f7847f96d3ff903599665e3ed9c487a",
+      "exact_reload_outputs": true,
+      "vs_baseline": {
+        "delta": 0.015625,
+        "ci95_lo": -0.0234375,
+        "ci95_hi": 0.0625,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8a30ad5542992d82986eec",
+          "5ab413e55542996a3a969f1b",
+          "5ab373d6554299233954ff53",
+          "5a7642a05542992d0ec06072",
+          "5aba8f7b55429901930fa832"
+        ],
+        "lost_ids": [
+          "5a8f11fd554299458435d544",
+          "5ab53b48554299488d4d9919",
+          "5ae73a195542991e8301cbfd"
+        ]
+      },
+      "real_vs_distractor": {
+        "delta": 0.0,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [],
+        "lost_ids": []
+      },
+      "real_vs_distractor_searched": null,
+      "gradient_norm_range": [
+        0.2530186176300049,
+        20.253175735473633
+      ],
+      "decision_nll_mean_during_training": 0.9354966225728276,
+      "remaining_nll_mean_during_training": 0.2315040587122894,
+      "first_update_elapsed_seconds": 133.471327466,
+      "last_update_elapsed_seconds": 208.99783682999998,
+      "distractor_correct": 47
+    },
+    "decision": {
+      "updates": 128,
+      "correct": 47,
+      "n": 128,
+      "searched": 27,
+      "search_calls": 27,
+      "correct_searched": 9,
+      "stop_reasons": {
+        "answer": 128
+      },
+      "action_tokens": 2138,
+      "context_tokens": 64662,
+      "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+      "final_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+      "exact_reload_outputs": true,
+      "vs_baseline": {
+        "delta": 0.015625,
+        "ci95_lo": -0.03125,
+        "ci95_hi": 0.0703125,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8019cb5542992bc0c4a6a6",
+          "5a8a30ad5542992d82986eec",
+          "5ade8f5e55429975fa854f11",
+          "5ae1aed65542997f29b3c0ff",
+          "5ab413e55542996a3a969f1b",
+          "5ab373d6554299233954ff53",
+          "5a7642a05542992d0ec06072"
+        ],
+        "lost_ids": [
+          "5abba5e75542992ccd8e7f64",
+          "5a8f11fd554299458435d544",
+          "5ab3ed12554299753aec59f3",
+          "5ae73a195542991e8301cbfd",
+          "5ae5e49f55429929b08079f8"
+        ]
+      },
+      "real_vs_distractor": {
+        "delta": 0.015625,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.0390625,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8019cb5542992bc0c4a6a6",
+          "5ade8f5e55429975fa854f11"
+        ],
+        "lost_ids": []
+      },
+      "real_vs_distractor_searched": {
+        "delta": 0.07407407407407407,
+        "ci95_lo": 0.0,
+        "ci95_hi": 0.18518518518518517,
+        "n": 27,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8019cb5542992bc0c4a6a6",
+          "5ade8f5e55429975fa854f11"
+        ],
+        "lost_ids": []
+      },
+      "gradient_norm_range": [
+        0.9455613493919373,
+        36.868980407714844
+      ],
+      "decision_nll_mean_during_training": 1.0738118077861145,
+      "remaining_nll_mean_during_training": 0.24282899167337746,
+      "first_update_elapsed_seconds": 407.87282826,
+      "last_update_elapsed_seconds": 484.04280010599996,
+      "distractor_correct": 45
+    }
+  },
+  "decision_vs_token_mean": {
+    "delta": 0.0,
+    "ci95_lo": -0.0390625,
+    "ci95_hi": 0.0390625,
+    "n": 128,
+    "n_boot": 2000,
+    "gained_ids": [
+      "5a8019cb5542992bc0c4a6a6",
+      "5ade8f5e55429975fa854f11",
+      "5ae1aed65542997f29b3c0ff",
+      "5ab53b48554299488d4d9919"
+    ],
+    "lost_ids": [
+      "5abba5e75542992ccd8e7f64",
+      "5ab3ed12554299753aec59f3",
+      "5ae5e49f55429929b08079f8",
+      "5aba8f7b55429901930fa832"
+    ]
+  },
+  "tag_probes": {
+    "baseline": {
+      "train_support_visible_False": {
+        "n": 50,
+        "search_tag_preferred": 0,
+        "mean_log_odds": -1.6820597921591252
+      },
+      "train_support_visible_True": {
+        "n": 14,
+        "search_tag_preferred": 0,
+        "mean_log_odds": -1.6931305870779656
+      },
+      "dev_support_visible_False": {
+        "n": 92,
+        "search_tag_preferred": 1,
+        "mean_log_odds": -1.5231693648282723
+      },
+      "dev_support_visible_True": {
+        "n": 35,
+        "search_tag_preferred": 0,
+        "mean_log_odds": -1.6166203069633671
+      }
+    },
+    "token_mean": {
+      "train_support_visible_False": {
+        "n": 50,
+        "search_tag_preferred": 0,
+        "mean_log_odds": -2.1437204999662938
+      },
+      "train_support_visible_True": {
+        "n": 14,
+        "search_tag_preferred": 0,
+        "mean_log_odds": -2.4616301510749117
+      },
+      "dev_support_visible_False": {
+        "n": 92,
+        "search_tag_preferred": 1,
+        "mean_log_odds": -1.9722725419345333
+      },
+      "dev_support_visible_True": {
+        "n": 35,
+        "search_tag_preferred": 0,
+        "mean_log_odds": -1.9021086629746216
+      }
+    },
+    "decision": {
+      "train_support_visible_False": {
+        "n": 50,
+        "search_tag_preferred": 12,
+        "mean_log_odds": -1.495019090056885
+      },
+      "train_support_visible_True": {
+        "n": 14,
+        "search_tag_preferred": 0,
+        "mean_log_odds": -3.6287465895958513
+      },
+      "dev_support_visible_False": {
+        "n": 92,
+        "search_tag_preferred": 20,
+        "mean_log_odds": -1.2742121727745184
+      },
+      "dev_support_visible_True": {
+        "n": 35,
+        "search_tag_preferred": 4,
+        "mean_log_odds": -2.9670967948489957
+      }
+    }
+  },
+  "performance_claim": false,
+  "final_test_loaded": false,
+  "verified_at": "2026-11-05T00:01:04.770996+00:00",
+  "provenance": {
+    "source_hash_recomputed": "4654fad47825ee993c871e10d9f5b2d4c71e3cd9e441bcb8206f663e31fb355d",
+    "input_sha256": "06337d2b0fc6f2be92a783ecf00524562752c13fc3ab9fa49546dc53c0bdb32f",
+    "returned_source_files_exact": 17,
+    "manifest_config_exact": true,
+    "kernel": "akshitad23/ta-hotpot-repair-decision-weighting",
+    "version": 1,
+    "account": 4,
+    "local_source_differences": [
+      "src/posttrain/rl/grounded.py"
+    ],
+    "auditor_imported_from_accepted_sources": true
+  },
+  "runtime": {
+    "arms": {
+      "token_mean": {
+        "updates": 128,
+        "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+        "final_hash": "a55877ce4eecd7f6fefb2d1e5f8413826f7847f96d3ff903599665e3ed9c487a",
+        "exact_reload": true,
+        "correct": 47,
+        "action_tokens": 2138,
+        "compute_matched": false,
+        "teacher": "grounded",
+        "first_decision_mass": null
+      },
+      "decision": {
+        "updates": 128,
+        "initial_hash": "310ef50c42cc715e7f75cbbb503dfc5b3459c4d893f4f6fea1c5730cfb2be2cf",
+        "final_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+        "exact_reload": true,
+        "correct": 47,
+        "action_tokens": 2138,
+        "compute_matched": false,
+        "teacher": "grounded",
+        "first_decision_mass": 0.5
+      }
+    },
+    "seconds": 747.9998416789999,
+    "performance_claim": false,
+    "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e"
+  },
+  "runtime_manifest": {
+    "config": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "dataset_id": "hotpotqa/hotpot_qa",
+      "dataset_config": "distractor",
+      "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+      "seed": 42,
+      "adapter": null,
+      "modes": [
+        "search"
+      ],
+      "train_rows": 256,
+      "dev_rows": 128,
+      "num_generations": 4,
+      "max_updates": 4,
+      "max_attempts": 24,
+      "max_train_seconds": 900,
+      "max_context": 1536,
+      "max_prompt_tokens": 768,
+      "max_new_tokens": 96,
+      "max_observation_tokens": 256,
+      "passage_tokens": 96,
+      "k": 3,
+      "max_searches": 2,
+      "learning_rate": 1e-05,
+      "beta": 0.02,
+      "clip": 0.2,
+      "grad_clip": 1.0,
+      "lora_r": 8,
+      "dependencies": [
+        "transformers==4.57.1",
+        "peft==0.17.1",
+        "accelerate==1.10.1",
+        "datasets==4.3.0",
+        "bm25s==0.3.11",
+        "pyyaml"
+      ],
+      "claim": "Single-seed identical-grounded-trace token-mean versus first-decision-weighted SFT, same SFT128 start, updates and order; development evidence only",
+      "profiles": {
+        "decision-weighting": {
+          "experiment": "grounded-ablation",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 128,
+          "first_decision_mass": 0.5,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 2400,
+          "claim": "Single-seed identical-grounded-trace token-mean versus first-decision-weighted SFT, same SFT128 start, updates and order; development evidence only"
+        },
+        "grounded-ablation": {
+          "experiment": "grounded-ablation",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 128,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 2400,
+          "claim": "Single-seed paired-question original versus grounded SFT continuation from identical SFT128 weights, equal updates and order, differing token counts; development evidence only"
+        },
+        "format-smoke": {
+          "modes": [
+            "search"
+          ],
+          "warmstart_steps": 24,
+          "warmstart_lr": 0.0001,
+          "format_penalty": 0.0,
+          "max_updates": 8,
+          "max_attempts": 32
+        },
+        "tool-diagnosis": {
+          "experiment": "tool-diagnosis",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "train_probe_rows": 64,
+          "max_diagnostic_seconds": 2400,
+          "claim": "Frozen-weight parent replay, matched-length evidence distraction, paired oracle reader diagnostic and opening-tag likelihood probes; no training or final-test scoring"
+        },
+        "controlled-pilot": {
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "warmstart_steps": 128,
+          "warmstart_lr": 0.0001,
+          "sft_control_steps": 64,
+          "format_penalty": 0.0,
+          "max_updates": 64,
+          "max_attempts": 192,
+          "max_train_seconds": 1200,
+          "claim": "Single-seed bounded-corpus development comparison of outcome RL, shared SFT baseline, and additional SFT; not a 9B replication or final-test claim"
+        }
+      },
+      "experiment": "grounded-ablation",
+      "audit_rows": 128,
+      "ablation_steps": 128,
+      "first_decision_mass": 0.5,
+      "warmstart_lr": 0.0001,
+      "max_ablation_seconds": 2400,
+      "profile": "decision-weighting",
+      "runtime_env": {
+        "CUDA_VISIBLE_DEVICES": "0",
+        "TOKENIZERS_PARALLELISM": "false",
+        "HF_HUB_DISABLE_XET": "1",
+        "WANDB_DISABLED": "true",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "JAX_PLATFORMS": "cpu",
+        "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+      },
+      "source_hash": "4654fad47825ee993c871e10d9f5b2d4c71e3cd9e441bcb8206f663e31fb355d"
+    },
+    "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+    "device": "Tesla T4",
+    "final_test_loaded": false,
+    "equal_updates_and_question_order": true,
+    "compute_matched": false
+  },
+  "loss_allocation": {
+    "token_mean": {
+      "first_action_counts": {
+        "search": 63,
+        "answer": 65
+      },
+      "decision_coefficient_sums": {
+        "search": 3.012593634618489,
+        "answer": 6.277456693633161
+      },
+      "search_share_of_decision_coefficients": 0.32428173456251314,
+      "interpretation": "Objective coefficients, not measured gradients or search probabilities."
+    },
+    "decision": {
+      "first_action_counts": {
+        "search": 63,
+        "answer": 65
+      },
+      "decision_coefficient_sums": {
+        "search": 31.5,
+        "answer": 32.5
+      },
+      "search_share_of_decision_coefficients": 0.4921875,
+      "interpretation": "Objective coefficients, not measured gradients or search probabilities."
+    }
+  },
+  "previous_control_replay": {
+    "same_canonical_input": true,
+    "same_final_adapter_state_hash": true,
+    "same_all_dev_output_tokens": true,
+    "previous_source_hash": "6b91f602dc7e7410cf26a921e4025a3080621ca25478ab6736416d52eb56f56b"
+  },
+  "query_evidence": {
+    "searched_questions": 27,
+    "valid_annotation": 27,
+    "initial_complete_support": 5,
+    "final_complete_support": 13,
+    "questions_gaining_complete_support": 8,
+    "questions_gaining_any_literal_support_sentence": 12,
+    "new_literal_support_sentences": 12,
+    "correct_searched": 9,
+    "control_correct_same_questions": 6,
+    "nonsearched_questions": 101,
+    "correct_nonsearched": 38,
+    "control_correct_same_nonsearched_questions": 41,
+    "correct_after_gaining_complete_support": 4,
+    "interpretation": "Normalized literal supporting-sentence visibility is a proxy, not inferred facts or causal answer use."
+  },
+  "paired_answer_cases": [
+    {
+      "direction": "gained_ids",
+      "id": "5a8019cb5542992bc0c4a6a6",
+      "question": "Snow White is a Disney media franchise based on a German fairy tale by who?",
+      "gold": "Brothers Grimm",
+      "control_answer": "Walt Disney",
+      "weighted_answer": "the Brothers Grimm",
+      "weighted_queries": [
+        "Snow White"
+      ],
+      "retrieved_titles": [
+        [
+          "Snow White (franchise)",
+          "Snow White and the Huntsman",
+          "Snow White: A Tale of Terror"
+        ]
+      ]
+    },
+    {
+      "direction": "gained_ids",
+      "id": "5ade8f5e55429975fa854f11",
+      "question": "What is the name of the movie in which Edwin Brown plays a man that executed at least 400 people, including William Joyce and John Amery?",
+      "gold": "10 Rillington Place",
+      "control_answer": "Handicraft Guild Building",
+      "weighted_answer": "10 Rillington Place",
+      "weighted_queries": [
+        "Edwin Brown"
+      ],
+      "retrieved_titles": [
+        [
+          "Mitch Brown (rugby league)",
+          "Handicraft Guild Building",
+          "Edwin Brown (actor)"
+        ]
+      ]
+    },
+    {
+      "direction": "gained_ids",
+      "id": "5ae1aed65542997f29b3c0ff",
+      "question": "What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?",
+      "gold": "Northwest Side",
+      "control_answer": "Chicago's Northwest Side",
+      "weighted_answer": "the Northwest Side",
+      "weighted_queries": [],
+      "retrieved_titles": []
+    },
+    {
+      "direction": "gained_ids",
+      "id": "5ab53b48554299488d4d9919",
+      "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+      "gold": "documentary",
+      "control_answer": "Drama",
+      "weighted_answer": "documentary",
+      "weighted_queries": [
+        "documentary"
+      ],
+      "retrieved_titles": [
+        [
+          "Aaron Lubarsky",
+          "The Agronomist",
+          "Sheila Nevins"
+        ]
+      ]
+    },
+    {
+      "direction": "lost_ids",
+      "id": "5abba5e75542992ccd8e7f64",
+      "question": "In the draft of the 2017\u201318 Phoenix Suns season, The Phoneix Suns picked which player that played one season for the Kansas Jayhawks?",
+      "gold": "Josh Jackson",
+      "control_answer": "Josh Jackson",
+      "weighted_answer": "Joshua O'Neal Jackson",
+      "weighted_queries": [],
+      "retrieved_titles": []
+    },
+    {
+      "direction": "lost_ids",
+      "id": "5ab3ed12554299753aec59f3",
+      "question": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?",
+      "gold": "Golf Magazine",
+      "control_answer": "Golf Magazine",
+      "weighted_answer": "Time Inc.",
+      "weighted_queries": [],
+      "retrieved_titles": []
+    },
+    {
+      "direction": "lost_ids",
+      "id": "5ae5e49f55429929b08079f8",
+      "question": "War for the Planet of the Apes is a 2017 American science fiction film directed by Matt Reeves, a sequel to which 2014 American science fiction film directed by Matt Reeves and written by Mark Bomback, Rick Jaffa and Amanda Silver?",
+      "gold": "Dawn of the Planet of the Apes",
+      "control_answer": "Dawn of the Planet of the Apes",
+      "weighted_answer": "Rise of the Planet of the Apes",
+      "weighted_queries": [],
+      "retrieved_titles": []
+    },
+    {
+      "direction": "lost_ids",
+      "id": "5aba8f7b55429901930fa832",
+      "question": "What other real life boxer did Mike Williams act with in Rocky V?",
+      "gold": "Tommy Morrison",
+      "control_answer": "Tommy Morrison",
+      "weighted_answer": "Sylvester Stallone",
+      "weighted_queries": [],
+      "retrieved_titles": []
+    }
+  ],
+  "all_natural_evaluation_stops": {
+    "answer": 640
+  },
+  "collection": {
+    "status": "COMPLETE",
+    "remote_status": "COMPLETE",
+    "attempts": [
+      {
+        "file": "collect.log",
+        "exit_code": 1,
+        "reason": "No IPv4 default route to IPv4-only output CDN hostname"
+      },
+      {
+        "file": "collect-resume.log",
+        "exit_code": 1,
+        "reason": "Same CDN routing condition"
+      },
+      {
+        "file": "collect-dns64.log",
+        "status": "complete",
+        "workaround": "Per-process DNS64 synthesis for www.kaggleusercontent.com only, through the account-4 selector",
+        "exit_code": 0
+      }
+    ],
+    "preflight_tls_verified": true,
+    "original_TLS_hostname_preserved": true,
+    "system_network_changed": false,
+    "kernel_resubmitted": false,
+    "download_shim": "download-dns64/sitecustomize.py"
+  }
+}

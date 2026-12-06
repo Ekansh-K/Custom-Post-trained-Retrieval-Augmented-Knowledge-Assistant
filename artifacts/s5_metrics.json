@@ -1,0 +1,14 @@
+{
+  "hybrid": {
+    "retriever": "hybrid+search",
+    "recall@10": 0.7433333333333333,
+    "post_search_recall": 0.7433333333333333,
+    "em": 0.47,
+    "f1": 0.6012148407148407,
+    "n": 300,
+    "mean_extra_hops": 0.0,
+    "frac_searched": 0.0,
+    "model": "Qwen/Qwen3.5-9B",
+    "sec": 584.3144369125366
+  }
+}

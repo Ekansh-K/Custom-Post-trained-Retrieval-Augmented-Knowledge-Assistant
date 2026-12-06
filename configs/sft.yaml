@@ -1,0 +1,10 @@
+lr: 2.0e-4
+epochs: 1
+max_seq_len: 2048
+lora_r: 16
+lora_alpha: 32
+batch_size: 1
+grad_accum: 8
+max_steps: 400
+data: data/sft/hotpot_qa.jsonl
+output_dir: artifacts/s1_sft

@@ -1,0 +1,21 @@
+{
+  "tag": "pres_dense_k5",
+  "adapter": "artifacts/s1_sft",
+  "retriever": "dense",
+  "mode": "as_is",
+  "k": 5,
+  "em": 0.41333333333333333,
+  "f1": 0.5454926184926185,
+  "sec": 236.54761958122253,
+  "n": 300,
+  "recall": 0.6266666666666667,
+  "hit": 0.8733333333333333,
+  "ndcg": 0.6176679272688474,
+  "both_gold_rate": 0.38,
+  "slices": {
+    "all": 114,
+    "partial": 148,
+    "zero": 38,
+    "empty": 0
+  }
+}

@@ -1,0 +1,9 @@
+default_generator: Qwen/Qwen3.5-9B
+alternate_generator: Qwen/Qwen3.5-4B
+fallback_generator: Qwen/Qwen3.5-2B
+experimental_generators:
+  - Qwen/Qwen3.5-27B
+embedder: BAAI/bge-small-en-v1.5
+max_seq_sft: 4096
+max_seq_grpo_probe: 2048
+grpo_group_size: 4

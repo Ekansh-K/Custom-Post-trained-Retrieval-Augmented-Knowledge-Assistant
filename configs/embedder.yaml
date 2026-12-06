@@ -1,0 +1,15 @@
+base_id: BAAI/bge-small-en-v1.5
+n_mine: 8000
+retrieve_k: 20
+n_neg: 2
+epochs: 1
+batch_size: 128
+mini_batch_size: 16
+use_hard_neg: true
+dev_frac: 0.1
+lr: 2.0e-5
+max_seq_len: 256
+output_dir: artifacts/s2_embedder_mnrl
+index_out: data/indexes/hotpot_s2
+index_frozen: data/indexes/hotpot
+corpus: data/processed/corpus.jsonl

@@ -1,0 +1,21 @@
+{
+  "tag": "pres_bm25_k5",
+  "adapter": "artifacts/s1_sft",
+  "retriever": "bm25",
+  "mode": "as_is",
+  "k": 5,
+  "em": 0.42,
+  "f1": 0.5562076257076257,
+  "sec": 284.1131067276001,
+  "n": 300,
+  "recall": 0.5816666666666667,
+  "hit": 0.86,
+  "ndcg": 0.5973227333711437,
+  "both_gold_rate": 0.30333333333333334,
+  "slices": {
+    "all": 91,
+    "partial": 167,
+    "zero": 42,
+    "empty": 0
+  }
+}

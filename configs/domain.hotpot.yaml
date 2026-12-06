@@ -1,0 +1,23 @@
+domain: hotpot
+dataset:
+  hf_id: hotpotqa/hotpot_qa
+  config: distractor
+eval:
+  n_items: 300
+  n_citation: 80
+  seed: 42
+  split: validation
+  role: dev
+test:
+  n_items: 500
+  seed: 99
+  split: validation
+  role: final_test_do_not_tune_on
+retrieval:
+  default: hybrid
+  k: 10
+  rrf_k: 60
+  embedder: BAAI/bge-small-en-v1.5
+generation:
+  max_new_tokens: 256
+  temperature: 0.0

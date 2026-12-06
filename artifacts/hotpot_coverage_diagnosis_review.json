@@ -1,0 +1,124 @@
+{
+  "source_hash": "4654fad47825ee993c871e10d9f5b2d4c71e3cd9e441bcb8206f663e31fb355d",
+  "input_sha256": "06337d2b0fc6f2be92a783ecf00524562752c13fc3ab9fa49546dc53c0bdb32f",
+  "summary": {
+    "searched_questions": 27,
+    "search_calls": 27,
+    "second_search_calls": 0,
+    "searched_support_fact_causes": {
+      "initially_visible": 26,
+      "added_by_search": 12,
+      "support_doc_not_retrieved": 18,
+      "passage_prefix_crop": 2
+    },
+    "missing_support_facts": 20,
+    "initial_support_fact_causes_all_valid_dev": {
+      "visible": 162,
+      "doc_not_retrieved": 106,
+      "passage_prefix_crop": 28
+    },
+    "unretrieved_support_facts_at_local_rank4_to20": 2,
+    "unretrieved_support_facts_with_literal_full_title_in_prior": 9,
+    "queries_matching_already_seen_title": 5,
+    "queries_returning_no_new_documents": 2,
+    "local_top3_replays_differing": 0,
+    "answer_regressions": 4,
+    "answer_regressions_with_complete_support": 4,
+    "scheduled_teacher_actions_after_first": {
+      "answer": 63,
+      "search": 6
+    }
+  },
+  "interpretation": "Literal support is a proxy. Local top20 ranks are diagnostics, not deployed retrieval or an EM gain. No reserved questions scored or optimizer updates performed.",
+  "file_hashes": {
+    "data.json": "67cb9474fadf057a4f04b272bec2f4f35ae8ce87571a4b0b501898b9941c8d58",
+    "manifest.json": "19277ae0bb4daa44251d348b029f4b5690f5db83f4ce1ac3c8dcf3609be5433d",
+    "token_mean_after.json": "dc82f07f6a534635b4424f3e5dd2f6e4b698bf27714b417b96e48d577fe67ed1",
+    "decision_after.json": "387f874e2310ef6954d9d52de6a0275fb8a499fe1e0a726347662ee6c9dc2fb5"
+  },
+  "verified_at": "2026-11-04T09:01:43.302188+00:00",
+  "construction_check": {
+    "source": "controlled-pilot-v2 training groups, first sample of first occurrence per ID",
+    "source_sha256": "ea409b829948a5789637afddb114bfa74163ef3095b3092f74cc0b0912347ffc",
+    "source_checkpoint_is_current_decision_checkpoint": false,
+    "training_examples_examined": 192,
+    "reasons": {
+      "no_visible_query_with_fact_gain": 80,
+      "already_correct": 49,
+      "answer_repair": 25,
+      "search_continuation": 34,
+      "incomplete_support": 3,
+      "source_not_answered": 1
+    },
+    "built": 59,
+    "corrections_requiring_a_second_search_after_an_existing_search": 10,
+    "development_or_reserved_training_examples": 0,
+    "optimizer_updates": 0,
+    "limitation": "This validates construction on old training rollouts. Fresh current-checkpoint training rollouts and a matched comparison are required before claiming benefit.",
+    "independent_exact_history_mask_budget_query_and_support_checks": 59,
+    "new_training_ids_outside_previous_common_119": 3,
+    "target_tokens": 1081
+  },
+  "implementation": {
+    "src/posttrain/rl/coverage.py": "e50bb7c6cb18601eb97bd68ef3acc29749c63e3a5f7510e060622a744504e349",
+    "src/posttrain/rl/corrections.py": "23af4f2e4d01110c92ee54bd0c7b898f3b272e90a3e4fb1ffe6a103ff532912c",
+    "src/posttrain/rl/grounded.py": "84ca829f34918818d6f40fdbc8ccbaaa5872fe14d9dda979fc431cbbca31873b"
+  },
+  "regressions": [
+    {
+      "id": "5abba5e75542992ccd8e7f64",
+      "question": "In the draft of the 2017\u201318 Phoenix Suns season, The Phoneix Suns picked which player that played one season for the Kansas Jayhawks?",
+      "gold": "Josh Jackson",
+      "control": "Josh Jackson",
+      "decision": "Joshua O'Neal Jackson",
+      "searched": false,
+      "complete_support": true,
+      "gold_literal_in_initial": true
+    },
+    {
+      "id": "5ab3ed12554299753aec59f3",
+      "question": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?",
+      "gold": "Golf Magazine",
+      "control": "Golf Magazine",
+      "decision": "Time Inc.",
+      "searched": false,
+      "complete_support": true,
+      "gold_literal_in_initial": true
+    },
+    {
+      "id": "5ae5e49f55429929b08079f8",
+      "question": "War for the Planet of the Apes is a 2017 American science fiction film directed by Matt Reeves, a sequel to which 2014 American science fiction film directed by Matt Reeves and written by Mark Bomback, Rick Jaffa and Amanda Silver?",
+      "gold": "Dawn of the Planet of the Apes",
+      "control": "Dawn of the Planet of the Apes",
+      "decision": "Rise of the Planet of the Apes",
+      "searched": false,
+      "complete_support": true,
+      "gold_literal_in_initial": true
+    },
+    {
+      "id": "5aba8f7b55429901930fa832",
+      "question": "What other real life boxer did Mike Williams act with in Rocky V?",
+      "gold": "Tommy Morrison",
+      "control": "Tommy Morrison",
+      "decision": "Sylvester Stallone",
+      "searched": false,
+      "complete_support": true,
+      "gold_literal_in_initial": true
+    }
+  ],
+  "validation": {
+    "relevant_tests_passed": 54,
+    "real_causal_backward_pass": true,
+    "frozen_teacher_pairs_reproduced": 119,
+    "old_original_teacher_traces_reproduced": 170,
+    "independent_correction_checks": 59
+  },
+  "execution": {
+    "new_optimizer_updates": 0,
+    "new_gpu_run": false,
+    "new_automation": false,
+    "reserved_questions_scored": false,
+    "accuracy_gain_established": false
+  },
+  "next_step": "Fresh weighted-checkpoint training-only rollout census before any new correction-training comparison."
+}

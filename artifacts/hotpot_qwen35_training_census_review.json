@@ -1,0 +1,228 @@
+{
+  "provenance": {
+    "source_hash": "4c782095dfaf4a2d88776d70a835ba7041560118fb63eb6aaf5c376b6ade4ef3",
+    "input_sha256": "ed9c2323b80402e0333c1eebfc697613dfe2e0e032cc54ea8187a1ff36b4b712",
+    "source_files_exact": 28,
+    "local_source_differences": [],
+    "kernel": "ekanshkhullar/ta-hotpot-qwen35-training-census",
+    "account": 1,
+    "version": 1
+  },
+  "verified_at": "2026-11-21T21:13:13.237351+00:00",
+  "summary": {
+    "training_questions": 256,
+    "greedy_correct": 121,
+    "greedy_mean_f1": 0.5321665842273089,
+    "greedy_searched_questions": 63,
+    "greedy_search_calls": 86,
+    "greedy_second_search_questions": 23,
+    "greedy_stops": {
+      "answer": 225,
+      "search_limit": 19,
+      "completion_limit": 10,
+      "malformed": 2
+    },
+    "queries_with_fact_gain": 40,
+    "placeholder_queries": 0,
+    "repeated_queries": 0,
+    "repeated_observations": 3,
+    "valid_support_indices": 256,
+    "annotation_flags": {
+      "support_unavailable_in_all_retained_prefixes": 78,
+      "negation_or_contrast_in_support_review_proxy": 7
+    },
+    "missing_fact_causes": {
+      "unavailable_in_retained_prefixes": 87,
+      "document_not_selected": 130,
+      "selected_document_prefix_gap": 1
+    },
+    "wrong_with_visible_complete_support": 27,
+    "wrong_despite_new_annotated_facts": 22,
+    "incomplete_support_without_search": 129,
+    "questions_with_actionable_nonanswer_literal_probe_gain": 45,
+    "sampled_groups": 64,
+    "sampled_episodes": 256,
+    "sampled_correct": 105,
+    "sampled_stops": {
+      "completion_limit": 26,
+      "answer": 213,
+      "malformed": 3,
+      "search_limit": 14
+    },
+    "sampled_searched_episodes": 68,
+    "sampled_search_calls": 89,
+    "sampled_wrong_despite_new_annotated_facts": 14,
+    "reward_signal_groups": {
+      "em_variable": 18,
+      "f1_variable": 29,
+      "floor_variable": 36,
+      "all_em_zero": 28,
+      "all_em_one": 18,
+      "evidence_progress_variable": 11
+    },
+    "em_tied_but_f1_variable_groups": 12,
+    "f1_tied_but_floor_variable_groups": 7,
+    "training_updates": 0,
+    "development_questions_evaluated": 0
+  },
+  "training_evidence_control": {
+    "fixed_training_questions": 64,
+    "searched_questions": 13,
+    "real_correct": 33,
+    "distractor_correct": 27,
+    "real_minus_distractor": {
+      "delta": 0.09375,
+      "ci95_lo": 0.03125,
+      "ci95_hi": 0.171875,
+      "n": 64,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ab30cc755429976abd1bc3a",
+        "5ae754725542995703ce8bf2",
+        "5ae1c9ea5542997f29b3c103",
+        "5a73f2265542993a88ae2ea9",
+        "5a7ca54c55429935c91b527f",
+        "5a7d20b055429909bec76973"
+      ],
+      "lost_ids": []
+    },
+    "real_minus_distractor_searched": {
+      "delta": 0.46153846153846156,
+      "ci95_lo": 0.15384615384615385,
+      "ci95_hi": 0.7692307692307693,
+      "n": 13,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ab30cc755429976abd1bc3a",
+        "5ae754725542995703ce8bf2",
+        "5ae1c9ea5542997f29b3c103",
+        "5a73f2265542993a88ae2ea9",
+        "5a7ca54c55429935c91b527f",
+        "5a7d20b055429909bec76973"
+      ],
+      "lost_ids": []
+    }
+  },
+  "secondary_diagnostics": {
+    "initial_complete_support_questions": 64,
+    "final_complete_support_questions": 91,
+    "questions_with_fact_gain": 39,
+    "incomplete_no_search_correct": 51,
+    "incomplete_no_search_wrong": 78,
+    "actionable_probe_gain_questions": 45,
+    "actionable_probe_gain_wrong_questions": 29,
+    "actionable_probe_gain_wrong_no_search_questions": 27,
+    "single_probe_completes_support_questions": 37,
+    "single_probe_completes_support_wrong_questions": 24,
+    "executed_offline_probes": 1196,
+    "full_support_error_review_categories": {
+      "answer_form_alias_or_specificity_for_review": 21,
+      "attribute_or_entity_selection": 2,
+      "search_limit_with_complete_visible_support": 2,
+      "measurement_scope_for_adjudication": 1,
+      "question_answer_type_mismatch_for_adjudication": 1
+    },
+    "em_flat_groups_with_evidence_progress_variation": 4,
+    "f1_flat_groups_with_evidence_progress_variation": 2,
+    "em_variable_groups_flat_under_f1": 1,
+    "answer_floor_pair_rank_inversions": 5,
+    "answer_floor_groups_with_rank_inversions": 3,
+    "greedy_action_tokens": 30255,
+    "greedy_context_tokens": 110842,
+    "sampled_action_tokens": 43453,
+    "sampled_context_tokens": 113160,
+    "sampled_placeholder_queries": 5,
+    "sampled_repeated_queries": 1
+  },
+  "completion": {
+    "training_updates": 0,
+    "development_questions_evaluated": 0,
+    "weights_before": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "weights_after": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "all_parameters_frozen": true,
+    "greedy_reload_exact": 8,
+    "sampled_reload_exact": 4,
+    "seconds": 8349.919541587
+  },
+  "runtime_manifest": {
+    "config": {
+      "experiment": "evidence-selection",
+      "models": [
+        {
+          "name": "qwen35-9b",
+          "model_id": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+          "files": {
+            "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+            "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+            "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+            "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5"
+          }
+        }
+      ],
+      "max_context": 3072,
+      "max_prompt_tokens": 768,
+      "max_new_tokens": 512,
+      "max_observation_tokens": 256,
+      "passage_tokens": 96,
+      "k": 3,
+      "max_searches": 2,
+      "max_seconds": 10800,
+      "reload_rows": 8,
+      "dtype": "float16",
+      "thinking": false,
+      "optimizer_updates": 0,
+      "dependencies": [
+        "transformers==5.3.0",
+        "accelerate==1.10.1",
+        "bm25s==0.3.11",
+        "huggingface-hub==1.5.0"
+      ],
+      "claim": "Frozen training-only greedy and sampled rollout census. No optimizer updates, development scoring, teacher construction or final-test claims.",
+      "notebook_timeout": 12600,
+      "kernel_id": "ekanshkhullar/ta-hotpot-qwen35-training-census",
+      "kernel_title": "TA Hotpot Qwen35 Training Census",
+      "dev_rows": 0,
+      "window_stride": 32,
+      "account": 1,
+      "owner": "ekanshkhullar",
+      "expected_weight_hash": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+      "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+      "training_census": true,
+      "train_rows": 256,
+      "sample_questions": 64,
+      "num_generations": 4,
+      "seed": 42,
+      "candidate_query_cap": 32,
+      "plan_hash": "c3610c8d85a1928196bf42f654f3fbd85f94e4ed7f76ac54a099be3970ec7ffb",
+      "source_hash": "4c782095dfaf4a2d88776d70a835ba7041560118fb63eb6aaf5c376b6ade4ef3"
+    },
+    "training_updates": 0,
+    "development_questions_evaluated": 0,
+    "final_test_loaded": false,
+    "gpu_names": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.3.0",
+      "bm25s": "0.3.11",
+      "tokenizers": "0.22.2",
+      "accelerate": "1.10.1"
+    }
+  },
+  "independently_rechecked_raw_rows": 588,
+  "generated_trajectories": 537,
+  "verified_review_sha256": "2e50dab018bcbb44a5344dcecf554112873ee344105a7941e0524d255a56740f",
+  "summary_script_sha256": "b2e87635545219d822eb18a3b6cc3803b8e2aabd1950a13a91962ae357862dee",
+  "reviewed_case_file_sha256": "58d4720c0370d852195a98b793a1763b2c448c933d911d4c277f6b4c13ced7e1",
+  "next_step": "Keep prefix as the reference. Validate actual Qwen3.5 gradients/adapter/memory before a broad ordinary-SFT versus selective grounded-query/answer repair comparison. F1-only is a justified later reward-ablation candidate against EM; more reward variation is not proof of learning benefit. Do not adopt an answer floor merely because it activates more groups.",
+  "training_target_cautions": [
+    "Do not force search on the51 currently correct incomplete/no-search questions.",
+    "The45 probe opportunities include16 currently correct questions; only29 are current failures and27 of those make no search.",
+    "Adjudicate the binary-question/biography target and canal-measurement scope before teacher construction. Seven lexical flags alone do not establish invalid labels.",
+    "No labels changed and no SFT/RL or new model generation launched in this review. Frozen census rollouts are not on-policy RL data after an update."
+  ],
+  "limits": "Training-only census, not an accuracy gain. Literal facts and lexical flags are proxies. Candidate probes are bounded, label-scored after public candidate selection, not generated rollouts or approved teacher targets. No new reward has been trained."
+}

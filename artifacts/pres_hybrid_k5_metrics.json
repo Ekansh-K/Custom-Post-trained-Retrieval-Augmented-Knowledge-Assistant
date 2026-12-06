@@ -1,0 +1,21 @@
+{
+  "tag": "pres_hybrid_k5",
+  "adapter": "artifacts/s1_sft",
+  "retriever": "hybrid",
+  "mode": "as_is",
+  "k": 5,
+  "em": 0.43,
+  "f1": 0.5653576978576978,
+  "sec": 236.2897388935089,
+  "n": 300,
+  "recall": 0.6916666666666667,
+  "hit": 0.9366666666666666,
+  "ndcg": 0.6801572150097296,
+  "both_gold_rate": 0.44666666666666666,
+  "slices": {
+    "all": 134,
+    "partial": 147,
+    "zero": 19,
+    "empty": 0
+  }
+}

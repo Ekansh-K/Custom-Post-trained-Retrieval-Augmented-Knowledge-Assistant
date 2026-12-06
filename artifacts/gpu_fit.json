@@ -1,0 +1,54 @@
+{
+  "gpu_name": "NVIDIA RTX A6000",
+  "vram_total_gb": 47.988,
+  "runs": [
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "load_4bit_gb": 3.125,
+      "sft_peak_gb": 4.998,
+      "sft_peak_gb_4096": null,
+      "grpo_peak_gb": 4.781,
+      "status": "ok",
+      "error": null,
+      "seq_len": 2048,
+      "grpo_backend": "transformers"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-9B",
+      "load_4bit_gb": 9.81,
+      "sft_peak_gb": 11.742,
+      "sft_peak_gb_4096": null,
+      "grpo_peak_gb": 12.196,
+      "status": "ok",
+      "error": null,
+      "seq_len": 2048,
+      "grpo_backend": "transformers"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-2B",
+      "load_4bit_gb": 8.04,
+      "sft_peak_gb": 9.824,
+      "sft_peak_gb_4096": null,
+      "grpo_peak_gb": 9.343,
+      "status": "ok",
+      "error": null,
+      "seq_len": 2048,
+      "grpo_backend": "transformers"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-27B",
+      "load_4bit_gb": 24.877,
+      "sft_peak_gb": 27.12,
+      "sft_peak_gb_4096": null,
+      "grpo_peak_gb": null,
+      "status": "ok",
+      "error": null,
+      "seq_len": 2048,
+      "grpo_skipped": true
+    }
+  ],
+  "chosen_default": "Qwen/Qwen3.5-9B",
+  "vram_cap_gb": 42.0,
+  "seq_len_probe": 2048,
+  "grpo_group_size": 4
+}

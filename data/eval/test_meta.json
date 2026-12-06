@@ -1,0 +1,9 @@
+{
+  "seed": 99,
+  "n_items": 500,
+  "split": "validation",
+  "dataset": "hotpotqa/hotpot_qa",
+  "exclude": "data/eval/eval_ids.json",
+  "n_exclude": 300,
+  "role": "final_test_do_not_tune_on"
+}

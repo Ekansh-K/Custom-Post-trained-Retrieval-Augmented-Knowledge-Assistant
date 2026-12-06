@@ -1,0 +1,21 @@
+{
+  "tag": "oracle_rerank",
+  "adapter": "artifacts/s1_sft",
+  "retriever": "hybrid",
+  "mode": "oracle_promote",
+  "k": 10,
+  "em": 0.5166666666666667,
+  "f1": 0.6518050283050283,
+  "sec": 282.45682764053345,
+  "n": 300,
+  "recall": 0.875,
+  "hit": 0.9933333333333333,
+  "ndcg": 0.9017781689544917,
+  "both_gold_rate": 0.7566666666666667,
+  "slices": {
+    "all": 227,
+    "partial": 71,
+    "zero": 2,
+    "empty": 0
+  }
+}

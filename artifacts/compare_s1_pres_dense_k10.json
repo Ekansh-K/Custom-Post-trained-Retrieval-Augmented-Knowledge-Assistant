@@ -1,0 +1,29 @@
+{
+  "n": 300,
+  "em_a": 0.4666666666666667,
+  "em_b": 0.44333333333333336,
+  "disagreement": {
+    "n": 300,
+    "a_only": 17,
+    "b_only": 10,
+    "both": 123,
+    "neither": 150,
+    "delta_count": -7
+  },
+  "em_bootstrap": {
+    "delta": -0.023333333333333334,
+    "ci95_lo": -0.06,
+    "ci95_hi": 0.013333333333333334,
+    "n": 300,
+    "n_boot": 2000
+  },
+  "f1_bootstrap": {
+    "delta": -0.02338095238095238,
+    "ci95_lo": -0.05866666666666667,
+    "ci95_hi": 0.011492063492063496,
+    "n": 300,
+    "n_boot": 2000
+  },
+  "a": "artifacts/s1_fair_preds_hybrid.jsonl",
+  "b": "artifacts/pres_dense_k10_preds.jsonl"
+}

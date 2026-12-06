@@ -1,0 +1,239 @@
+{
+  "n_groups": 8,
+  "n_mixed": 2,
+  "frac_mixed": 0.25,
+  "groups": [
+    {
+      "id": "5a7a06935542990198eaf050",
+      "gold": "Arthur's Magazine",
+      "completions": [
+        "Arthur's Magazine",
+        "Arthur's Magazine",
+        "Arthur's Magazine",
+        "Arthur's Magazine"
+      ],
+      "extracted": [
+        "Arthur's Magazine",
+        "Arthur's Magazine",
+        "Arthur's Magazine",
+        "Arthur's Magazine"
+      ],
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed": false,
+      "completion_lens": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "5a879ab05542996e4f30887e",
+      "gold": "Delhi",
+      "completions": [
+        "Delhi",
+        "Delhi",
+        "Delhi",
+        "Delhi"
+      ],
+      "extracted": [
+        "Delhi",
+        "Delhi",
+        "Delhi",
+        "Delhi"
+      ],
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed": false,
+      "completion_lens": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "5a8d7341554299441c6b9fe5",
+      "gold": "President Richard Nixon",
+      "completions": [
+        "Richard Nixon's middle name",
+        "Richard Nixon",
+        "President Richard Nixon",
+        "Richard Nixon's middle name"
+      ],
+      "extracted": [
+        "Richard Nixon's middle name",
+        "Richard Nixon",
+        "President Richard Nixon",
+        "Richard Nixon's middle name"
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mixed": true,
+      "completion_lens": [
+        4,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "5a84dd955542997b5ce3ff79",
+      "gold": "alcohol",
+      "completions": [
+        "ethanol",
+        "ethanol",
+        "aldehyde",
+        "hydrochloric acid"
+      ],
+      "extracted": [
+        "ethanol",
+        "ethanol",
+        "aldehyde",
+        "hydrochloric acid"
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed": false,
+      "completion_lens": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "5a7e36045542991319bc9440",
+      "gold": "Jonathan Stark",
+      "completions": [
+        "Jonathan Stark",
+        "Jonathan Stark",
+        "Jonathan Stark",
+        "Jonathan Stark"
+      ],
+      "extracted": [
+        "Jonathan Stark",
+        "Jonathan Stark",
+        "Jonathan Stark",
+        "Jonathan Stark"
+      ],
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed": false,
+      "completion_lens": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "5a832c3455429954d2e2ec41",
+      "gold": "Badr Hari",
+      "completions": [
+        "Mohamed \"Badr Hari",
+        "Badr Hari",
+        "Badr Hari",
+        "Badr Hari"
+      ],
+      "extracted": [
+        "Mohamed \"Badr Hari",
+        "Badr Hari",
+        "Badr Hari",
+        "Badr Hari"
+      ],
+      "rewards": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed": true,
+      "completion_lens": [
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "5a7d0db955429909bec76924",
+      "gold": "2006",
+      "completions": [
+        "2006",
+        "2006",
+        "2006",
+        "2006"
+      ],
+      "extracted": [
+        "2006",
+        "2006",
+        "2006",
+        "2006"
+      ],
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mixed": false,
+      "completion_lens": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "5a89372855429951533612e6",
+      "gold": "6.213 km long",
+      "completions": [
+        "3.873 km (2.407 mi)",
+        "4.236 km",
+        "5.9 km",
+        "5.69 km"
+      ],
+      "extracted": [
+        "3.873 km (2.407 mi)",
+        "4.236 km",
+        "5.9 km",
+        "5.69 km"
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed": false,
+      "completion_lens": [
+        4,
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}

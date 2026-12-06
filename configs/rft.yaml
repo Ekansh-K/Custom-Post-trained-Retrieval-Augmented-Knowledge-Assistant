@@ -1,0 +1,11 @@
+lr: 1.0e-4
+epochs: 1
+max_seq_len: 4096
+lora_r: 16
+lora_alpha: 32
+batch_size: 1
+grad_accum: 8
+max_steps: 200
+data: data/rft/hotpot_rft.jsonl
+adapter: artifacts/s1_sft
+output_dir: artifacts/rft

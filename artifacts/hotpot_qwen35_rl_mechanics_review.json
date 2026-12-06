@@ -1,0 +1,156 @@
+{
+  "source_hash": "cb57dccf9a7ee896a4487a67bcd93f990f57edab1cb8fbda7b0299d164edaaa0",
+  "account": 1,
+  "kernel": "ekanshkhullar/ta-hotpot-qwen35-rl-mechanics",
+  "version": 1,
+  "review_sha256": "2e41dfc419ed4a7422bfe5a343fbd69bbac6bf848dc9e2590459a5532df86203",
+  "summary": {
+    "em": {
+      "successful_updates": 1,
+      "mean_objective": -2.2351741790771484e-08,
+      "grad_norm": 1.63532400521604,
+      "changed_tensors": 496,
+      "max_initial_old_policy_difference": 0.0,
+      "mean_post_update_sampled_k3_kl": 0.026970675738994032,
+      "overflow_retries": 0,
+      "final_amp_scale": 128.0,
+      "target_tokens": 156,
+      "context_tokens": 4939,
+      "memory": [
+        {
+          "device": 0,
+          "name": "Tesla T4",
+          "allocated": 7338336256,
+          "reserved": 8361345024,
+          "peak_allocated": 8182431232,
+          "peak_reserved": 8361345024,
+          "total": 15636037632
+        },
+        {
+          "device": 1,
+          "name": "Tesla T4",
+          "allocated": 10863049216,
+          "reserved": 12010389504,
+          "peak_allocated": 11737452032,
+          "peak_reserved": 12010389504,
+          "total": 15636037632
+        }
+      ],
+      "seconds": 42.10154530600005
+    },
+    "f1": {
+      "successful_updates": 1,
+      "mean_objective": -7.450580596923828e-09,
+      "grad_norm": 3.8419114819493405,
+      "changed_tensors": 496,
+      "max_initial_old_policy_difference": 0.0,
+      "mean_post_update_sampled_k3_kl": 0.03831054316833615,
+      "overflow_retries": 0,
+      "final_amp_scale": 128.0,
+      "target_tokens": 156,
+      "context_tokens": 4939,
+      "memory": [
+        {
+          "device": 0,
+          "name": "Tesla T4",
+          "allocated": 7338336256,
+          "reserved": 8478785536,
+          "peak_allocated": 8183008768,
+          "peak_reserved": 8478785536,
+          "total": 15636037632
+        },
+        {
+          "device": 1,
+          "name": "Tesla T4",
+          "allocated": 10863049216,
+          "reserved": 12108955648,
+          "peak_allocated": 11739571200,
+          "peak_reserved": 12108955648,
+          "total": 15636037632
+        }
+      ],
+      "seconds": 41.54045605400006
+    }
+  },
+  "reward_plan": [
+    {
+      "id": "5a73589d55429901807dafd1",
+      "metric": "em",
+      "rewards": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "advantages": [
+        1.7320507675688783,
+        -0.5773502558562927,
+        -0.5773502558562927,
+        -0.5773502558562927
+      ]
+    },
+    {
+      "id": "5a73589d55429901807dafd1",
+      "metric": "f1",
+      "rewards": [
+        1.0,
+        0.8,
+        0.0,
+        0.8
+      ],
+      "advantages": [
+        0.9113223531369541,
+        0.3905667227729804,
+        -1.6924557986829147,
+        0.3905667227729804
+      ]
+    },
+    {
+      "id": "5adff3f355429925eb1afb85",
+      "metric": "em",
+      "rewards": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "advantages": [
+        1.7320507675688783,
+        -0.5773502558562927,
+        -0.5773502558562927,
+        -0.5773502558562927
+      ]
+    },
+    {
+      "id": "5adff3f355429925eb1afb85",
+      "metric": "f1",
+      "rewards": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        1.7320507675688783,
+        -0.5773502558562927,
+        -0.5773502558562927,
+        -0.5773502558562927
+      ]
+    }
+  ],
+  "completion": {
+    "training_updates": 2,
+    "updates_per_arm": 1,
+    "development_questions_evaluated": 0,
+    "adapter_start": "34f04b1f860236ac6d12e2775b5d380b94cc0682de46e8aafce5b0cd550e3512",
+    "base_hash": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "final_hashes": {
+      "em": "079f8d7d59fe0c8a821a17f1b245778ac3e76cdd7aa93c99c3d022ccae95f691",
+      "f1": "859cf2a02c31717f9b696e8a7b5086092e9f2d784c0f458962cbbee6995c4e50"
+    },
+    "reference_unchanged": true,
+    "exact_reload_policies": 3,
+    "seconds": 640.115619749
+  },
+  "limits": "Two selected four-sample training groups and one update per outcome reward. No policy-quality evaluation, development accuracy, long-rollout memory guarantee or full RL campaign."
+}

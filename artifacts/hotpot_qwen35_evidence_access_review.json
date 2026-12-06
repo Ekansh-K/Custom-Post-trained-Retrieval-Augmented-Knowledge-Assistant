@@ -1,0 +1,498 @@
+{
+  "verified_at": "2026-11-10T15:21:22.617896+00:00",
+  "provenance": {
+    "source_hash": "0806d124e1f062ac20e41ad0da43aec1c73ee9ac6d93b5761b0648022893d688",
+    "input_sha256": "555bf780de449990a6a143b74d36acce693db1325c5d4938f5bab5e073ca7611",
+    "source_files_exact": 27,
+    "local_source_differences": [],
+    "kernel": "ekanshkhullar/ta-hotpot-qwen35-evidence-access",
+    "account": 1,
+    "version": 1
+  },
+  "verified_review_sha256": "5c3b64ac8df7b6810dd74bc0f2643877ac12bf176fcc586434f6af7bfb90687d",
+  "paired_cases_sha256": "a071402a399a627304180a4fa58610bc17ef90e0214c9b3f652307215e1e6b12",
+  "summary_script_sha256": "e0a0ddd6ea1a517e66d554a75d86a67c63cfd9bbf0e0fd811909c03df8b8a2b0",
+  "raw_em_and_f1_rechecked_rows": 768,
+  "model": {
+    "name": "qwen35-9b",
+    "model_id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "files": {
+      "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+      "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5"
+    }
+  },
+  "runtime_versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.3.0",
+    "bm25s": "0.3.11",
+    "accelerate": "1.10.1",
+    "tokenizers": "0.22.2"
+  },
+  "conditions": {
+    "prefix": {
+      "n": 128,
+      "correct": 60,
+      "searched_questions": 32,
+      "search_calls": 45,
+      "second_search_questions": 13,
+      "stop_reasons": {
+        "answer": 112,
+        "completion_limit": 4,
+        "search_limit": 11,
+        "malformed": 1
+      },
+      "median_prediction_words": 2.0,
+      "real_minus_distractor": {
+        "delta": 0.0703125,
+        "ci95_lo": 0.03125,
+        "ci95_hi": 0.1171875,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8ad7ee5542992d82986f99",
+          "5ae631a45542992ae0d16272",
+          "5ab854635542992aa3b8c8b8",
+          "5ab97f8b5542996be202052b",
+          "5adc344c5542996e685252de",
+          "5ac123015542992a796dee03",
+          "5ab58104554299637185c5b4",
+          "5ae4cc3f55429908b632647d",
+          "5a778d3b55429949eeb29eee"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.28125,
+        "ci95_lo": 0.125,
+        "ci95_hi": 0.4375,
+        "n": 32,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8ad7ee5542992d82986f99",
+          "5ae631a45542992ae0d16272",
+          "5ab854635542992aa3b8c8b8",
+          "5ab97f8b5542996be202052b",
+          "5adc344c5542996e685252de",
+          "5ac123015542992a796dee03",
+          "5ab58104554299637185c5b4",
+          "5ae4cc3f55429908b632647d",
+          "5a778d3b55429949eeb29eee"
+        ],
+        "lost_ids": []
+      },
+      "coverage_eligible": 128,
+      "invalid_support_annotations": 0,
+      "questions_adding_support": 23,
+      "questions_completing_support": 14,
+      "correct_with_added_support": 10,
+      "initial_complete_correct": 22,
+      "initial_complete_n": 32,
+      "initial_incomplete_correct": 38,
+      "initial_incomplete_n": 96,
+      "added_support_and_real_better_ids": [
+        "5a8ad7ee5542992d82986f99",
+        "5ab854635542992aa3b8c8b8",
+        "5ab97f8b5542996be202052b",
+        "5adc344c5542996e685252de",
+        "5ac123015542992a796dee03",
+        "5ab58104554299637185c5b4",
+        "5ae4cc3f55429908b632647d",
+        "5a778d3b55429949eeb29eee"
+      ],
+      "action_tokens": 14440,
+      "context_tokens": 55994,
+      "observation_tokens": 11147,
+      "final_complete_support": 46,
+      "distractor_correct": 51,
+      "exact_primary_histories_vs_prefix": 128,
+      "new_completion_limit_ids_vs_prefix": [],
+      "resolved_completion_limit_ids_vs_prefix": []
+    },
+    "search_full": {
+      "n": 128,
+      "correct": 61,
+      "searched_questions": 32,
+      "search_calls": 44,
+      "second_search_questions": 12,
+      "stop_reasons": {
+        "answer": 113,
+        "completion_limit": 4,
+        "search_limit": 10,
+        "malformed": 1
+      },
+      "median_prediction_words": 2.0,
+      "real_minus_distractor": {
+        "delta": 0.078125,
+        "ci95_lo": 0.03125,
+        "ci95_hi": 0.125,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8ad7ee5542992d82986f99",
+          "5ae631a45542992ae0d16272",
+          "5ab854635542992aa3b8c8b8",
+          "5ab97f8b5542996be202052b",
+          "5adc344c5542996e685252de",
+          "5ac123015542992a796dee03",
+          "5ab58104554299637185c5b4",
+          "5ae4cc3f55429908b632647d",
+          "5a7f6c285542994857a7673a",
+          "5a778d3b55429949eeb29eee"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.3125,
+        "ci95_lo": 0.15625,
+        "ci95_hi": 0.46875,
+        "n": 32,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8ad7ee5542992d82986f99",
+          "5ae631a45542992ae0d16272",
+          "5ab854635542992aa3b8c8b8",
+          "5ab97f8b5542996be202052b",
+          "5adc344c5542996e685252de",
+          "5ac123015542992a796dee03",
+          "5ab58104554299637185c5b4",
+          "5ae4cc3f55429908b632647d",
+          "5a7f6c285542994857a7673a",
+          "5a778d3b55429949eeb29eee"
+        ],
+        "lost_ids": []
+      },
+      "coverage_eligible": 128,
+      "invalid_support_annotations": 0,
+      "questions_adding_support": 23,
+      "questions_completing_support": 15,
+      "correct_with_added_support": 11,
+      "initial_complete_correct": 22,
+      "initial_complete_n": 32,
+      "initial_incomplete_correct": 39,
+      "initial_incomplete_n": 96,
+      "added_support_and_real_better_ids": [
+        "5a8ad7ee5542992d82986f99",
+        "5ab854635542992aa3b8c8b8",
+        "5ab97f8b5542996be202052b",
+        "5adc344c5542996e685252de",
+        "5ac123015542992a796dee03",
+        "5ab58104554299637185c5b4",
+        "5ae4cc3f55429908b632647d",
+        "5a7f6c285542994857a7673a",
+        "5a778d3b55429949eeb29eee"
+      ],
+      "action_tokens": 14429,
+      "context_tokens": 55791,
+      "observation_tokens": 10944,
+      "final_complete_support": 47,
+      "distractor_correct": 51,
+      "exact_primary_histories_vs_prefix": 117,
+      "new_completion_limit_ids_vs_prefix": [],
+      "resolved_completion_limit_ids_vs_prefix": []
+    },
+    "all_full": {
+      "n": 128,
+      "correct": 62,
+      "searched_questions": 30,
+      "search_calls": 41,
+      "second_search_questions": 11,
+      "stop_reasons": {
+        "answer": 111,
+        "completion_limit": 8,
+        "search_limit": 8,
+        "malformed": 1
+      },
+      "median_prediction_words": 2.0,
+      "real_minus_distractor": {
+        "delta": 0.0546875,
+        "ci95_lo": 0.015625,
+        "ci95_hi": 0.09375,
+        "n": 128,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8ad7ee5542992d82986f99",
+          "5ab97f8b5542996be202052b",
+          "5adc344c5542996e685252de",
+          "5ac123015542992a796dee03",
+          "5ae09ae95542993d6555ebb3",
+          "5ae4cc3f55429908b632647d",
+          "5a778d3b55429949eeb29eee"
+        ],
+        "lost_ids": []
+      },
+      "real_minus_distractor_searched": {
+        "delta": 0.23333333333333334,
+        "ci95_lo": 0.1,
+        "ci95_hi": 0.4,
+        "n": 30,
+        "n_boot": 2000,
+        "gained_ids": [
+          "5a8ad7ee5542992d82986f99",
+          "5ab97f8b5542996be202052b",
+          "5adc344c5542996e685252de",
+          "5ac123015542992a796dee03",
+          "5ae09ae95542993d6555ebb3",
+          "5ae4cc3f55429908b632647d",
+          "5a778d3b55429949eeb29eee"
+        ],
+        "lost_ids": []
+      },
+      "coverage_eligible": 128,
+      "invalid_support_annotations": 0,
+      "questions_adding_support": 21,
+      "questions_completing_support": 16,
+      "correct_with_added_support": 10,
+      "initial_complete_correct": 22,
+      "initial_complete_n": 31,
+      "initial_incomplete_correct": 40,
+      "initial_incomplete_n": 97,
+      "added_support_and_real_better_ids": [
+        "5a8ad7ee5542992d82986f99",
+        "5ab97f8b5542996be202052b",
+        "5adc344c5542996e685252de",
+        "5ac123015542992a796dee03",
+        "5ae09ae95542993d6555ebb3",
+        "5ae4cc3f55429908b632647d",
+        "5a778d3b55429949eeb29eee"
+      ],
+      "action_tokens": 16408,
+      "context_tokens": 55023,
+      "observation_tokens": 10177,
+      "final_complete_support": 47,
+      "distractor_correct": 55,
+      "exact_primary_histories_vs_prefix": 91,
+      "new_completion_limit_ids_vs_prefix": [
+        "5a7534685542996c70cfaeaa",
+        "5a744ef755429979e28828e3",
+        "5ab63c4a5542995eadeeff8c",
+        "5a7f6c285542994857a7673a"
+      ],
+      "resolved_completion_limit_ids_vs_prefix": []
+    }
+  },
+  "contrasts": {
+    "search_full_minus_prefix": {
+      "delta": 0.0078125,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0234375,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a7f6c285542994857a7673a"
+      ],
+      "lost_ids": []
+    },
+    "all_full_minus_prefix": {
+      "delta": 0.015625,
+      "ci95_lo": -0.015625,
+      "ci95_hi": 0.046875,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5abfa2f95542997ec76fd410",
+        "5ac3d1b0554299204fd21e89",
+        "5ae09ae95542993d6555ebb3"
+      ],
+      "lost_ids": [
+        "5ae1e0a65542997f29b3c159"
+      ]
+    },
+    "all_full_minus_search_full": {
+      "delta": 0.0078125,
+      "ci95_lo": -0.0234375,
+      "ci95_hi": 0.046875,
+      "n": 128,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5abfa2f95542997ec76fd410",
+        "5ac3d1b0554299204fd21e89",
+        "5ae09ae95542993d6555ebb3"
+      ],
+      "lost_ids": [
+        "5ae1e0a65542997f29b3c159",
+        "5a7f6c285542994857a7673a"
+      ]
+    }
+  },
+  "exposure": {
+    "prefix": {
+      "initial_packs_changed": 0,
+      "search_observations_changed": 0,
+      "query_lists_changed": 0
+    },
+    "search_full": {
+      "initial_packs_changed": 0,
+      "search_observations_changed": 14,
+      "query_lists_changed": 3
+    },
+    "all_full": {
+      "initial_packs_changed": 31,
+      "search_observations_changed": 10,
+      "query_lists_changed": 12
+    }
+  },
+  "coverage_changes": {
+    "search_full": {
+      "eligible": 128,
+      "gained_fact_ids_questions": [
+        "5ab854635542992aa3b8c8b8",
+        "5a71691d5542994082a3e81d",
+        "5a7f6c285542994857a7673a"
+      ],
+      "lost_fact_ids_questions": [
+        "5a71691d5542994082a3e81d",
+        "5adf8a765542995ec70e9035"
+      ],
+      "net_visible_facts": 1,
+      "complete_support_questions": 47,
+      "fixed_prefix_query_net_facts": 2
+    },
+    "all_full": {
+      "eligible": 128,
+      "gained_fact_ids_questions": [
+        "5a7534685542996c70cfaeaa",
+        "5ae789025542994a481bbd78",
+        "5ae631a45542992ae0d16272",
+        "5ab854635542992aa3b8c8b8",
+        "5ac3d1b0554299204fd21e89",
+        "5a71691d5542994082a3e81d",
+        "5a80e8ca55429938b6142249",
+        "5ab766e75542993667793fd0",
+        "5ae09ae95542993d6555ebb3",
+        "5a80af89554299485f5986b7",
+        "5a7f6c285542994857a7673a"
+      ],
+      "lost_fact_ids_questions": [
+        "5a8503055542997175ce1f62",
+        "5ab854635542992aa3b8c8b8",
+        "5a71691d5542994082a3e81d",
+        "5a80e8ca55429938b6142249",
+        "5ab63c4a5542995eadeeff8c",
+        "5ab58104554299637185c5b4",
+        "5a80af89554299485f5986b7",
+        "5a7f6c285542994857a7673a",
+        "5adf8a765542995ec70e9035"
+      ],
+      "net_visible_facts": 2,
+      "complete_support_questions": 47,
+      "fixed_prefix_query_net_facts": 2
+    }
+  },
+  "baseline_support_strata": {
+    "True": {
+      "n": 32,
+      "correct": {
+        "prefix": 22,
+        "search_full": 22,
+        "all_full": 22
+      },
+      "contrasts": {
+        "search_full": {
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "n": 32,
+          "n_boot": 2000,
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "all_full": {
+          "delta": 0.0,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.0,
+          "n": 32,
+          "n_boot": 2000,
+          "gained_ids": [],
+          "lost_ids": []
+        }
+      }
+    },
+    "False": {
+      "n": 96,
+      "correct": {
+        "prefix": 38,
+        "search_full": 39,
+        "all_full": 40
+      },
+      "contrasts": {
+        "search_full": {
+          "delta": 0.010416666666666666,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.03125,
+          "n": 96,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7f6c285542994857a7673a"
+          ],
+          "lost_ids": []
+        },
+        "all_full": {
+          "delta": 0.020833333333333332,
+          "ci95_lo": -0.020833333333333332,
+          "ci95_hi": 0.0625,
+          "n": 96,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5abfa2f95542997ec76fd410",
+            "5ac3d1b0554299204fd21e89",
+            "5ae09ae95542993d6555ebb3"
+          ],
+          "lost_ids": [
+            "5ae1e0a65542997f29b3c159"
+          ]
+        }
+      }
+    }
+  },
+  "completion": {
+    "training_updates": 0,
+    "weights_before": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "weights_after": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "reload_rows_exact_per_arm": {
+      "prefix": 8,
+      "search_full": 8,
+      "all_full": 8
+    },
+    "parent_replay_rows_exact": 8,
+    "all_parameters_frozen": true,
+    "seconds": 5932.772246275999
+  },
+  "parent_replay_exact": 8,
+  "fresh_base_reload_exact_per_arm": {
+    "prefix": 8,
+    "search_full": 8,
+    "all_full": 8
+  },
+  "training_updates": 0,
+  "reserved_questions_scored": false,
+  "generated_trajectories": 510,
+  "changed_case_interpretations": {
+    "5abfa2f95542997ec76fd410": {
+      "category": "answer_scope_gain",
+      "interpretation": "All-full removes the team name from an answer that already includes the correct league. Literal supporting-fact coverage is unchanged. This is an official-EM answer-scope improvement, not established new evidence acquisition."
+    },
+    "5ac3d1b0554299204fd21e89": {
+      "category": "direct_evidence_gain",
+      "interpretation": "The moved Baylor window exposes the sentence naming Cactus Bowl and the Boise State win. Both policies make no search. Prefix incorrectly infers that fewer season wins preclude winning the head-to-head game."
+    },
+    "5ae1e0a65542997f29b3c159": {
+      "category": "distractor_related_abstention_regression",
+      "interpretation": "The Magic Roundabout evidence is identical. A moved Fiona Chalmers window adds Ray Winstone in The Negotiator. All-full then declines without checking Ray Winstone. Neither arm has the complete Ray Winstone supporting sentence. This supports a distraction/answer-selection hypothesis rather than loss of the retained film passage."
+    },
+    "5ae09ae95542993d6555ebb3": {
+      "category": "official_em_gain_with_question_evidence_conflict",
+      "interpretation": "All-full reaches the Luis Alvarez query within two searches and returns gold 1968. However the annotated Alvarezsauroidea passage explicitly says it was named for historian Don Gregorio Alvarez, not physicist Luis Alvarez. Matching this gold answer is not sufficient evidence of correct relational grounding. Preserve the official score and flag the premise for independent adjudication."
+    },
+    "5a7f6c285542994857a7673a": {
+      "category": "search_only_recovery_and_all_full_completion_failure",
+      "interpretation": "Search-full retrieves Randy Hughes in one search and answers, while prefix exhausts its search budget. All-full already exposes the plane-owner sentence but retains a film snippet cut at Pink and loses a complete singer-identification sentence. It debates the incomplete bridge until the 512-token limit. Full-sentence coverage is a proxy: the selected Patsy Cline window still contains the country-singer clause."
+    }
+  },
+  "reviewed_case_artifact": "/data/TA_Project/scratch/hotpot-repair/qwen35-evidence-access-v1/reviewed-access-cases.json",
+  "environment_decision": "Retain prefix as the reference environment. Search-only windows are a bounded candidate with one gain and zero losses, not an established general improvement. Do not adopt all-full based on its two-answer net gain; one gain has a contradictory premise and four new completion failures occur.",
+  "next_stage": "Collect training-only rollout errors and reachable-evidence/annotation-quality census before choosing demonstrations or rewards. Keep inspected development cases out of training targets. No training or replacement notebook is launched in this review.",
+  "limits": "One frozen greedy model and fresh development split, adapted from prior diagnostics. Paired bootstrap intervals are descriptive with no multiple-comparison adjustment. Same budget maxima do not match realized compute. Literal support is a proxy and can include negated relations. Different queries and searched subsets limit attribution. No reserved-test, training-gain or historical9B claim."
+}

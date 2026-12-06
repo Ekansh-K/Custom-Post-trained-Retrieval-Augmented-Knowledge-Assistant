@@ -1,0 +1,16 @@
+p: 0.8
+n_distract: 4
+max_rows: 20000
+seed: 42
+lr: 1.0e-4
+epochs: 1
+max_seq_len: 4096
+lora_r: 16
+lora_alpha: 32
+batch_size: 1
+grad_accum: 8
+max_steps: 400
+data: data/s3/hotpot_raft.jsonl
+s1_adapter: artifacts/s1_sft
+output_dir: artifacts/s3_raft
+max_new_tokens: 512

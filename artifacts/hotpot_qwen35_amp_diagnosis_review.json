@@ -1,0 +1,54 @@
+{
+  "summary": {
+    "ordinary": {
+      "updates": 1,
+      "overflow_retries": 2,
+      "finite_scale": 32.0,
+      "loss": 0.2697126269340515,
+      "changed_adapter_tensors": 248,
+      "trace_hash": "f210d549b59a16c5e29ea4a25859e76d69e3849e33527e94022a294d954a6660",
+      "original_schedule_step": 1,
+      "reload_scores_exact": true
+    },
+    "answer_repair": {
+      "updates": 1,
+      "overflow_retries": 2,
+      "finite_scale": 32.0,
+      "loss": 1.3791741132736206,
+      "changed_adapter_tensors": 248,
+      "trace_hash": "cfe66ca73733e29594e3aeb7c6ee0a84f2b3ad3e9e90e09531a132c9bb680ba7",
+      "original_schedule_step": 12,
+      "reload_scores_exact": true
+    },
+    "search_continuation": {
+      "updates": 1,
+      "overflow_retries": 1,
+      "finite_scale": 64.0,
+      "loss": 0.9980390667915344,
+      "changed_adapter_tensors": 248,
+      "trace_hash": "a580c08c6ba0ef11007fbeb404477c0a3152c9d73c0a682588ece0774f737c63",
+      "original_schedule_step": 7,
+      "reload_scores_exact": true
+    }
+  },
+  "completion": {
+    "optimizer_updates": 3,
+    "base_hash": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "initial_adapter_hash": "2fc7423c31ec1d5934f4d4bf13de7f185d48ea82deb3105895860e861016c6f7",
+    "development_questions_evaluated": 0,
+    "reload_scores_exact": true,
+    "seconds": 454.693233252
+  },
+  "interpretation": "Numerical training-only diagnosis on three frozen traces. No development accuracy or full 128-update stability claim.",
+  "provenance": {
+    "source_hash": "b7fe5b9d9d74ece91a2bc4337e9bade19ca7db58db054670b27868ed2f108dd2",
+    "input_sha256": "2a02809589c60a5126fbad15f958df602d6bc89a2d320fbf910bb666fe6b4eb8",
+    "source_files_exact": 30,
+    "local_source_differences": [],
+    "kernel": "ekanshkhullar/ta-hotpot-qwen35-amp-diagnosis",
+    "account": 1,
+    "version": 1
+  },
+  "verified_at": "2026-11-25T20:04:49.249579+00:00",
+  "claim": "Three verified training-only numerical probes. No development accuracy or full-schedule stability claim."
+}

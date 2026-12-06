@@ -1,0 +1,808 @@
+{
+  "summary": {
+    "fresh_training_questions": 1024,
+    "eligible_paths": 4,
+    "selected_questions": 4,
+    "curation_reasons": {
+      "no_path_in_bounded_public_title_search": 377,
+      "literal_reference_already_visible": 341,
+      "initial_support_complete": 231,
+      "binary_target_hold": 71,
+      "eligible_bridge": 4
+    },
+    "natural_episodes": 16,
+    "natural_correct": 0,
+    "natural_stops": {
+      "answer": 15,
+      "search_limit": 1
+    },
+    "natural_second_search_episodes": 1,
+    "natural_second_search_correct": 0,
+    "reader_trajectories_per_arm": 16,
+    "reader_correct": {
+      "one_hop": 0,
+      "two_hop": 11,
+      "second_distractor": 0
+    },
+    "reader_stops": {
+      "one_hop": {
+        "answer": 14,
+        "search_requested": 2
+      },
+      "two_hop": {
+        "answer": 14,
+        "search_requested": 1,
+        "malformed": 1
+      },
+      "second_distractor": {
+        "answer": 5,
+        "search_requested": 11
+      }
+    },
+    "reader_mean_f1": {
+      "one_hop": 0.011363636363636362,
+      "two_hop": 0.7794540229885057,
+      "second_distractor": 0.0
+    },
+    "reader_generated_tokens": {
+      "one_hop": 148,
+      "two_hop": 181,
+      "second_distractor": 147
+    },
+    "natural_mixed_em_groups": 0,
+    "reader_two_minus_one": {
+      "questions": 4,
+      "trajectories": 16,
+      "delta_question_mean": 0.6875,
+      "ci95_lo": 0.375,
+      "ci95_hi": 1.0,
+      "trajectory_gains": 11,
+      "trajectory_losses": 0,
+      "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+    },
+    "reader_real_minus_distractor": {
+      "questions": 4,
+      "trajectories": 16,
+      "delta_question_mean": 0.6875,
+      "ci95_lo": 0.375,
+      "ci95_hi": 1.0,
+      "trajectory_gains": 11,
+      "trajectory_losses": 0,
+      "method": "Question-cluster bootstrap of within-question trajectory means; descriptive, training-only."
+    },
+    "exact_answer_candidate_episodes": 11,
+    "exact_answer_candidate_questions": 4,
+    "second_evidence_sensitive_questions": 4,
+    "control_questions_adding_annotated_facts": 0,
+    "training_updates": 0,
+    "development_questions_evaluated": 0
+  },
+  "candidates": [
+    {
+      "id": "5a8624c8554299211dda2a86",
+      "sample_index": 0,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "1957",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "bb455f8328a9ca4840a957cac2a27fe105eb68dc8cdb966468cd8c0e50026fdf",
+      "native_final_action_hash": "82fccc58dced651d12676fab065bd09c719dfdab196bdc072f432476da0c2bcf",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5a8624c8554299211dda2a86",
+      "sample_index": 1,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "1957",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "bb455f8328a9ca4840a957cac2a27fe105eb68dc8cdb966468cd8c0e50026fdf",
+      "native_final_action_hash": "82fccc58dced651d12676fab065bd09c719dfdab196bdc072f432476da0c2bcf",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5a8624c8554299211dda2a86",
+      "sample_index": 2,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "1957",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "bb455f8328a9ca4840a957cac2a27fe105eb68dc8cdb966468cd8c0e50026fdf",
+      "native_final_action_hash": "82fccc58dced651d12676fab065bd09c719dfdab196bdc072f432476da0c2bcf",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5a8624c8554299211dda2a86",
+      "sample_index": 3,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "1957",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "bb455f8328a9ca4840a957cac2a27fe105eb68dc8cdb966468cd8c0e50026fdf",
+      "native_final_action_hash": "82fccc58dced651d12676fab065bd09c719dfdab196bdc072f432476da0c2bcf",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5add82fc5542997545bbbd57",
+      "sample_index": 0,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "Old Hume Highway",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "e77f9c5132128a027edffee2e3738d6b9e4f3bb9d81ac89cb4d57c031edf5828",
+      "native_final_action_hash": "4a9d2a734bf9015a0fa639b0e8a92b1b44cc9b1c762b19251925e31127502081",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5add82fc5542997545bbbd57",
+      "sample_index": 1,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "Old Hume Highway",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "e77f9c5132128a027edffee2e3738d6b9e4f3bb9d81ac89cb4d57c031edf5828",
+      "native_final_action_hash": "4a9d2a734bf9015a0fa639b0e8a92b1b44cc9b1c762b19251925e31127502081",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5add82fc5542997545bbbd57",
+      "sample_index": 2,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "Old Hume Highway",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "e77f9c5132128a027edffee2e3738d6b9e4f3bb9d81ac89cb4d57c031edf5828",
+      "native_final_action_hash": "4a9d2a734bf9015a0fa639b0e8a92b1b44cc9b1c762b19251925e31127502081",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5add82fc5542997545bbbd57",
+      "sample_index": 3,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "Old Hume Highway",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "e77f9c5132128a027edffee2e3738d6b9e4f3bb9d81ac89cb4d57c031edf5828",
+      "native_final_action_hash": "4a9d2a734bf9015a0fa639b0e8a92b1b44cc9b1c762b19251925e31127502081",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5a7b216e554299042af8f6f8",
+      "sample_index": 0,
+      "em": 0,
+      "f1": 0.0,
+      "prediction": "",
+      "eligible_exact_answer_candidate": false,
+      "second_evidence_sensitive": false,
+      "teacher_query_prefix_hash": "961765e8d563ad81be2562f123f5932b0460bfe73e7f48cfc958e7b3bc12aade",
+      "native_final_action_hash": "4130197bb18ee8b36a982446c14d1aa6c6d37c051eae72dd60926aec605330c1",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5a7b216e554299042af8f6f8",
+      "sample_index": 1,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "prediction": "80",
+      "eligible_exact_answer_candidate": false,
+      "second_evidence_sensitive": false,
+      "teacher_query_prefix_hash": "961765e8d563ad81be2562f123f5932b0460bfe73e7f48cfc958e7b3bc12aade",
+      "native_final_action_hash": "67902228df75b673b6d178f72f6b6d4e1740e71ae6b3e32b1cfe46333d8931a3",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5a7b216e554299042af8f6f8",
+      "sample_index": 2,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "over 80",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "961765e8d563ad81be2562f123f5932b0460bfe73e7f48cfc958e7b3bc12aade",
+      "native_final_action_hash": "d527167ab856e82874bddbbad21f972ecbc730be70fccbb8e2f5496c2fde7774",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5a7b216e554299042af8f6f8",
+      "sample_index": 3,
+      "em": 0,
+      "f1": 0.6666666666666666,
+      "prediction": "80",
+      "eligible_exact_answer_candidate": false,
+      "second_evidence_sensitive": false,
+      "teacher_query_prefix_hash": "961765e8d563ad81be2562f123f5932b0460bfe73e7f48cfc958e7b3bc12aade",
+      "native_final_action_hash": "67902228df75b673b6d178f72f6b6d4e1740e71ae6b3e32b1cfe46333d8931a3",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5ab444c35542991779162c48",
+      "sample_index": 0,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "4 km",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "3aa6e664862587bb37ba346e05cb17593907eba542d6ca0fef34eaf946d574e2",
+      "native_final_action_hash": "c59e43bd48a39e0fa7aa79b836b94aa3a8f2f5f3337e3f520cb9af6fc39c8ddc",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5ab444c35542991779162c48",
+      "sample_index": 1,
+      "em": 0,
+      "f1": 0.0,
+      "prediction": "",
+      "eligible_exact_answer_candidate": false,
+      "second_evidence_sensitive": false,
+      "teacher_query_prefix_hash": "3aa6e664862587bb37ba346e05cb17593907eba542d6ca0fef34eaf946d574e2",
+      "native_final_action_hash": "c2c1728c21c367859b7879f9416f5ecaac670c6fd220c5a46c53db1d3e40cc6c",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5ab444c35542991779162c48",
+      "sample_index": 2,
+      "em": 0,
+      "f1": 0.13793103448275862,
+      "prediction": "Geneva Airport is located 4 km northwest of the city centre, and since PrivatAir is headquartered at Geneva Airport, it is also 4 km northwest of the city centre.",
+      "eligible_exact_answer_candidate": false,
+      "second_evidence_sensitive": false,
+      "teacher_query_prefix_hash": "3aa6e664862587bb37ba346e05cb17593907eba542d6ca0fef34eaf946d574e2",
+      "native_final_action_hash": "0c7f91230cdff1a8ed5b9e008f65a153422949dac319b2afc53f627f4dee1e75",
+      "training_approved": false,
+      "requires_case_review": true
+    },
+    {
+      "id": "5ab444c35542991779162c48",
+      "sample_index": 3,
+      "em": 1,
+      "f1": 1.0,
+      "prediction": "4 km",
+      "eligible_exact_answer_candidate": true,
+      "second_evidence_sensitive": true,
+      "teacher_query_prefix_hash": "3aa6e664862587bb37ba346e05cb17593907eba542d6ca0fef34eaf946d574e2",
+      "native_final_action_hash": "c59e43bd48a39e0fa7aa79b836b94aa3a8f2f5f3337e3f520cb9af6fc39c8ddc",
+      "training_approved": false,
+      "requires_case_review": true
+    }
+  ],
+  "completion": {
+    "training_updates": 0,
+    "development_questions_evaluated": 0,
+    "all_parameters_frozen": true,
+    "weights_before": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "weights_after": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+    "adapter_state_hash": "34f04b1f860236ac6d12e2775b5d380b94cc0682de46e8aafce5b0cd550e3512",
+    "natural_reload_exact": 8,
+    "reader_reload_exact": 6,
+    "seconds": 833.8571669150001
+  },
+  "provenance_runtime": {
+    "weights": {
+      "sha256": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+      "dtype": "float16",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "device_map": {
+        "model.embed_tokens": "0",
+        "model.layers.0": "0",
+        "model.layers.1": "0",
+        "model.layers.2": "0",
+        "model.layers.3": "0",
+        "model.layers.4": "0",
+        "model.layers.5": "0",
+        "model.layers.6": "0",
+        "model.layers.7": "0",
+        "model.layers.8": "0",
+        "model.layers.9": "0",
+        "model.layers.10": "0",
+        "model.layers.11": "0",
+        "model.layers.12": "1",
+        "model.layers.13": "1",
+        "model.layers.14": "1",
+        "model.layers.15": "1",
+        "model.layers.16": "1",
+        "model.layers.17": "1",
+        "model.layers.18": "1",
+        "model.layers.19": "1",
+        "model.layers.20": "1",
+        "model.layers.21": "1",
+        "model.layers.22": "1",
+        "model.layers.23": "1",
+        "model.layers.24": "1",
+        "model.layers.25": "1",
+        "model.layers.26": "1",
+        "model.layers.27": "1",
+        "model.layers.28": "1",
+        "model.layers.29": "1",
+        "model.layers.30": "1",
+        "model.layers.31": "1",
+        "model.norm": "1",
+        "model.rotary_emb": "1",
+        "lm_head": "1"
+      }
+    },
+    "manifest": {
+      "config": {
+        "experiment": "grounded-bridge-collection",
+        "models": [
+          {
+            "name": "qwen35-9b",
+            "model_id": "Qwen/Qwen3.5-9B",
+            "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+            "files": {
+              "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+              "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+              "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+              "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5"
+            }
+          }
+        ],
+        "max_context": 3072,
+        "max_prompt_tokens": 768,
+        "max_new_tokens": 512,
+        "max_observation_tokens": 256,
+        "passage_tokens": 96,
+        "k": 3,
+        "max_searches": 2,
+        "max_seconds": 3600,
+        "dtype": "float16",
+        "thinking": false,
+        "optimizer_updates": 0,
+        "dependencies": [
+          "transformers==5.3.0",
+          "accelerate==1.10.1",
+          "bm25s==0.3.11",
+          "huggingface-hub==1.5.0",
+          "peft==0.18.1",
+          "safetensors==0.7.0"
+        ],
+        "claim": "Training-only label-guided public bridge paths, frozen ordinary-SFT natural rollouts and fixed-prefix reader probes. Zero optimizer updates; candidates require later review. No autonomous multi-hop, development or inference gain claim.",
+        "notebook_timeout": 4500,
+        "kernel_id": "khullarekansh/ta-hotpot-qwen35-bridge-collection",
+        "kernel_title": "TA Hotpot Qwen35 Bridge Collection",
+        "dev_rows": 0,
+        "window_stride": 32,
+        "account": 2,
+        "owner": "khullarekansh",
+        "expected_weight_hash": "fce40131e4f4813f28554868a993a79678153a6b022b9580d0ed4d660dec2ed5",
+        "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+        "training_census": true,
+        "train_rows": 1024,
+        "sample_questions": 4,
+        "num_generations": 4,
+        "seed": 42,
+        "study": "label-guided-two-query-prefix-candidate-collection",
+        "expected_adapter_state_hash": "34f04b1f860236ac6d12e2775b5d380b94cc0682de46e8aafce5b0cd550e3512",
+        "adapter_file_sha256": "67dab8bb7174a516324159f53e2678c1490dc7a1fa8087aaf5e1be7a5af791d6",
+        "collection_questions": 32,
+        "first_query_candidates": 16,
+        "second_query_candidates": 16,
+        "fresh_training_rows": 1024,
+        "first_query_in_question": true,
+        "natural_reload_groups": 2,
+        "reader_reload_questions": 2,
+        "plan_hash": "d8ad0a7d65a4dcfb35dc116ddb8166d476218871dabed5b90f412519dabbd3a0",
+        "collection_plan_hash": "1ae34c1878a60d30cccfc34105fc51ea4fa93f080c07d9f2fdb580f024fb5cd4",
+        "reader_plan_hash": "6c76a1d204baf8ffcfbae77e11312414fb88dfa1815d8b968656442318f99d89",
+        "source_hash": "c2b1e6f1a15329af7fe1281a8b549a827838e4dde6d30d33fba5bcf0caf74b81"
+      },
+      "training_updates": 0,
+      "development_questions_evaluated": 0,
+      "final_test_loaded": false,
+      "gpu_names": [
+        "Tesla T4",
+        "Tesla T4"
+      ],
+      "versions": {
+        "torch": "2.11.0+cu130",
+        "transformers": "5.3.0",
+        "peft": "0.18.1",
+        "bm25s": "0.3.11",
+        "accelerate": "1.10.1"
+      }
+    }
+  },
+  "limits": "Training-only label-guided query curation. Forced-prefix reader scores are not autonomous performance. Original EM unchanged; alias candidates require review. Four samples per question are dependent. No optimizer updates or new training approvals.",
+  "provenance": {
+    "source_hash": "c2b1e6f1a15329af7fe1281a8b549a827838e4dde6d30d33fba5bcf0caf74b81",
+    "input_sha256": "51346eb013125f394e4ff25a1b2c805e83f9d63f83dcf3666f85af2a4abd93be",
+    "source_files_exact": 33,
+    "local_source_differences": [
+      "src/posttrain/rl/sft_comparison.py",
+      "src/posttrain/rl/stopping.py"
+    ],
+    "kernel": "khullarekansh/ta-hotpot-qwen35-bridge-collection",
+    "account": 2,
+    "version": 1,
+    "fresh_training_source_reconstructed": true
+  },
+  "verified_at": "2026-12-03T08:45:30.464679+00:00",
+  "reviewer_correction": {
+    "scope": "Independent auditor only; accepted sources and raw outputs are unchanged.",
+    "reason": "The pinned text model stops on 248044; tokenizer EOS is 248046. The old audit checked only the tokenizer value.",
+    "pinned_config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+    "model_eos_ids": [
+      248044
+    ],
+    "tokenizer_eos_id": 248046,
+    "accepted_helper_sha256": "f4ec6357075f8bd61fd4f4136ab3fae14af66ff52c815b80dbb19b829da21015",
+    "corrected_helper_sha256": "d4a10273da1f70a094d0fc0756b2a8b1dcf5f720d67e1e96f7713db2858751f5",
+    "correction_script_sha256": "5c2fdc94c32b10216f9f9ed84e034b27340c1888d6455ad93c13dfad66f8b1d6",
+    "original_failure_log_sha256": "f4d03314472cd9361d7c10f566aabef4e36d0834c380af6323255bbea4e2dbac",
+    "actual_failed_row_rechecked": [
+      {
+        "id": "5ab444c35542991779162c48",
+        "sample_index": 1,
+        "arm": "two_hop",
+        "model_stop_id": 248044,
+        "em_unchanged": 0
+      }
+    ],
+    "unknown_model_eos_rejected": true,
+    "altered_correctness_rejected": true
+  },
+  "cases": [
+    {
+      "id": "5a8624c8554299211dda2a86",
+      "question": "Farallon Capital was founded by a hedge fund manager born in which year ?",
+      "gold": "1957",
+      "queries": [
+        "Farallon Capital",
+        "Tom Steyer"
+      ],
+      "new_fact_ids": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "natural_correct": 0,
+      "natural_predictions": [
+        "1954",
+        "Unknown",
+        "1986",
+        "1950"
+      ],
+      "natural_queries": [
+        [],
+        [
+          "Farallon Capital"
+        ],
+        [
+          "Farallon Capital Managers"
+        ],
+        [
+          "Farallon Capital"
+        ]
+      ],
+      "reader_correct": {
+        "one_hop": 0,
+        "two_hop": 4,
+        "second_distractor": 0
+      },
+      "reader_predictions": {
+        "one_hop": [
+          "unknown",
+          "1963",
+          "",
+          "1958"
+        ],
+        "two_hop": [
+          "1957",
+          "1957",
+          "1957",
+          "1957"
+        ],
+        "second_distractor": [
+          "unknown",
+          "1963",
+          "",
+          ""
+        ]
+      },
+      "second_result_gains": 4,
+      "second_result_losses": 0,
+      "training_approved": false
+    },
+    {
+      "id": "5add82fc5542997545bbbd57",
+      "question": "Harper's Mansion is located in a village that is located along what highway? ",
+      "gold": "Old Hume Highway",
+      "queries": [
+        "Harper's Mansion",
+        "Berrima, New South Wales"
+      ],
+      "new_fact_ids": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "natural_correct": 0,
+      "natural_predictions": [
+        "Its not mentioned in the text",
+        "",
+        "2 km east",
+        "short answer"
+      ],
+      "natural_queries": [
+        [
+          "Harper's Mansion"
+        ],
+        [
+          "Harper's Mansion",
+          "Harper's Mansion village"
+        ],
+        [
+          "Harper's Mansion"
+        ],
+        [
+          "Harper's Mansion"
+        ]
+      ],
+      "reader_correct": {
+        "one_hop": 0,
+        "two_hop": 4,
+        "second_distractor": 0
+      },
+      "reader_predictions": {
+        "one_hop": [
+          "",
+          "unknown",
+          "not mentioned",
+          "evidence not available"
+        ],
+        "two_hop": [
+          "Old Hume Highway",
+          "Old Hume Highway",
+          "Old Hume Highway",
+          "Old Hume Highway"
+        ],
+        "second_distractor": [
+          "",
+          "",
+          "",
+          "Berrima, New South Wales"
+        ]
+      },
+      "second_result_gains": 4,
+      "second_result_losses": 0,
+      "training_approved": false
+    },
+    {
+      "id": "5a7b216e554299042af8f6f8",
+      "question": "How many awards did the alphabetically first animator of The Country Cousin receive?",
+      "gold": "over 80",
+      "queries": [
+        "The Country Cousin",
+        "Art Babbitt"
+      ],
+      "new_fact_ids": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "natural_correct": 0,
+      "natural_predictions": [
+        "1",
+        "zero",
+        "1",
+        "none"
+      ],
+      "natural_queries": [
+        [
+          "Country Cousin"
+        ],
+        [
+          "Fatty Arbuckle"
+        ],
+        [
+          "Our Country Cousin"
+        ],
+        [
+          "Our Country Cousin"
+        ]
+      ],
+      "reader_correct": {
+        "one_hop": 0,
+        "two_hop": 1,
+        "second_distractor": 0
+      },
+      "reader_predictions": {
+        "one_hop": [
+          "1",
+          "one",
+          "1",
+          "1"
+        ],
+        "two_hop": [
+          "",
+          "80",
+          "over 80",
+          "80"
+        ],
+        "second_distractor": [
+          "",
+          "none",
+          "1",
+          ""
+        ]
+      },
+      "second_result_gains": 1,
+      "second_result_losses": 0,
+      "training_approved": false
+    },
+    {
+      "id": "5ab444c35542991779162c48",
+      "question": "how far away is the headquarters of PrivatAir from the city center?",
+      "gold": "4 km",
+      "queries": [
+        "PrivatAir",
+        "Geneva Airport"
+      ],
+      "new_fact_ids": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "natural_correct": 0,
+      "natural_predictions": [
+        "0",
+        "Geneva Airport in Meyrin",
+        "unknown",
+        "not mentioned"
+      ],
+      "natural_queries": [
+        [
+          "PrivatAir"
+        ],
+        [
+          "PrivatAir"
+        ],
+        [
+          "PrivatAir"
+        ],
+        [
+          "PrivatAir"
+        ]
+      ],
+      "reader_correct": {
+        "one_hop": 0,
+        "two_hop": 2,
+        "second_distractor": 0
+      },
+      "reader_predictions": {
+        "one_hop": [
+          "zero meters",
+          "it is approximately 2 km away from the city center",
+          "Geneva Airport",
+          "unknown"
+        ],
+        "two_hop": [
+          "4 km",
+          "",
+          "Geneva Airport is located 4 km northwest of the city centre, and since PrivatAir is headquartered at Geneva Airport, it is also 4 km northwest of the city centre.",
+          "4 km"
+        ],
+        "second_distractor": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "second_result_gains": 2,
+      "second_result_losses": 0,
+      "training_approved": false
+    }
+  ],
+  "split": {
+    "count": 1024,
+    "dataset": "hotpotqa/hotpot_qa",
+    "file": "distractor/train-00000-of-00002.parquet",
+    "file_sha256": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+    "revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+    "selected_rows_hash": "e311625d8482793bf2189f269730d48c3f91c26b925778d499a47dacc3545421",
+    "selection": "First1024 unseen IDs and normalized questions in pinned source order, before inspecting labels or eligibility. Training only."
+  },
+  "review_sha256": "db67c182ae2f83b40c02711d7fb68e69105747b62e0aa72e42c0842cfddc7ba3",
+  "review_path": "/data/TA_Project/scratch/hotpot-repair/qwen35-bridge-collection-v3/verified-review.json",
+  "candidate_review_pack": "/data/TA_Project/scratch/hotpot-repair/qwen35-bridge-collection-v3/candidate-review-pack.json",
+  "continuation_review_pack": "/data/TA_Project/scratch/hotpot-repair/qwen35-bridge-collection-v3/continuation-review-pack.json",
+  "exact_native_prefix_continuation_questions": 3,
+  "candidate_approval": "Pending semantic and evidence-use review. No candidate has been trained.",
+  "natural_answer_rewards": [
+    {
+      "id": "5a8624c8554299211dda2a86",
+      "em": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "f1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "5add82fc5542997545bbbd57",
+      "em": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "f1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "5a7b216e554299042af8f6f8",
+      "em": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "f1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "5ab444c35542991779162c48",
+      "em": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "f1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "scope": "Fresh1024 training-only screening, four selected questions, four correlated samples per question. Teacher queries use labels to check gains. Reader probes do not measure autonomous policy accuracy or a held-out improvement."
+}

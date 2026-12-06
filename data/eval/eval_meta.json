@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "n_items": 300,
+  "n_citation": 80,
+  "split": "validation",
+  "dataset": "hotpotqa/hotpot_qa",
+  "config": "distractor"
+}

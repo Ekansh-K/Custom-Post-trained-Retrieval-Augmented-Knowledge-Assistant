@@ -1,0 +1,54 @@
+{
+  "bm25": {
+    "retriever": "bm25",
+    "recall@2": 0.495,
+    "recall@5": 0.5816666666666667,
+    "recall@10": 0.6533333333333333,
+    "hit@10": 0.9133333333333333,
+    "em": 0.4033333333333333,
+    "f1": 0.5461258186258187,
+    "citation_support": 0.6375,
+    "n": 300,
+    "n_citation": 80,
+    "model": "Qwen/Qwen3.5-9B"
+  },
+  "dense": {
+    "retriever": "dense",
+    "recall@2": 0.52,
+    "recall@5": 0.6266666666666667,
+    "recall@10": 0.6833333333333333,
+    "hit@10": 0.91,
+    "em": 0.41,
+    "f1": 0.5436645761645762,
+    "citation_support": 0.68125,
+    "n": 300,
+    "n_citation": 80,
+    "model": "Qwen/Qwen3.5-9B"
+  },
+  "hybrid": {
+    "retriever": "hybrid",
+    "recall@2": 0.5533333333333333,
+    "recall@5": 0.6816666666666666,
+    "recall@10": 0.7433333333333333,
+    "hit@10": 0.9533333333333334,
+    "em": 0.39666666666666667,
+    "f1": 0.5463890368890368,
+    "citation_support": 0.74375,
+    "n": 300,
+    "n_citation": 80,
+    "model": "Qwen/Qwen3.5-9B"
+  },
+  "closed_book": {
+    "retriever": "closed_book",
+    "recall@2": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "hit@10": 0.0,
+    "em": 0.15333333333333332,
+    "f1": 0.26091647606779184,
+    "citation_support": 0.0,
+    "n": 300,
+    "n_citation": 80,
+    "model": "Qwen/Qwen3.5-9B"
+  }
+}

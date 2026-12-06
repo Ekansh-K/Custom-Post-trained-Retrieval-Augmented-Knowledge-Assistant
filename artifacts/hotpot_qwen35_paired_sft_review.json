@@ -1,0 +1,850 @@
+{
+  "verified_at": "2026-12-05T08:25:06.306453+00:00",
+  "per_seed": [
+    {
+      "seed": 42,
+      "kernel": "ekanshgit/ta-hotpot-qwen35-paired-sft-seed-42",
+      "source_hash": "8a8b9e7c1ca8d57e2edbc57e3d8dfc125264d9f51042074d87ddcdad1f0c2229",
+      "review_sha256": "f32814be4fd63fd27ed3cb1f79c4ac7f95f158f81a20d8381a7a8b5fa277733e",
+      "summary": {
+        "baseline": {
+          "n": 256,
+          "correct": 161,
+          "mean_f1": 0.7068728135442773,
+          "searched_questions": 121,
+          "search_calls": 140,
+          "second_search_questions": 19,
+          "stop_reasons": {
+            "answer": 242,
+            "search_limit": 14
+          },
+          "action_tokens": 3853,
+          "context_tokens": 126678,
+          "mean_answer_words": 1.984375,
+          "coverage_eligible": 256,
+          "questions_adding_facts": 67,
+          "questions_completing_support": 52,
+          "evidence_control_n": 64,
+          "evidence_control_searched_n": 30,
+          "real_minus_distractor": {
+            "delta": 0.125,
+            "ci95_lo": 0.046875,
+            "ci95_hi": 0.21875,
+            "n": 64,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5ab967435542996be20204c8",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae1e53d5542997f29b3c179",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "real_minus_distractor_searched": {
+            "delta": 0.26666666666666666,
+            "ci95_lo": 0.1,
+            "ci95_hi": 0.43333333333333335,
+            "n": 30,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5ab967435542996be20204c8",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae1e53d5542997f29b3c179",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "added_support_and_real_better_ids": [
+            "5ae128d85542990adbacf720",
+            "5ab967435542996be20204c8",
+            "5a8de99d5542995a26add44b",
+            "5ab9814d55429970cfb8eb28"
+          ]
+        },
+        "ordinary": {
+          "n": 256,
+          "correct": 155,
+          "mean_f1": 0.6778304811507937,
+          "searched_questions": 165,
+          "search_calls": 213,
+          "second_search_questions": 48,
+          "stop_reasons": {
+            "answer": 218,
+            "search_limit": 38
+          },
+          "action_tokens": 4597,
+          "context_tokens": 144791,
+          "mean_answer_words": 1.8046875,
+          "coverage_eligible": 256,
+          "questions_adding_facts": 83,
+          "questions_completing_support": 63,
+          "evidence_control_n": 64,
+          "evidence_control_searched_n": 40,
+          "real_minus_distractor": {
+            "delta": 0.265625,
+            "ci95_lo": 0.15625,
+            "ci95_hi": 0.375,
+            "n": 64,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5adde2335542990dbb2f7ed8",
+              "5ab967435542996be20204c8",
+              "5a809cb55542996402f6a5a7",
+              "5ae6120e55429929b0807abf",
+              "5a907d0c5542995651fb5168",
+              "5ade260f5542992fa25da6ef",
+              "5a7a870d55429941d65f2688",
+              "5ab9814d55429970cfb8eb28",
+              "5abd52265542993062266c52",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae0efbe5542997b2ef7d084",
+              "5a7d24dc55429907fabef0b7",
+              "5a8fb45b5542997ba9cb32f1",
+              "5ade80ab5542992fa25da79e",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "real_minus_distractor_searched": {
+            "delta": 0.425,
+            "ci95_lo": 0.275,
+            "ci95_hi": 0.575,
+            "n": 40,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5adde2335542990dbb2f7ed8",
+              "5ab967435542996be20204c8",
+              "5a809cb55542996402f6a5a7",
+              "5ae6120e55429929b0807abf",
+              "5a907d0c5542995651fb5168",
+              "5ade260f5542992fa25da6ef",
+              "5a7a870d55429941d65f2688",
+              "5ab9814d55429970cfb8eb28",
+              "5abd52265542993062266c52",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae0efbe5542997b2ef7d084",
+              "5a7d24dc55429907fabef0b7",
+              "5a8fb45b5542997ba9cb32f1",
+              "5ade80ab5542992fa25da79e",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "added_support_and_real_better_ids": [
+            "5ae128d85542990adbacf720",
+            "5ab967435542996be20204c8",
+            "5a907d0c5542995651fb5168",
+            "5ab9814d55429970cfb8eb28",
+            "5abd52265542993062266c52",
+            "5ac2e04655429921a00ab09e"
+          ]
+        },
+        "search_continuation": {
+          "n": 256,
+          "correct": 145,
+          "mean_f1": 0.6269748263888889,
+          "searched_questions": 161,
+          "search_calls": 246,
+          "second_search_questions": 85,
+          "stop_reasons": {
+            "answer": 200,
+            "search_limit": 56
+          },
+          "action_tokens": 5014,
+          "context_tokens": 153156,
+          "mean_answer_words": 1.68359375,
+          "coverage_eligible": 256,
+          "questions_adding_facts": 86,
+          "questions_completing_support": 68,
+          "evidence_control_n": 64,
+          "evidence_control_searched_n": 40,
+          "real_minus_distractor": {
+            "delta": 0.25,
+            "ci95_lo": 0.15625,
+            "ci95_hi": 0.359375,
+            "n": 64,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5a8f14965542997ba9cb31d0",
+              "5ab967435542996be20204c8",
+              "5ae6120e55429929b0807abf",
+              "5a907d0c5542995651fb5168",
+              "5ae27a655542992decbdcd1e",
+              "5ade260f5542992fa25da6ef",
+              "5a7a870d55429941d65f2688",
+              "5ab9814d55429970cfb8eb28",
+              "5abd52265542993062266c52",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae0efbe5542997b2ef7d084",
+              "5abd6b9555429933744ab7c7",
+              "5a8fb45b5542997ba9cb32f1",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "real_minus_distractor_searched": {
+            "delta": 0.4,
+            "ci95_lo": 0.25,
+            "ci95_hi": 0.55,
+            "n": 40,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5a8f14965542997ba9cb31d0",
+              "5ab967435542996be20204c8",
+              "5ae6120e55429929b0807abf",
+              "5a907d0c5542995651fb5168",
+              "5ae27a655542992decbdcd1e",
+              "5ade260f5542992fa25da6ef",
+              "5a7a870d55429941d65f2688",
+              "5ab9814d55429970cfb8eb28",
+              "5abd52265542993062266c52",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae0efbe5542997b2ef7d084",
+              "5abd6b9555429933744ab7c7",
+              "5a8fb45b5542997ba9cb32f1",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "added_support_and_real_better_ids": [
+            "5ae128d85542990adbacf720",
+            "5a8f14965542997ba9cb31d0",
+            "5ab967435542996be20204c8",
+            "5a907d0c5542995651fb5168",
+            "5ab9814d55429970cfb8eb28",
+            "5abd52265542993062266c52",
+            "5ac2e04655429921a00ab09e",
+            "5ae0efbe5542997b2ef7d084",
+            "5abd6b9555429933744ab7c7"
+          ]
+        }
+      },
+      "paired": {
+        "ordinary_minus_baseline": {
+          "delta": -0.0234375,
+          "ci95_lo": -0.06640625,
+          "ci95_hi": 0.01953125,
+          "n": 256,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ab8426c5542990e739ec8a0",
+            "5a8f64c35542992414482aac",
+            "5a81e261554299676cceb134",
+            "5a732f0a5542991f29ee2d41",
+            "5a75090a5542993748c897a2",
+            "5a85301b5542997b5ce3ffb6",
+            "5a7a480d5542994f819ef1b4",
+            "5ab826fb55429934fafe6cf3",
+            "5ae533585542990ba0bbb20f",
+            "5a88d07255429946c8d6e8b6",
+            "5ab812ca5542995dae37ea25",
+            "5a7e8c0155429949594199fe",
+            "5aba99cd55429901930fa852",
+            "5ade80ab5542992fa25da79e"
+          ],
+          "lost_ids": [
+            "5ab8fe045542991b5579f0b8",
+            "5ab74846554299110f219af4",
+            "5adbd2e855429944faac236f",
+            "5abbd32d5542993f40c73bc4",
+            "5ac2394055429951e9e684ad",
+            "5ae27a655542992decbdcd1e",
+            "5ae2500d5542992decbdccaf",
+            "5a74dc8055429916b016422f",
+            "5a8de99d5542995a26add44b",
+            "5a88d81255429938390d3fcf",
+            "5ae0a56f5542993d6555ebde",
+            "5ae1e53d5542997f29b3c179",
+            "5ae632cd5542992ae0d1627a",
+            "5ac42e375542995c82c4acde",
+            "5ae6cad15542991bbc976176",
+            "5a7ba611554299294a54aa5a",
+            "5a7f544e5542994857a766f0",
+            "5a7f94c455429969796c1ac4",
+            "5ab6e24c55429954757d33a6",
+            "5a74832655429929fddd8460"
+          ]
+        },
+        "search_continuation_minus_baseline": {
+          "delta": -0.0625,
+          "ci95_lo": -0.11328125,
+          "ci95_hi": -0.015625,
+          "n": 256,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ab8426c5542990e739ec8a0",
+            "5a7a539d55429941d65f25b2",
+            "5ac0e800554299012d1db654",
+            "5a8f64c35542992414482aac",
+            "5a81e261554299676cceb134",
+            "5a732f0a5542991f29ee2d41",
+            "5a75090a5542993748c897a2",
+            "5a7a480d5542994f819ef1b4",
+            "5ab826fb55429934fafe6cf3",
+            "5ae533585542990ba0bbb20f",
+            "5ab812ca5542995dae37ea25",
+            "5a7e8c0155429949594199fe",
+            "5aba99cd55429901930fa852"
+          ],
+          "lost_ids": [
+            "5ab8fe045542991b5579f0b8",
+            "5adde2335542990dbb2f7ed8",
+            "5adbd2e855429944faac236f",
+            "5a809cb55542996402f6a5a7",
+            "5abbd32d5542993f40c73bc4",
+            "5ae5dab455429929b08079d2",
+            "5ac2394055429951e9e684ad",
+            "5ae5f8da5542996de7b71a92",
+            "5ae2500d5542992decbdccaf",
+            "5a74dc8055429916b016422f",
+            "5a8de99d5542995a26add44b",
+            "5a85b5fd5542994c784ddb58",
+            "5a88d81255429938390d3fcf",
+            "5ae0a56f5542993d6555ebde",
+            "5ae1e53d5542997f29b3c179",
+            "5ae632cd5542992ae0d1627a",
+            "5ac42e375542995c82c4acde",
+            "5a7d24dc55429907fabef0b7",
+            "5ade4b6d554299728e26c6b5",
+            "5ac50c085542994611c8b33b",
+            "5ae6cad15542991bbc976176",
+            "5ae0f7535542997b2ef7d0b7",
+            "5a7f544e5542994857a766f0",
+            "5ade273b5542992fa25da6f7",
+            "5a7f94c455429969796c1ac4",
+            "5ab6e24c55429954757d33a6",
+            "5a883a8a5542994846c1ce45",
+            "5a84a7a55542997175ce1f15",
+            "5a74832655429929fddd8460"
+          ]
+        },
+        "search_continuation_minus_ordinary": {
+          "delta": -0.0390625,
+          "ci95_lo": -0.07421875,
+          "ci95_hi": -0.0078125,
+          "n": 256,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ab74846554299110f219af4",
+            "5a7a539d55429941d65f25b2",
+            "5ae27a655542992decbdcd1e",
+            "5ac0e800554299012d1db654",
+            "5a7ba611554299294a54aa5a"
+          ],
+          "lost_ids": [
+            "5adde2335542990dbb2f7ed8",
+            "5a809cb55542996402f6a5a7",
+            "5ae5dab455429929b08079d2",
+            "5ae5f8da5542996de7b71a92",
+            "5a85b5fd5542994c784ddb58",
+            "5a7d24dc55429907fabef0b7",
+            "5ade4b6d554299728e26c6b5",
+            "5ac50c085542994611c8b33b",
+            "5a85301b5542997b5ce3ffb6",
+            "5ae0f7535542997b2ef7d0b7",
+            "5ade273b5542992fa25da6f7",
+            "5a88d07255429946c8d6e8b6",
+            "5a883a8a5542994846c1ce45",
+            "5a84a7a55542997175ce1f15",
+            "5ade80ab5542992fa25da79e"
+          ]
+        }
+      },
+      "training": {
+        "ordinary": {
+          "updates": 128,
+          "changed_updates": 0,
+          "target_tokens": 1983,
+          "context_tokens": 59135,
+          "final_adapter_hash": "78a77265e907e6e5a89e1772cb0f229988c91150de049a7ab1e15f54ac7da802",
+          "changed_adapter_tensors": 496,
+          "saved_gradient_snapshots": 3,
+          "overflow_retries": 3,
+          "final_amp_scale": 16.0
+        },
+        "search_continuation": {
+          "updates": 128,
+          "changed_updates": 16,
+          "target_tokens": 1964,
+          "context_tokens": 62746,
+          "final_adapter_hash": "24bad5ae55ab2229f91e5ddc3df4d43f040121451f1eb48f22963094e0a119c1",
+          "changed_adapter_tensors": 496,
+          "saved_gradient_snapshots": 3,
+          "overflow_retries": 3,
+          "final_amp_scale": 16.0
+        }
+      },
+      "pretraining_readers": {
+        "questions": 16,
+        "real_correct": 12,
+        "distractor_correct": 0,
+        "reload_exact": 8,
+        "used_for_selection": false,
+        "real_minus_distractor": {
+          "delta": 0.75,
+          "ci95_lo": 0.5,
+          "ci95_hi": 0.9375,
+          "n": 16,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7b4f3c5542995eb53be909",
+            "5ab444c35542991779162c48",
+            "5add82fc5542997545bbbd57",
+            "5ae3ed235542995ad6573c9e",
+            "5ab6201d55429953192ad260",
+            "5adcc3855542994d58a2f6c3",
+            "5ac3a5b6554299391541387c",
+            "5ac45eca554299076e296dbb",
+            "5ade6061554299728e26c6f8",
+            "5ab870125542990e739ec8f4",
+            "5a7a82365542994f819ef200",
+            "5ae377245542992e3233c409"
+          ],
+          "lost_ids": []
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "kernel": "akshitad23/ta-hotpot-qwen35-paired-sft-seed-43",
+      "source_hash": "a96247998526675f96c031850a0dbc0c9c832bd4eb06c9157e4fc70379308dca",
+      "review_sha256": "17a33c94f1c1f58f191b75e01ed6c3cd8cf2c4d29ee3836668300fda7a9cf032",
+      "summary": {
+        "baseline": {
+          "n": 256,
+          "correct": 161,
+          "mean_f1": 0.7068728135442773,
+          "searched_questions": 121,
+          "search_calls": 140,
+          "second_search_questions": 19,
+          "stop_reasons": {
+            "answer": 242,
+            "search_limit": 14
+          },
+          "action_tokens": 3853,
+          "context_tokens": 126678,
+          "mean_answer_words": 1.984375,
+          "coverage_eligible": 256,
+          "questions_adding_facts": 67,
+          "questions_completing_support": 52,
+          "evidence_control_n": 64,
+          "evidence_control_searched_n": 30,
+          "real_minus_distractor": {
+            "delta": 0.125,
+            "ci95_lo": 0.046875,
+            "ci95_hi": 0.21875,
+            "n": 64,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5ab967435542996be20204c8",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae1e53d5542997f29b3c179",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "real_minus_distractor_searched": {
+            "delta": 0.26666666666666666,
+            "ci95_lo": 0.1,
+            "ci95_hi": 0.43333333333333335,
+            "n": 30,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5ab967435542996be20204c8",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5ae1e53d5542997f29b3c179",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "added_support_and_real_better_ids": [
+            "5ae128d85542990adbacf720",
+            "5ab967435542996be20204c8",
+            "5a8de99d5542995a26add44b",
+            "5ab9814d55429970cfb8eb28"
+          ]
+        },
+        "ordinary": {
+          "n": 256,
+          "correct": 159,
+          "mean_f1": 0.6894234660168048,
+          "searched_questions": 132,
+          "search_calls": 175,
+          "second_search_questions": 43,
+          "stop_reasons": {
+            "answer": 221,
+            "search_limit": 35
+          },
+          "action_tokens": 4229,
+          "context_tokens": 135377,
+          "mean_answer_words": 1.85546875,
+          "coverage_eligible": 256,
+          "questions_adding_facts": 71,
+          "questions_completing_support": 54,
+          "evidence_control_n": 64,
+          "evidence_control_searched_n": 34,
+          "real_minus_distractor": {
+            "delta": 0.234375,
+            "ci95_lo": 0.125,
+            "ci95_hi": 0.34375,
+            "n": 64,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5adde2335542990dbb2f7ed8",
+              "5a8f14965542997ba9cb31d0",
+              "5ab967435542996be20204c8",
+              "5a907d0c5542995651fb5168",
+              "5ade260f5542992fa25da6ef",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5abd52265542993062266c52",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5abd6b9555429933744ab7c7",
+              "5a8fb45b5542997ba9cb32f1",
+              "5a853f8d5542997175ce1fa3",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "real_minus_distractor_searched": {
+            "delta": 0.4411764705882353,
+            "ci95_lo": 0.2647058823529412,
+            "ci95_hi": 0.6176470588235294,
+            "n": 34,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5adde2335542990dbb2f7ed8",
+              "5a8f14965542997ba9cb31d0",
+              "5ab967435542996be20204c8",
+              "5a907d0c5542995651fb5168",
+              "5ade260f5542992fa25da6ef",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5abd52265542993062266c52",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5abd6b9555429933744ab7c7",
+              "5a8fb45b5542997ba9cb32f1",
+              "5a853f8d5542997175ce1fa3",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "added_support_and_real_better_ids": [
+            "5ae128d85542990adbacf720",
+            "5a8f14965542997ba9cb31d0",
+            "5ab967435542996be20204c8",
+            "5a907d0c5542995651fb5168",
+            "5a8de99d5542995a26add44b",
+            "5ab9814d55429970cfb8eb28",
+            "5abd52265542993062266c52",
+            "5ac2e04655429921a00ab09e",
+            "5abd6b9555429933744ab7c7",
+            "5a853f8d5542997175ce1fa3"
+          ]
+        },
+        "search_continuation": {
+          "n": 256,
+          "correct": 162,
+          "mean_f1": 0.7010185344169719,
+          "searched_questions": 140,
+          "search_calls": 200,
+          "second_search_questions": 60,
+          "stop_reasons": {
+            "answer": 220,
+            "search_limit": 36
+          },
+          "action_tokens": 4530,
+          "context_tokens": 141965,
+          "mean_answer_words": 1.94140625,
+          "coverage_eligible": 256,
+          "questions_adding_facts": 77,
+          "questions_completing_support": 59,
+          "evidence_control_n": 64,
+          "evidence_control_searched_n": 36,
+          "real_minus_distractor": {
+            "delta": 0.234375,
+            "ci95_lo": 0.125,
+            "ci95_hi": 0.34375,
+            "n": 64,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5adde2335542990dbb2f7ed8",
+              "5a7710cb5542994aec3b71d8",
+              "5a8f14965542997ba9cb31d0",
+              "5ab967435542996be20204c8",
+              "5a809cb55542996402f6a5a7",
+              "5a907d0c5542995651fb5168",
+              "5ade260f5542992fa25da6ef",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5abd6b9555429933744ab7c7",
+              "5a853f8d5542997175ce1fa3",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "real_minus_distractor_searched": {
+            "delta": 0.4166666666666667,
+            "ci95_lo": 0.25,
+            "ci95_hi": 0.5833333333333334,
+            "n": 36,
+            "n_boot": 2000,
+            "gained_ids": [
+              "5ae128d85542990adbacf720",
+              "5adde2335542990dbb2f7ed8",
+              "5a7710cb5542994aec3b71d8",
+              "5a8f14965542997ba9cb31d0",
+              "5ab967435542996be20204c8",
+              "5a809cb55542996402f6a5a7",
+              "5a907d0c5542995651fb5168",
+              "5ade260f5542992fa25da6ef",
+              "5a8de99d5542995a26add44b",
+              "5ab9814d55429970cfb8eb28",
+              "5ac2e04655429921a00ab09e",
+              "5a74567755429979e288290c",
+              "5abd6b9555429933744ab7c7",
+              "5a853f8d5542997175ce1fa3",
+              "5abcbeea554299658360046a"
+            ],
+            "lost_ids": []
+          },
+          "added_support_and_real_better_ids": [
+            "5ae128d85542990adbacf720",
+            "5a7710cb5542994aec3b71d8",
+            "5a8f14965542997ba9cb31d0",
+            "5ab967435542996be20204c8",
+            "5a907d0c5542995651fb5168",
+            "5a8de99d5542995a26add44b",
+            "5ab9814d55429970cfb8eb28",
+            "5ac2e04655429921a00ab09e",
+            "5abd6b9555429933744ab7c7",
+            "5a853f8d5542997175ce1fa3"
+          ]
+        }
+      },
+      "paired": {
+        "ordinary_minus_baseline": {
+          "delta": -0.0078125,
+          "ci95_lo": -0.046875,
+          "ci95_hi": 0.03125,
+          "n": 256,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ac0e800554299012d1db654",
+            "5a8f64c35542992414482aac",
+            "5a7a480d5542994f819ef1b4",
+            "5ab826fb55429934fafe6cf3",
+            "5a853f8d5542997175ce1fa3",
+            "5ae533585542990ba0bbb20f",
+            "5a88d07255429946c8d6e8b6",
+            "5ab812ca5542995dae37ea25",
+            "5a7e8c0155429949594199fe",
+            "5aba99cd55429901930fa852",
+            "5ade80ab5542992fa25da79e"
+          ],
+          "lost_ids": [
+            "5ab8fe045542991b5579f0b8",
+            "5ab74846554299110f219af4",
+            "5adbd2e855429944faac236f",
+            "5ac2394055429951e9e684ad",
+            "5ae2500d5542992decbdccaf",
+            "5ae1e53d5542997f29b3c179",
+            "5ae632cd5542992ae0d1627a",
+            "5ac42e375542995c82c4acde",
+            "5a7d24dc55429907fabef0b7",
+            "5ade4b6d554299728e26c6b5",
+            "5ae0f7535542997b2ef7d0b7",
+            "5a7f544e5542994857a766f0",
+            "5ab6e24c55429954757d33a6"
+          ]
+        },
+        "search_continuation_minus_baseline": {
+          "delta": 0.00390625,
+          "ci95_lo": -0.0390625,
+          "ci95_hi": 0.046875,
+          "n": 256,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7710cb5542994aec3b71d8",
+            "5ab8426c5542990e739ec8a0",
+            "5ac0e800554299012d1db654",
+            "5a8f64c35542992414482aac",
+            "5a81e261554299676cceb134",
+            "5a732f0a5542991f29ee2d41",
+            "5adfafdc55429942ec259af3",
+            "5a7a480d5542994f819ef1b4",
+            "5ab826fb55429934fafe6cf3",
+            "5a853f8d5542997175ce1fa3",
+            "5ae533585542990ba0bbb20f",
+            "5a88d07255429946c8d6e8b6",
+            "5ab812ca5542995dae37ea25",
+            "5a7e8c0155429949594199fe",
+            "5aba99cd55429901930fa852",
+            "5ade80ab5542992fa25da79e"
+          ],
+          "lost_ids": [
+            "5ab8fe045542991b5579f0b8",
+            "5adbd2e855429944faac236f",
+            "5abbd32d5542993f40c73bc4",
+            "5ae5dab455429929b08079d2",
+            "5ac2394055429951e9e684ad",
+            "5ae2500d5542992decbdccaf",
+            "5ae1e53d5542997f29b3c179",
+            "5ae632cd5542992ae0d1627a",
+            "5ac42e375542995c82c4acde",
+            "5a7d24dc55429907fabef0b7",
+            "5ade4b6d554299728e26c6b5",
+            "5ae0f7535542997b2ef7d0b7",
+            "5a7f544e5542994857a766f0",
+            "5ab6e24c55429954757d33a6",
+            "5ae776775542997ec2727663"
+          ]
+        },
+        "search_continuation_minus_ordinary": {
+          "delta": 0.01171875,
+          "ci95_lo": -0.0078125,
+          "ci95_hi": 0.03515625,
+          "n": 256,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7710cb5542994aec3b71d8",
+            "5ab8426c5542990e739ec8a0",
+            "5ab74846554299110f219af4",
+            "5a81e261554299676cceb134",
+            "5a732f0a5542991f29ee2d41",
+            "5adfafdc55429942ec259af3"
+          ],
+          "lost_ids": [
+            "5abbd32d5542993f40c73bc4",
+            "5ae5dab455429929b08079d2",
+            "5ae776775542997ec2727663"
+          ]
+        }
+      },
+      "training": {
+        "ordinary": {
+          "updates": 128,
+          "changed_updates": 0,
+          "target_tokens": 2038,
+          "context_tokens": 60403,
+          "final_adapter_hash": "7eb0002c31a1c7186b8d790ade818c6a2b36bfcf01d6090496f7ce7670526115",
+          "changed_adapter_tensors": 496,
+          "saved_gradient_snapshots": 3,
+          "overflow_retries": 4,
+          "final_amp_scale": 8.0
+        },
+        "search_continuation": {
+          "updates": 128,
+          "changed_updates": 16,
+          "target_tokens": 2019,
+          "context_tokens": 64014,
+          "final_adapter_hash": "18ca9fc949841b76fb10deae9033cd3777da526a27837da29dcfc220125b0de1",
+          "changed_adapter_tensors": 496,
+          "saved_gradient_snapshots": 3,
+          "overflow_retries": 4,
+          "final_amp_scale": 8.0
+        }
+      },
+      "pretraining_readers": {
+        "questions": 16,
+        "real_correct": 12,
+        "distractor_correct": 0,
+        "reload_exact": 8,
+        "used_for_selection": false,
+        "real_minus_distractor": {
+          "delta": 0.75,
+          "ci95_lo": 0.5,
+          "ci95_hi": 0.9375,
+          "n": 16,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7b4f3c5542995eb53be909",
+            "5ab444c35542991779162c48",
+            "5add82fc5542997545bbbd57",
+            "5ae3ed235542995ad6573c9e",
+            "5ab6201d55429953192ad260",
+            "5adcc3855542994d58a2f6c3",
+            "5ac3a5b6554299391541387c",
+            "5ac45eca554299076e296dbb",
+            "5ade6061554299728e26c6f8",
+            "5ab870125542990e739ec8f4",
+            "5a7a82365542994f819ef200",
+            "5ae377245542992e3233c409"
+          ],
+          "lost_ids": []
+        }
+      }
+    }
+  ],
+  "question_clustered": {
+    "ordinary_minus_baseline": {
+      "unique_questions": 256,
+      "training_seeds": 2,
+      "mean_paired_delta": -0.015625,
+      "descriptive_question_bootstrap_95": [
+        -0.052734375,
+        0.021484375
+      ],
+      "seed_variation_is_not_a_population_estimate": true
+    },
+    "search_continuation_minus_baseline": {
+      "unique_questions": 256,
+      "training_seeds": 2,
+      "mean_paired_delta": -0.029296875,
+      "descriptive_question_bootstrap_95": [
+        -0.072265625,
+        0.013671875
+      ],
+      "seed_variation_is_not_a_population_estimate": true
+    },
+    "search_continuation_minus_ordinary": {
+      "unique_questions": 256,
+      "training_seeds": 2,
+      "mean_paired_delta": -0.013671875,
+      "descriptive_question_bootstrap_95": [
+        -0.03515625,
+        0.0078125
+      ],
+      "seed_variation_is_not_a_population_estimate": true
+    }
+  },
+  "development_hash": "3a07a3ac089152eabba885ad2d477c8a56d6d9ecf6e51480bf69001aba4d6029",
+  "selected_pairs": 16,
+  "limits": "Two seeded schedules on one common selected bridge-recovery pool and fresh development256. The seed changes order and which11 broad replay questions repeat. Question-clustered descriptive intervals condition on these two seeds, with no multiple-comparison adjustment. No audit/final scoring or deployment claim.",
+  "next_decision": "Keep the unchanged ordinary-SFT starting checkpoint. Continuation benefit did not replicate across the two seeded schedules. Inspect search-budget failures and answer-form differences before another training recipe. Keep the independently frozen reranking/citation pilot separate.",
+  "failure_census": {
+    "path": "/data/TA_Project/scratch/hotpot-repair/qwen35-paired-sft-v1/failure-census.json",
+    "sha256": "281a1cf55fee1f1a2b8ac7326b73eb866b24f939a569b7e59e0449ff6d8ed0af"
+  }
+}

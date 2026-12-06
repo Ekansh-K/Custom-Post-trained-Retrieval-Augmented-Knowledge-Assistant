@@ -1,0 +1,183 @@
+{
+  "verified_at": "2026-12-05T15:04:53.177326+00:00",
+  "experiment": "qwen35-gated-v2",
+  "kernel": "akshitad23/ta-hotpot-qwen35-gated-v2",
+  "version": 1,
+  "account": 4,
+  "source_hash": "3300d3ff27ea7a9212e79c4070d5831c7c791eca3a7e291a8b4e61665745f4c0",
+  "benchmark": "fresh-256-dev (hash 3a07a3ac089152eabba885ad2d477c8a56d6d9ecf6e51480bf69001aba4d6029, 20855 docs)",
+  "arms": {
+    "gated_think_to_sft_k3": {
+      "n": 256,
+      "correct": 204,
+      "em": 0.796875,
+      "mean_f1": 0.8746855997164386,
+      "searched_questions": 79,
+      "search_calls": 92,
+      "second_search_questions": 13,
+      "stop_reasons": {
+        "answer": 249,
+        "answer_after_limit": 7
+      },
+      "action_tokens": 2581,
+      "context_tokens": 137213,
+      "mean_action_tokens": 10.08203125,
+      "reasoning_episodes": 256,
+      "gold_both_titles_init": 206,
+      "gold_both_titles_final": 240,
+      "coverage_eligible": 256,
+      "support_visible_init": 206,
+      "support_visible_final": 239,
+      "arm_seconds": 2447.1
+    }
+  },
+  "pairwise": {
+    "gated_v2_minus_v0_161": {
+      "delta": 0.16796875,
+      "ci95_lo": 0.1171875,
+      "ci95_hi": 0.22265625,
+      "n": 256,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ac01cae5542992a796dec91",
+        "5ac43f185542997ea680ca45",
+        "5ab8426c5542990e739ec8a0",
+        "5a7da0985542990b8f5039d5",
+        "5ab9df135542994dbf019879",
+        "5a7bc385554299294a54aabb",
+        "5ab5585e554299488d4d9953",
+        "5ac3b8a9554299657fa29118",
+        "5add14345542990d50227db8",
+        "5ae147005542990adbacf736",
+        "5ab291e3554299545a2cf98c",
+        "5ab612015542992aa134a412",
+        "5ab3f036554299233954fff9",
+        "5a7a539d55429941d65f25b2",
+        "5abd13d855429933744ab70c",
+        "5ae4843f5542996836b02cc1",
+        "5a773ed055429972597f14ce",
+        "5ac0e800554299012d1db654",
+        "5a8f64c35542992414482aac",
+        "5a7ba8c35542995eb53be984",
+        "5a81e261554299676cceb134",
+        "5abe69575542993f32c2a10c",
+        "5adbd478554299438c868cb6",
+        "5a712ed45542994082a3e639",
+        "5a89b8b6554299669944a57f",
+        "5ab314c8554299233954ff03",
+        "5a74b41955429929fddd84bf",
+        "5a7c928755429935c91b522e",
+        "5a732f0a5542991f29ee2d41",
+        "5a8a477e55429970aeb70284",
+        "5adfafdc55429942ec259af3",
+        "5adf2a0a5542993a75d263fe",
+        "5a9065b855429933b8a20515",
+        "5ab5a6da554299637185c5d1",
+        "5add60cc5542992ae4cec536",
+        "5a8aa63d5542996c9b8d5f50",
+        "5ab95b4d554299753720f7fb",
+        "5a85301b5542997b5ce3ffb6",
+        "5a77a5945542992a6e59df50",
+        "5ae5324c55429908b6326569",
+        "5a8913aa55429951533612b1",
+        "5a7ea06c55429934daa2fc48",
+        "5ae533585542990ba0bbb20f",
+        "5ab812ca5542995dae37ea25",
+        "5a88a2725542997e5c09a657",
+        "5a8fb4f95542997ba9cb32f4",
+        "5adf08ac5542993a75d263dc",
+        "5a84a6985542997175ce1f11"
+      ],
+      "lost_ids": [
+        "5a8a5b9655429970aeb702b6",
+        "5ade260f5542992fa25da6ef",
+        "5ade4b6d554299728e26c6b5",
+        "5a7f544e5542994857a766f0",
+        "5a7f94c455429969796c1ac4"
+      ]
+    },
+    "gated_v2_minus_a3_197": {
+      "delta": 0.02734375,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0546875,
+      "n": 256,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ab8426c5542990e739ec8a0",
+        "5ab74846554299110f219af4",
+        "5ab967435542996be20204c8",
+        "5adf716e5542992d7e9f9356",
+        "5ab291e3554299545a2cf98c",
+        "5ae4843f5542996836b02cc1",
+        "5ab95b4d554299753720f7fb",
+        "5a85301b5542997b5ce3ffb6",
+        "5ae17cc555429920d52343e8",
+        "5ae776775542997ec2727663"
+      ],
+      "lost_ids": [
+        "5ae29566554299495565dad4",
+        "5ade260f5542992fa25da6ef",
+        "5a7a480d5542994f819ef1b4"
+      ]
+    },
+    "gated_v2_minus_b1_194": {
+      "delta": 0.0390625,
+      "ci95_lo": 0.0078125,
+      "ci95_hi": 0.07421875,
+      "n": 256,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5a86085555429960ec39b60c",
+        "5ae374545542994393b9e6c7",
+        "5a8ce09b554299585d9e374e",
+        "5adbd2e855429944faac236f",
+        "5ab5585e554299488d4d9953",
+        "5a809cb55542996402f6a5a7",
+        "5ae5dab455429929b08079d2",
+        "5a88d81255429938390d3fcf",
+        "5ae632cd5542992ae0d1627a",
+        "5a79ee8f5542996c55b2dca4",
+        "5a7d10e555429909bec76930",
+        "5a7ea06c55429934daa2fc48",
+        "5a889056554299206df2b2f8",
+        "5a7fb2ac5542992e7d278d25",
+        "5ae776775542997ec2727663"
+      ],
+      "lost_ids": [
+        "5ade260f5542992fa25da6ef",
+        "5ab29c6d554299194fa93454",
+        "5ac224ad5542992f1f2b3816",
+        "5a88d07255429946c8d6e8b6",
+        "5ade80ab5542992fa25da79e"
+      ]
+    },
+    "gated_v2_minus_gated_v1_198": {
+      "delta": 0.0234375,
+      "ci95_lo": -0.0078125,
+      "ci95_hi": 0.0546875,
+      "n": 256,
+      "n_boot": 2000,
+      "gained_ids": [
+        "5ab74846554299110f219af4",
+        "5a809cb55542996402f6a5a7",
+        "5ae50be455429960a22e0257",
+        "5ab3f036554299233954fff9",
+        "5a773ed055429972597f14ce",
+        "5a7a870d55429941d65f2688",
+        "5a85b5fd5542994c784ddb58",
+        "5a7ea06c55429934daa2fc48",
+        "5a883a8a5542994846c1ce45",
+        "5a7fb2ac5542992e7d278d25",
+        "5ae776775542997ec2727663"
+      ],
+      "lost_ids": [
+        "5a8a5b9655429970aeb702b6",
+        "5ade260f5542992fa25da6ef",
+        "5a75090a5542993748c897a2",
+        "5ac224ad5542992f1f2b3816",
+        "5a88d07255429946c8d6e8b6"
+      ]
+    }
+  },
+  "total_seconds": 2748.9
+}

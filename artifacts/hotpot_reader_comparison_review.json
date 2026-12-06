@@ -1,0 +1,2762 @@
+{
+  "source_hash": "7f7331d782fe32d26ed575a0beffa58cf411d9d59ff4bb05c1325efc632d3dc6",
+  "parent_source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f",
+  "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+  "checkpoints": {
+    "weighted": {
+      "oracle_eligibility": {
+        "eligible": 127,
+        "invalid_support_annotation": 1
+      },
+      "evaluations": {
+        "natural": {
+          "n": 128,
+          "correct": 47,
+          "searched": 27,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 43
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 17,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 35
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 46,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 127
+          },
+          "support_visible": 127
+        }
+      },
+      "real_minus_distractor": null,
+      "real_minus_distractor_searched_subset": null,
+      "oracle_reader_minus_fixed_reader": {
+        "delta": 0.2283464566929134,
+        "ci95_lo": 0.14173228346456693,
+        "ci95_hi": 0.3228346456692913,
+        "n": 127,
+        "n_boot": 2000
+      },
+      "tag_probes": {
+        "train_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "train_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        }
+      },
+      "parent_replay_exact": true,
+      "unchanged_adapter_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+      "historical_reader_replay_exact": false
+    },
+    "ordinary": {
+      "oracle_eligibility": {
+        "eligible": 127,
+        "invalid_support_annotation": 1
+      },
+      "evaluations": {
+        "natural": {
+          "n": 128,
+          "correct": 41,
+          "searched": 39,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 45
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 40,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 35
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 71,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 127
+          },
+          "support_visible": 127
+        }
+      },
+      "real_minus_distractor": null,
+      "real_minus_distractor_searched_subset": null,
+      "oracle_reader_minus_fixed_reader": {
+        "delta": 0.2440944881889764,
+        "ci95_lo": 0.14960629921259844,
+        "ci95_hi": 0.33858267716535434,
+        "n": 127,
+        "n_boot": 2000
+      },
+      "tag_probes": {
+        "train_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "train_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        }
+      },
+      "parent_replay_exact": true,
+      "unchanged_adapter_hash": "e3427437879e456adf46f64417405328b336008be03ac3506f798c56af9bf652",
+      "historical_reader_replay_exact": false
+    },
+    "answer_repair": {
+      "oracle_eligibility": {
+        "eligible": 127,
+        "invalid_support_annotation": 1
+      },
+      "evaluations": {
+        "natural": {
+          "n": 128,
+          "correct": 38,
+          "searched": 62,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 54
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 38,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 35
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 70,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 127
+          },
+          "support_visible": 127
+        }
+      },
+      "real_minus_distractor": null,
+      "real_minus_distractor_searched_subset": null,
+      "oracle_reader_minus_fixed_reader": {
+        "delta": 0.25196850393700787,
+        "ci95_lo": 0.14960629921259844,
+        "ci95_hi": 0.3543307086614173,
+        "n": 127,
+        "n_boot": 2000
+      },
+      "tag_probes": {
+        "train_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "train_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        }
+      },
+      "parent_replay_exact": true,
+      "unchanged_adapter_hash": "3a9a1f35fb018bbc6b621fb99c269164be49fc321c07e418d2cd9cb985ca5e29",
+      "historical_reader_replay_exact": false
+    },
+    "search_continuation": {
+      "oracle_eligibility": {
+        "eligible": 127,
+        "invalid_support_annotation": 1
+      },
+      "evaluations": {
+        "natural": {
+          "n": 128,
+          "correct": 42,
+          "searched": 37,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 45
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 42,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 35
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 72,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 127
+          },
+          "support_visible": 127
+        }
+      },
+      "real_minus_distractor": null,
+      "real_minus_distractor_searched_subset": null,
+      "oracle_reader_minus_fixed_reader": {
+        "delta": 0.23622047244094488,
+        "ci95_lo": 0.14960629921259844,
+        "ci95_hi": 0.33070866141732286,
+        "n": 127,
+        "n_boot": 2000
+      },
+      "tag_probes": {
+        "train_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "train_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        }
+      },
+      "parent_replay_exact": true,
+      "unchanged_adapter_hash": "3a2e169b5edf283b4dd00cefd6a9be570018b49732d8f6a8be35ddcf71e5d041",
+      "historical_reader_replay_exact": false
+    },
+    "sft192": {
+      "oracle_eligibility": {
+        "eligible": 127,
+        "invalid_support_annotation": 1
+      },
+      "evaluations": {
+        "natural": {
+          "n": 128,
+          "correct": 51,
+          "searched": 43,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 46
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 49,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 128
+          },
+          "support_visible": 35
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 78,
+          "searched": 0,
+          "stop_reasons": {
+            "answer": 127
+          },
+          "support_visible": 127
+        }
+      },
+      "real_minus_distractor": null,
+      "real_minus_distractor_searched_subset": null,
+      "oracle_reader_minus_fixed_reader": {
+        "delta": 0.2283464566929134,
+        "ci95_lo": 0.13385826771653545,
+        "ci95_hi": 0.33070866141732286,
+        "n": 127,
+        "n_boot": 2000
+      },
+      "tag_probes": {
+        "train_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "train_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_True": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        },
+        "dev_support_visible_False": {
+          "n": 0,
+          "mean_tag_log_odds": null,
+          "search_tag_preferred": 0
+        }
+      },
+      "parent_replay_exact": true,
+      "unchanged_adapter_hash": "47ea0d4787c8def7778d75f8ba6b5f7d486e6bcb46ed56f85d4a5a927fbc13e2",
+      "historical_reader_replay_exact": true
+    }
+  },
+  "training_updates": 0,
+  "performance_claim": false,
+  "final_test_loaded": false,
+  "reader_comparisons": {
+    "between_checkpoints": {
+      "weighted_minus_ordinary": {
+        "reader_fixed": {
+          "delta": -0.1796875,
+          "ci95_lo": -0.2578125,
+          "ci95_hi": -0.1015625,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ae1fc135542997283cd2309",
+            "5a731dee5542992359bc3238"
+          ],
+          "lost_ids": [
+            "5ae25ac85542996483e64983",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a727bb95542991f9a20c48d",
+            "5a8d209555429941ae14df84",
+            "5a7af39755429931da12c99d",
+            "5ac12fda5542994d76dccdb0",
+            "5adcf98255429947343537e9",
+            "5a7a8dab554299042af8f66a",
+            "5a7221c955429971e9dc92b7",
+            "5ab708c25542991d32223763",
+            "5ac4f4255542996feb3fe99d",
+            "5abdbeed5542993062266cdd",
+            "5ab5e4d0554299494045f0a7",
+            "5ac25b125542992f1f2b3872",
+            "5ae3e6f85542996836b02bee",
+            "5ae55c2b5542992663a4f1e4",
+            "5a8b1fc955429971feec4643",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5a7794525542995d831811f3",
+            "5adf9e7e5542992d7e9f93be",
+            "5ae5e49f55429929b08079f8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ]
+        },
+        "reader_gold": {
+          "delta": -0.1968503937007874,
+          "ci95_lo": -0.2992125984251969,
+          "ci95_hi": -0.08661417322834646,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5ac4f4255542996feb3fe99d",
+            "5a77251055429966f1a36ca5",
+            "5ab5e4d0554299494045f0a7",
+            "5ae1d33a554299492dc91b9d",
+            "5ac133bf55429964131be189",
+            "5adef2be5542993a75d263b1",
+            "5a8afba155429949d91db458",
+            "5ae73a195542991e8301cbfd",
+            "5ae5e49f55429929b08079f8",
+            "5a8d15b75542994ba4e3dbea",
+            "5aba8f7b55429901930fa832"
+          ],
+          "lost_ids": [
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5ae753b75542997b22f6a6db",
+            "5a8885b4554299206df2b2e4",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5a7af39755429931da12c99d",
+            "5adcf98255429947343537e9",
+            "5a7a8dab554299042af8f66a",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5ab31d43554299233954ff0e",
+            "5ab708c25542991d32223763",
+            "5a8a30ad5542992d82986eec",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ac0551b5542997d64295a07",
+            "5abdbeed5542993062266cdd",
+            "5abd26815542992ac4f381f4",
+            "5a8a698255429930ff3c0dcf",
+            "5ab413e55542996a3a969f1b",
+            "5ae6e5d65542992ae0d163a1",
+            "5a8ba093554299240d9c203f",
+            "5ae717ec5542995703ce8bd0",
+            "5a72a00d5542991f9a20c53c",
+            "5ac141dd5542991316484a9b",
+            "5a8b1fc955429971feec4643",
+            "5a88b8e755429946c8d6e899",
+            "5a84918e5542990548d0b2cf",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ]
+        }
+      },
+      "weighted_minus_sft192": {
+        "reader_fixed": {
+          "delta": -0.25,
+          "ci95_lo": -0.328125,
+          "ci95_hi": -0.171875,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5a89a59555429946c8d6e97e"
+          ],
+          "lost_ids": [
+            "5ae25ac85542996483e64983",
+            "5abe37295542993f32c2a090",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a727bb95542991f9a20c48d",
+            "5a8d209555429941ae14df84",
+            "5a7af39755429931da12c99d",
+            "5abba5e75542992ccd8e7f64",
+            "5a7a8dab554299042af8f66a",
+            "5a7221c955429971e9dc92b7",
+            "5ab708c25542991d32223763",
+            "5abdbeed5542993062266cdd",
+            "5ab5e4d0554299494045f0a7",
+            "5a8f11fd554299458435d544",
+            "5ab3ed12554299753aec59f3",
+            "5ab53b48554299488d4d9919",
+            "5ac25b125542992f1f2b3872",
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5ae3e6f85542996836b02bee",
+            "5ae092fe554299603e418427",
+            "5a8113ca55429938b61422ab",
+            "5ae55c2b5542992663a4f1e4",
+            "5a8b1fc955429971feec4643",
+            "5a80d30655429938b61421fe",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5a7794525542995d831811f3",
+            "5ae73a195542991e8301cbfd",
+            "5adf9e7e5542992d7e9f93be",
+            "5ae5e49f55429929b08079f8",
+            "5ac4f46555429924173fb510",
+            "5aba8f7b55429901930fa832",
+            "5ab8a17955429916710eb09e"
+          ]
+        },
+        "reader_gold": {
+          "delta": -0.25196850393700787,
+          "ci95_lo": -0.3464566929133858,
+          "ci95_hi": -0.15748031496062992,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ac4f4255542996feb3fe99d",
+            "5a77251055429966f1a36ca5",
+            "5ab2c4ef55429916697740af",
+            "5a7642a05542992d0ec06072",
+            "5a8afba155429949d91db458",
+            "5ae5e49f55429929b08079f8",
+            "5a8d15b75542994ba4e3dbea"
+          ],
+          "lost_ids": [
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5ae753b75542997b22f6a6db",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5a7af39755429931da12c99d",
+            "5adcf98255429947343537e9",
+            "5a7a8dab554299042af8f66a",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5ab31d43554299233954ff0e",
+            "5ab708c25542991d32223763",
+            "5a8a30ad5542992d82986eec",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ac0551b5542997d64295a07",
+            "5abdbeed5542993062266cdd",
+            "5abd26815542992ac4f381f4",
+            "5ab3ed12554299753aec59f3",
+            "5a8a698255429930ff3c0dcf",
+            "5ab53b48554299488d4d9919",
+            "5ae6e5d65542992ae0d163a1",
+            "5a8ba093554299240d9c203f",
+            "5abcfc3b554299114383a1ad",
+            "5ae717ec5542995703ce8bd0",
+            "5a7e567b55429949594199a0",
+            "5a72a00d5542991f9a20c53c",
+            "5a8113ca55429938b61422ab",
+            "5a8b1fc955429971feec4643",
+            "5a88b8e755429946c8d6e899",
+            "5a84918e5542990548d0b2cf",
+            "5ab6ea2955429954757d33b8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ]
+        }
+      },
+      "ordinary_minus_weighted": {
+        "reader_fixed": {
+          "delta": 0.1796875,
+          "ci95_lo": 0.1015625,
+          "ci95_hi": 0.2578125,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ae25ac85542996483e64983",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a727bb95542991f9a20c48d",
+            "5a8d209555429941ae14df84",
+            "5a7af39755429931da12c99d",
+            "5ac12fda5542994d76dccdb0",
+            "5adcf98255429947343537e9",
+            "5a7a8dab554299042af8f66a",
+            "5a7221c955429971e9dc92b7",
+            "5ab708c25542991d32223763",
+            "5ac4f4255542996feb3fe99d",
+            "5abdbeed5542993062266cdd",
+            "5ab5e4d0554299494045f0a7",
+            "5ac25b125542992f1f2b3872",
+            "5ae3e6f85542996836b02bee",
+            "5ae55c2b5542992663a4f1e4",
+            "5a8b1fc955429971feec4643",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5a7794525542995d831811f3",
+            "5adf9e7e5542992d7e9f93be",
+            "5ae5e49f55429929b08079f8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ae1fc135542997283cd2309",
+            "5a731dee5542992359bc3238"
+          ]
+        },
+        "reader_gold": {
+          "delta": 0.1968503937007874,
+          "ci95_lo": 0.08661417322834646,
+          "ci95_hi": 0.2992125984251969,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5ae753b75542997b22f6a6db",
+            "5a8885b4554299206df2b2e4",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5a7af39755429931da12c99d",
+            "5adcf98255429947343537e9",
+            "5a7a8dab554299042af8f66a",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5ab31d43554299233954ff0e",
+            "5ab708c25542991d32223763",
+            "5a8a30ad5542992d82986eec",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ac0551b5542997d64295a07",
+            "5abdbeed5542993062266cdd",
+            "5abd26815542992ac4f381f4",
+            "5a8a698255429930ff3c0dcf",
+            "5ab413e55542996a3a969f1b",
+            "5ae6e5d65542992ae0d163a1",
+            "5a8ba093554299240d9c203f",
+            "5ae717ec5542995703ce8bd0",
+            "5a72a00d5542991f9a20c53c",
+            "5ac141dd5542991316484a9b",
+            "5a8b1fc955429971feec4643",
+            "5a88b8e755429946c8d6e899",
+            "5a84918e5542990548d0b2cf",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5ac4f4255542996feb3fe99d",
+            "5a77251055429966f1a36ca5",
+            "5ab5e4d0554299494045f0a7",
+            "5ae1d33a554299492dc91b9d",
+            "5ac133bf55429964131be189",
+            "5adef2be5542993a75d263b1",
+            "5a8afba155429949d91db458",
+            "5ae73a195542991e8301cbfd",
+            "5ae5e49f55429929b08079f8",
+            "5a8d15b75542994ba4e3dbea",
+            "5aba8f7b55429901930fa832"
+          ]
+        }
+      },
+      "ordinary_minus_sft192": {
+        "reader_fixed": {
+          "delta": -0.0703125,
+          "ci95_lo": -0.1328125,
+          "ci95_hi": 0.0,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ac12fda5542994d76dccdb0",
+            "5adcf98255429947343537e9",
+            "5ac4f4255542996feb3fe99d",
+            "5a89a59555429946c8d6e97e",
+            "5ac3bf5e5542995ef918c20f"
+          ],
+          "lost_ids": [
+            "5abe37295542993f32c2a090",
+            "5ae1fc135542997283cd2309",
+            "5abba5e75542992ccd8e7f64",
+            "5a731dee5542992359bc3238",
+            "5a8f11fd554299458435d544",
+            "5ab3ed12554299753aec59f3",
+            "5ab53b48554299488d4d9919",
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5ae092fe554299603e418427",
+            "5a8113ca55429938b61422ab",
+            "5a80d30655429938b61421fe",
+            "5ae73a195542991e8301cbfd",
+            "5aba8f7b55429901930fa832"
+          ]
+        },
+        "reader_gold": {
+          "delta": -0.05511811023622047,
+          "ci95_lo": -0.11811023622047244,
+          "ci95_hi": 0.007874015748031496,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ab2c4ef55429916697740af",
+            "5ab413e55542996a3a969f1b",
+            "5ac141dd5542991316484a9b",
+            "5a7642a05542992d0ec06072",
+            "5a7134ef5542994082a3e668"
+          ],
+          "lost_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5ab5e4d0554299494045f0a7",
+            "5ab3ed12554299753aec59f3",
+            "5ae1d33a554299492dc91b9d",
+            "5ab53b48554299488d4d9919",
+            "5abcfc3b554299114383a1ad",
+            "5a7e567b55429949594199a0",
+            "5ac133bf55429964131be189",
+            "5a8113ca55429938b61422ab",
+            "5adef2be5542993a75d263b1",
+            "5ae73a195542991e8301cbfd",
+            "5aba8f7b55429901930fa832"
+          ]
+        }
+      },
+      "answer_repair_minus_weighted": {
+        "reader_fixed": {
+          "delta": 0.1640625,
+          "ci95_lo": 0.0859375,
+          "ci95_hi": 0.2421875,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ae25ac85542996483e64983",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a727bb95542991f9a20c48d",
+            "5a8d209555429941ae14df84",
+            "5a7af39755429931da12c99d",
+            "5ac12fda5542994d76dccdb0",
+            "5adcf98255429947343537e9",
+            "5a7a8dab554299042af8f66a",
+            "5a7221c955429971e9dc92b7",
+            "5ac4f4255542996feb3fe99d",
+            "5abdbeed5542993062266cdd",
+            "5ab5e4d0554299494045f0a7",
+            "5a8f11fd554299458435d544",
+            "5ac25b125542992f1f2b3872",
+            "5ae3e6f85542996836b02bee",
+            "5a77bd595542995d83181291",
+            "5ae55c2b5542992663a4f1e4",
+            "5a754aa455429916b01642e3",
+            "5a7134ef5542994082a3e668",
+            "5a7794525542995d831811f3",
+            "5adf9e7e5542992d7e9f93be",
+            "5ae5e49f55429929b08079f8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ae1fc135542997283cd2309",
+            "5ab413e55542996a3a969f1b",
+            "5ae060415542993d6555eb19"
+          ]
+        },
+        "reader_gold": {
+          "delta": 0.1889763779527559,
+          "ci95_lo": 0.08661417322834646,
+          "ci95_hi": 0.29133858267716534,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5ae753b75542997b22f6a6db",
+            "5a8885b4554299206df2b2e4",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5a7af39755429931da12c99d",
+            "5ac12fda5542994d76dccdb0",
+            "5a7a8dab554299042af8f66a",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5ab31d43554299233954ff0e",
+            "5a8a30ad5542992d82986eec",
+            "5a8fdc1e5542995b44242097",
+            "5a7ded525542990b8f503af2",
+            "5a72d90d55429901807daf53",
+            "5ade8f5e55429975fa854f11",
+            "5ac0551b5542997d64295a07",
+            "5abdbeed5542993062266cdd",
+            "5abd26815542992ac4f381f4",
+            "5a8a698255429930ff3c0dcf",
+            "5ab413e55542996a3a969f1b",
+            "5ae6e5d65542992ae0d163a1",
+            "5a8ba093554299240d9c203f",
+            "5a72a00d5542991f9a20c53c",
+            "5ac141dd5542991316484a9b",
+            "5a88b8e755429946c8d6e899",
+            "5a84918e5542990548d0b2cf",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5ac4f4255542996feb3fe99d",
+            "5ab5e4d0554299494045f0a7",
+            "5ae1d33a554299492dc91b9d",
+            "5ac133bf55429964131be189",
+            "5adef2be5542993a75d263b1",
+            "5a7642a05542992d0ec06072",
+            "5ae73a195542991e8301cbfd",
+            "5a8d15b75542994ba4e3dbea",
+            "5aba8f7b55429901930fa832"
+          ]
+        }
+      },
+      "answer_repair_minus_ordinary": {
+        "reader_fixed": {
+          "delta": -0.015625,
+          "ci95_lo": -0.0625,
+          "ci95_hi": 0.03125,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a731dee5542992359bc3238",
+            "5a8f11fd554299458435d544",
+            "5a77bd595542995d83181291",
+            "5a754aa455429916b01642e3"
+          ],
+          "lost_ids": [
+            "5ab708c25542991d32223763",
+            "5ab413e55542996a3a969f1b",
+            "5a8b1fc955429971feec4643",
+            "5ab6ea2955429954757d33b8",
+            "5ac4f46555429924173fb510",
+            "5ae060415542993d6555eb19"
+          ]
+        },
+        "reader_gold": {
+          "delta": -0.007874015748031496,
+          "ci95_lo": -0.06299212598425197,
+          "ci95_hi": 0.047244094488188976,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ac12fda5542994d76dccdb0",
+            "5a8fdc1e5542995b44242097",
+            "5a72d90d55429901807daf53",
+            "5a77251055429966f1a36ca5",
+            "5a8afba155429949d91db458",
+            "5ae5e49f55429929b08079f8"
+          ],
+          "lost_ids": [
+            "5adcf98255429947343537e9",
+            "5ab708c25542991d32223763",
+            "5ae717ec5542995703ce8bd0",
+            "5a8b1fc955429971feec4643",
+            "5a7642a05542992d0ec06072",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8"
+          ]
+        }
+      },
+      "answer_repair_minus_sft192": {
+        "reader_fixed": {
+          "delta": -0.0859375,
+          "ci95_lo": -0.1640625,
+          "ci95_hi": -0.0078125,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ac12fda5542994d76dccdb0",
+            "5adcf98255429947343537e9",
+            "5ac4f4255542996feb3fe99d",
+            "5a89a59555429946c8d6e97e",
+            "5a77bd595542995d83181291",
+            "5a754aa455429916b01642e3",
+            "5ac3bf5e5542995ef918c20f"
+          ],
+          "lost_ids": [
+            "5abe37295542993f32c2a090",
+            "5ae1fc135542997283cd2309",
+            "5abba5e75542992ccd8e7f64",
+            "5ab708c25542991d32223763",
+            "5ab3ed12554299753aec59f3",
+            "5ab53b48554299488d4d9919",
+            "5ab413e55542996a3a969f1b",
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5ae092fe554299603e418427",
+            "5a8113ca55429938b61422ab",
+            "5a8b1fc955429971feec4643",
+            "5a80d30655429938b61421fe",
+            "5ab6ea2955429954757d33b8",
+            "5ae73a195542991e8301cbfd",
+            "5ac4f46555429924173fb510",
+            "5aba8f7b55429901930fa832",
+            "5ae060415542993d6555eb19"
+          ]
+        },
+        "reader_gold": {
+          "delta": -0.06299212598425197,
+          "ci95_lo": -0.14173228346456693,
+          "ci95_hi": 0.023622047244094488,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ac12fda5542994d76dccdb0",
+            "5a8fdc1e5542995b44242097",
+            "5a72d90d55429901807daf53",
+            "5a77251055429966f1a36ca5",
+            "5ab2c4ef55429916697740af",
+            "5ab413e55542996a3a969f1b",
+            "5ac141dd5542991316484a9b",
+            "5a8afba155429949d91db458",
+            "5ae5e49f55429929b08079f8"
+          ],
+          "lost_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5adcf98255429947343537e9",
+            "5ab708c25542991d32223763",
+            "5ab5e4d0554299494045f0a7",
+            "5ab3ed12554299753aec59f3",
+            "5ae1d33a554299492dc91b9d",
+            "5ab53b48554299488d4d9919",
+            "5abcfc3b554299114383a1ad",
+            "5ae717ec5542995703ce8bd0",
+            "5a7e567b55429949594199a0",
+            "5ac133bf55429964131be189",
+            "5a8113ca55429938b61422ab",
+            "5a8b1fc955429971feec4643",
+            "5adef2be5542993a75d263b1",
+            "5ab6ea2955429954757d33b8",
+            "5ae73a195542991e8301cbfd",
+            "5aba8f7b55429901930fa832"
+          ]
+        }
+      },
+      "search_continuation_minus_weighted": {
+        "reader_fixed": {
+          "delta": 0.1953125,
+          "ci95_lo": 0.1171875,
+          "ci95_hi": 0.2734375,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ae25ac85542996483e64983",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a727bb95542991f9a20c48d",
+            "5a8d209555429941ae14df84",
+            "5a7af39755429931da12c99d",
+            "5ac12fda5542994d76dccdb0",
+            "5a7a8dab554299042af8f66a",
+            "5a7221c955429971e9dc92b7",
+            "5ab708c25542991d32223763",
+            "5ac4f4255542996feb3fe99d",
+            "5abdbeed5542993062266cdd",
+            "5ab5e4d0554299494045f0a7",
+            "5ac25b125542992f1f2b3872",
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5ae3e6f85542996836b02bee",
+            "5ae55c2b5542992663a4f1e4",
+            "5a8b1fc955429971feec4643",
+            "5a80d30655429938b61421fe",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5a7794525542995d831811f3",
+            "5adf9e7e5542992d7e9f93be",
+            "5ae5e49f55429929b08079f8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ae1fc135542997283cd2309",
+            "5a731dee5542992359bc3238"
+          ]
+        },
+        "reader_gold": {
+          "delta": 0.2047244094488189,
+          "ci95_lo": 0.10236220472440945,
+          "ci95_hi": 0.30708661417322836,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5ae753b75542997b22f6a6db",
+            "5a8885b4554299206df2b2e4",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5a7af39755429931da12c99d",
+            "5a7a8dab554299042af8f66a",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5ab31d43554299233954ff0e",
+            "5ab708c25542991d32223763",
+            "5a8a30ad5542992d82986eec",
+            "5a8fdc1e5542995b44242097",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ac0551b5542997d64295a07",
+            "5abdbeed5542993062266cdd",
+            "5abd26815542992ac4f381f4",
+            "5a8a698255429930ff3c0dcf",
+            "5ab413e55542996a3a969f1b",
+            "5ae6e5d65542992ae0d163a1",
+            "5a8ba093554299240d9c203f",
+            "5ae717ec5542995703ce8bd0",
+            "5a72a00d5542991f9a20c53c",
+            "5ac141dd5542991316484a9b",
+            "5a8b1fc955429971feec4643",
+            "5a88b8e755429946c8d6e899",
+            "5a84918e5542990548d0b2cf",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5a77251055429966f1a36ca5",
+            "5ab5e4d0554299494045f0a7",
+            "5ae1d33a554299492dc91b9d",
+            "5ac133bf55429964131be189",
+            "5a7642a05542992d0ec06072",
+            "5a8afba155429949d91db458",
+            "5ae73a195542991e8301cbfd",
+            "5ae5e49f55429929b08079f8",
+            "5a8d15b75542994ba4e3dbea",
+            "5aba8f7b55429901930fa832"
+          ]
+        }
+      },
+      "search_continuation_minus_ordinary": {
+        "reader_fixed": {
+          "delta": 0.015625,
+          "ci95_lo": -0.015625,
+          "ci95_hi": 0.046875,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5a80d30655429938b61421fe"
+          ],
+          "lost_ids": [
+            "5adcf98255429947343537e9"
+          ]
+        },
+        "reader_gold": {
+          "delta": 0.007874015748031496,
+          "ci95_lo": -0.023622047244094488,
+          "ci95_hi": 0.03937007874015748,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ac4f4255542996feb3fe99d",
+            "5a8fdc1e5542995b44242097",
+            "5adef2be5542993a75d263b1"
+          ],
+          "lost_ids": [
+            "5adcf98255429947343537e9",
+            "5a7642a05542992d0ec06072"
+          ]
+        }
+      },
+      "search_continuation_minus_sft192": {
+        "reader_fixed": {
+          "delta": -0.0546875,
+          "ci95_lo": -0.1171875,
+          "ci95_hi": 0.0,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ac12fda5542994d76dccdb0",
+            "5ac4f4255542996feb3fe99d",
+            "5a89a59555429946c8d6e97e",
+            "5ac3bf5e5542995ef918c20f"
+          ],
+          "lost_ids": [
+            "5abe37295542993f32c2a090",
+            "5ae1fc135542997283cd2309",
+            "5abba5e75542992ccd8e7f64",
+            "5a731dee5542992359bc3238",
+            "5a8f11fd554299458435d544",
+            "5ab3ed12554299753aec59f3",
+            "5ab53b48554299488d4d9919",
+            "5ae092fe554299603e418427",
+            "5a8113ca55429938b61422ab",
+            "5ae73a195542991e8301cbfd",
+            "5aba8f7b55429901930fa832"
+          ]
+        },
+        "reader_gold": {
+          "delta": -0.047244094488188976,
+          "ci95_lo": -0.11811023622047244,
+          "ci95_hi": 0.023622047244094488,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ac4f4255542996feb3fe99d",
+            "5a8fdc1e5542995b44242097",
+            "5ab2c4ef55429916697740af",
+            "5ab413e55542996a3a969f1b",
+            "5ac141dd5542991316484a9b",
+            "5a7134ef5542994082a3e668"
+          ],
+          "lost_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5adcf98255429947343537e9",
+            "5ab5e4d0554299494045f0a7",
+            "5ab3ed12554299753aec59f3",
+            "5ae1d33a554299492dc91b9d",
+            "5ab53b48554299488d4d9919",
+            "5abcfc3b554299114383a1ad",
+            "5a7e567b55429949594199a0",
+            "5ac133bf55429964131be189",
+            "5a8113ca55429938b61422ab",
+            "5ae73a195542991e8301cbfd",
+            "5aba8f7b55429901930fa832"
+          ]
+        }
+      },
+      "sft192_minus_weighted": {
+        "reader_fixed": {
+          "delta": 0.25,
+          "ci95_lo": 0.171875,
+          "ci95_hi": 0.328125,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ae25ac85542996483e64983",
+            "5abe37295542993f32c2a090",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a727bb95542991f9a20c48d",
+            "5a8d209555429941ae14df84",
+            "5a7af39755429931da12c99d",
+            "5abba5e75542992ccd8e7f64",
+            "5a7a8dab554299042af8f66a",
+            "5a7221c955429971e9dc92b7",
+            "5ab708c25542991d32223763",
+            "5abdbeed5542993062266cdd",
+            "5ab5e4d0554299494045f0a7",
+            "5a8f11fd554299458435d544",
+            "5ab3ed12554299753aec59f3",
+            "5ab53b48554299488d4d9919",
+            "5ac25b125542992f1f2b3872",
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5ae3e6f85542996836b02bee",
+            "5ae092fe554299603e418427",
+            "5a8113ca55429938b61422ab",
+            "5ae55c2b5542992663a4f1e4",
+            "5a8b1fc955429971feec4643",
+            "5a80d30655429938b61421fe",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5a7794525542995d831811f3",
+            "5ae73a195542991e8301cbfd",
+            "5adf9e7e5542992d7e9f93be",
+            "5ae5e49f55429929b08079f8",
+            "5ac4f46555429924173fb510",
+            "5aba8f7b55429901930fa832",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5a89a59555429946c8d6e97e"
+          ]
+        },
+        "reader_gold": {
+          "delta": 0.25196850393700787,
+          "ci95_lo": 0.15748031496062992,
+          "ci95_hi": 0.3464566929133858,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5ae753b75542997b22f6a6db",
+            "5a78d1bd55429974737f78bd",
+            "5ab6e84a554299710c8d1fab",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5a7af39755429931da12c99d",
+            "5adcf98255429947343537e9",
+            "5a7a8dab554299042af8f66a",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5ab31d43554299233954ff0e",
+            "5ab708c25542991d32223763",
+            "5a8a30ad5542992d82986eec",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ac0551b5542997d64295a07",
+            "5abdbeed5542993062266cdd",
+            "5abd26815542992ac4f381f4",
+            "5ab3ed12554299753aec59f3",
+            "5a8a698255429930ff3c0dcf",
+            "5ab53b48554299488d4d9919",
+            "5ae6e5d65542992ae0d163a1",
+            "5a8ba093554299240d9c203f",
+            "5abcfc3b554299114383a1ad",
+            "5ae717ec5542995703ce8bd0",
+            "5a7e567b55429949594199a0",
+            "5a72a00d5542991f9a20c53c",
+            "5a8113ca55429938b61422ab",
+            "5a8b1fc955429971feec4643",
+            "5a88b8e755429946c8d6e899",
+            "5a84918e5542990548d0b2cf",
+            "5ab6ea2955429954757d33b8",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ],
+          "lost_ids": [
+            "5ac4f4255542996feb3fe99d",
+            "5a77251055429966f1a36ca5",
+            "5ab2c4ef55429916697740af",
+            "5a7642a05542992d0ec06072",
+            "5a8afba155429949d91db458",
+            "5ae5e49f55429929b08079f8",
+            "5a8d15b75542994ba4e3dbea"
+          ]
+        }
+      },
+      "sft192_minus_ordinary": {
+        "reader_fixed": {
+          "delta": 0.0703125,
+          "ci95_lo": 0.0,
+          "ci95_hi": 0.1328125,
+          "n": 128,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5abe37295542993f32c2a090",
+            "5ae1fc135542997283cd2309",
+            "5abba5e75542992ccd8e7f64",
+            "5a731dee5542992359bc3238",
+            "5a8f11fd554299458435d544",
+            "5ab3ed12554299753aec59f3",
+            "5ab53b48554299488d4d9919",
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5ae092fe554299603e418427",
+            "5a8113ca55429938b61422ab",
+            "5a80d30655429938b61421fe",
+            "5ae73a195542991e8301cbfd",
+            "5aba8f7b55429901930fa832"
+          ],
+          "lost_ids": [
+            "5ac12fda5542994d76dccdb0",
+            "5adcf98255429947343537e9",
+            "5ac4f4255542996feb3fe99d",
+            "5a89a59555429946c8d6e97e",
+            "5ac3bf5e5542995ef918c20f"
+          ]
+        },
+        "reader_gold": {
+          "delta": 0.05511811023622047,
+          "ci95_lo": -0.007874015748031496,
+          "ci95_hi": 0.11811023622047244,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a7f8a535542994857a76778",
+            "5abaf3385542996cc5e49f2f",
+            "5ab5e4d0554299494045f0a7",
+            "5ab3ed12554299753aec59f3",
+            "5ae1d33a554299492dc91b9d",
+            "5ab53b48554299488d4d9919",
+            "5abcfc3b554299114383a1ad",
+            "5a7e567b55429949594199a0",
+            "5ac133bf55429964131be189",
+            "5a8113ca55429938b61422ab",
+            "5adef2be5542993a75d263b1",
+            "5ae73a195542991e8301cbfd",
+            "5aba8f7b55429901930fa832"
+          ],
+          "lost_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5ab2c4ef55429916697740af",
+            "5ab413e55542996a3a969f1b",
+            "5ac141dd5542991316484a9b",
+            "5a7642a05542992d0ec06072",
+            "5a7134ef5542994082a3e668"
+          ]
+        }
+      }
+    },
+    "within_checkpoints": {
+      "weighted": {
+        "gold_minus_fixed": {
+          "delta": 0.2283464566929134,
+          "ci95_lo": 0.14173228346456693,
+          "ci95_hi": 0.3228346456692913,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5ae25ac85542996483e64983",
+            "5a778e1b5542995d831811c5",
+            "5a7f8a535542994857a76778",
+            "5a7dd6255542995f4f4022c9",
+            "5abe37295542993f32c2a090",
+            "5a727bb95542991f9a20c48d",
+            "5abaf3385542996cc5e49f2f",
+            "5abba5e75542992ccd8e7f64",
+            "5a7221c955429971e9dc92b7",
+            "5ac4f4255542996feb3fe99d",
+            "5a81e73f554299676cceb14d",
+            "5ae05c3155429924de1b70b0",
+            "5a77251055429966f1a36ca5",
+            "5ab5e4d0554299494045f0a7",
+            "5ab2c4ef55429916697740af",
+            "5ae1d33a554299492dc91b9d",
+            "5ae1aed65542997f29b3c0ff",
+            "5ac25b125542992f1f2b3872",
+            "5ae0fcb855429945ae959492",
+            "5ae3e6f85542996836b02bee",
+            "5ae092fe554299603e418427",
+            "5ac133bf55429964131be189",
+            "5ae55c2b5542992663a4f1e4",
+            "5a754aa455429916b01642e3",
+            "5adef2be5542993a75d263b1",
+            "5a7642a05542992d0ec06072",
+            "5a8afba155429949d91db458",
+            "5a80d30655429938b61421fe",
+            "5a740aa955429974ef308ba3",
+            "5a7794525542995d831811f3",
+            "5ae73a195542991e8301cbfd",
+            "5adf9e7e5542992d7e9f93be",
+            "5ae5e49f55429929b08079f8",
+            "5a8d15b75542994ba4e3dbea",
+            "5aba8f7b55429901930fa832"
+          ],
+          "lost_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5a7cb4595542996dd594b99f",
+            "5ab31d43554299233954ff0e",
+            "5a731dee5542992359bc3238",
+            "5ab413e55542996a3a969f1b",
+            "5a89a59555429946c8d6e97e"
+          ]
+        },
+        "initial_support_complete_False": {
+          "reader_fixed": {
+            "n": 92,
+            "correct": 12
+          },
+          "reader_gold": {
+            "n": 92,
+            "correct": 33
+          }
+        },
+        "initial_support_complete_True": {
+          "reader_fixed": {
+            "n": 35,
+            "correct": 5
+          },
+          "reader_gold": {
+            "n": 35,
+            "correct": 13
+          }
+        }
+      },
+      "ordinary": {
+        "gold_minus_fixed": {
+          "delta": 0.2440944881889764,
+          "ci95_lo": 0.14960629921259844,
+          "ci95_hi": 0.33858267716535434,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a778e1b5542995d831811c5",
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5a7dd6255542995f4f4022c9",
+            "5abe37295542993f32c2a090",
+            "5ae753b75542997b22f6a6db",
+            "5a8885b4554299206df2b2e4",
+            "5ae1fc135542997283cd2309",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5abba5e75542992ccd8e7f64",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5a8a30ad5542992d82986eec",
+            "5a81e73f554299676cceb14d",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ae05c3155429924de1b70b0",
+            "5ac0551b5542997d64295a07",
+            "5abd26815542992ac4f381f4",
+            "5ab2c4ef55429916697740af",
+            "5a8a698255429930ff3c0dcf",
+            "5ae1aed65542997f29b3c0ff",
+            "5ae6e5d65542992ae0d163a1",
+            "5ae0fcb855429945ae959492",
+            "5a8ba093554299240d9c203f",
+            "5ae717ec5542995703ce8bd0",
+            "5ae092fe554299603e418427",
+            "5a72a00d5542991f9a20c53c",
+            "5ac141dd5542991316484a9b",
+            "5a754aa455429916b01642e3",
+            "5a88b8e755429946c8d6e899",
+            "5a7642a05542992d0ec06072",
+            "5a80d30655429938b61421fe",
+            "5a84918e5542990548d0b2cf",
+            "5a740aa955429974ef308ba3"
+          ],
+          "lost_ids": [
+            "5a7cb4595542996dd594b99f",
+            "5a8d209555429941ae14df84",
+            "5ac12fda5542994d76dccdb0",
+            "5ac4f4255542996feb3fe99d",
+            "5ab5e4d0554299494045f0a7",
+            "5a89a59555429946c8d6e97e",
+            "5ae5e49f55429929b08079f8"
+          ]
+        },
+        "initial_support_complete_False": {
+          "reader_fixed": {
+            "n": 92,
+            "correct": 22
+          },
+          "reader_gold": {
+            "n": 92,
+            "correct": 51
+          }
+        },
+        "initial_support_complete_True": {
+          "reader_fixed": {
+            "n": 35,
+            "correct": 18
+          },
+          "reader_gold": {
+            "n": 35,
+            "correct": 20
+          }
+        }
+      },
+      "answer_repair": {
+        "gold_minus_fixed": {
+          "delta": 0.25196850393700787,
+          "ci95_lo": 0.14960629921259844,
+          "ci95_hi": 0.3543307086614173,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a778e1b5542995d831811c5",
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5a7dd6255542995f4f4022c9",
+            "5abe37295542993f32c2a090",
+            "5ae753b75542997b22f6a6db",
+            "5a8885b4554299206df2b2e4",
+            "5ae1fc135542997283cd2309",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5abba5e75542992ccd8e7f64",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5a8a30ad5542992d82986eec",
+            "5a8fdc1e5542995b44242097",
+            "5a81e73f554299676cceb14d",
+            "5a7ded525542990b8f503af2",
+            "5a72d90d55429901807daf53",
+            "5ade8f5e55429975fa854f11",
+            "5ae05c3155429924de1b70b0",
+            "5ac0551b5542997d64295a07",
+            "5a77251055429966f1a36ca5",
+            "5abd26815542992ac4f381f4",
+            "5ab2c4ef55429916697740af",
+            "5a8a698255429930ff3c0dcf",
+            "5ae1aed65542997f29b3c0ff",
+            "5ab413e55542996a3a969f1b",
+            "5ae6e5d65542992ae0d163a1",
+            "5ae0fcb855429945ae959492",
+            "5a8ba093554299240d9c203f",
+            "5ae092fe554299603e418427",
+            "5a72a00d5542991f9a20c53c",
+            "5ac141dd5542991316484a9b",
+            "5a88b8e755429946c8d6e899",
+            "5a8afba155429949d91db458",
+            "5a80d30655429938b61421fe",
+            "5a84918e5542990548d0b2cf",
+            "5a740aa955429974ef308ba3",
+            "5ac4f46555429924173fb510",
+            "5ae060415542993d6555eb19"
+          ],
+          "lost_ids": [
+            "5a7cb4595542996dd594b99f",
+            "5a8d209555429941ae14df84",
+            "5adcf98255429947343537e9",
+            "5ac4f4255542996feb3fe99d",
+            "5a731dee5542992359bc3238",
+            "5ab5e4d0554299494045f0a7",
+            "5a8f11fd554299458435d544",
+            "5a89a59555429946c8d6e97e",
+            "5a77bd595542995d83181291",
+            "5a7134ef5542994082a3e668"
+          ]
+        },
+        "initial_support_complete_False": {
+          "reader_fixed": {
+            "n": 92,
+            "correct": 22
+          },
+          "reader_gold": {
+            "n": 92,
+            "correct": 52
+          }
+        },
+        "initial_support_complete_True": {
+          "reader_fixed": {
+            "n": 35,
+            "correct": 16
+          },
+          "reader_gold": {
+            "n": 35,
+            "correct": 18
+          }
+        }
+      },
+      "search_continuation": {
+        "gold_minus_fixed": {
+          "delta": 0.23622047244094488,
+          "ci95_lo": 0.14960629921259844,
+          "ci95_hi": 0.33070866141732286,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a778e1b5542995d831811c5",
+            "5a89ca29554299669944a59d",
+            "5a80df91554299260e20a198",
+            "5a7dd6255542995f4f4022c9",
+            "5abe37295542993f32c2a090",
+            "5ae753b75542997b22f6a6db",
+            "5a8885b4554299206df2b2e4",
+            "5ae1fc135542997283cd2309",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5abba5e75542992ccd8e7f64",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5a8a30ad5542992d82986eec",
+            "5a8fdc1e5542995b44242097",
+            "5a81e73f554299676cceb14d",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ae05c3155429924de1b70b0",
+            "5ac0551b5542997d64295a07",
+            "5abd26815542992ac4f381f4",
+            "5ab2c4ef55429916697740af",
+            "5a8a698255429930ff3c0dcf",
+            "5ae1aed65542997f29b3c0ff",
+            "5ae6e5d65542992ae0d163a1",
+            "5ae0fcb855429945ae959492",
+            "5a8ba093554299240d9c203f",
+            "5ae092fe554299603e418427",
+            "5a72a00d5542991f9a20c53c",
+            "5ac141dd5542991316484a9b",
+            "5a754aa455429916b01642e3",
+            "5a88b8e755429946c8d6e899",
+            "5adef2be5542993a75d263b1",
+            "5a84918e5542990548d0b2cf",
+            "5a740aa955429974ef308ba3"
+          ],
+          "lost_ids": [
+            "5a7cb4595542996dd594b99f",
+            "5a8d209555429941ae14df84",
+            "5ac12fda5542994d76dccdb0",
+            "5ab5e4d0554299494045f0a7",
+            "5a7b26d255429931da12ca00",
+            "5a89a59555429946c8d6e97e",
+            "5ae5e49f55429929b08079f8"
+          ]
+        },
+        "initial_support_complete_False": {
+          "reader_fixed": {
+            "n": 92,
+            "correct": 23
+          },
+          "reader_gold": {
+            "n": 92,
+            "correct": 52
+          }
+        },
+        "initial_support_complete_True": {
+          "reader_fixed": {
+            "n": 35,
+            "correct": 19
+          },
+          "reader_gold": {
+            "n": 35,
+            "correct": 20
+          }
+        }
+      },
+      "sft192": {
+        "gold_minus_fixed": {
+          "delta": 0.2283464566929134,
+          "ci95_lo": 0.13385826771653545,
+          "ci95_hi": 0.33070866141732286,
+          "n": 127,
+          "n_boot": 2000,
+          "gained_ids": [
+            "5a778e1b5542995d831811c5",
+            "5a89ca29554299669944a59d",
+            "5a7f8a535542994857a76778",
+            "5a80df91554299260e20a198",
+            "5a7dd6255542995f4f4022c9",
+            "5ae753b75542997b22f6a6db",
+            "5a8019cb5542992bc0c4a6a6",
+            "5ac49d4c5542996feb3fe914",
+            "5adf8d5b5542995534e8c7e1",
+            "5ab7409f55429928e1fe3843",
+            "5abaf3385542996cc5e49f2f",
+            "5adcf98255429947343537e9",
+            "5ab4280b554299233955003a",
+            "5add67b05542995b365fab2a",
+            "5a8a30ad5542992d82986eec",
+            "5a81e73f554299676cceb14d",
+            "5a7ded525542990b8f503af2",
+            "5ade8f5e55429975fa854f11",
+            "5ae05c3155429924de1b70b0",
+            "5ac0551b5542997d64295a07",
+            "5abd26815542992ac4f381f4",
+            "5ae1d33a554299492dc91b9d",
+            "5a8a698255429930ff3c0dcf",
+            "5ae1aed65542997f29b3c0ff",
+            "5ae6e5d65542992ae0d163a1",
+            "5ae0fcb855429945ae959492",
+            "5a8ba093554299240d9c203f",
+            "5abcfc3b554299114383a1ad",
+            "5a7e567b55429949594199a0",
+            "5a72a00d5542991f9a20c53c",
+            "5ac133bf55429964131be189",
+            "5a754aa455429916b01642e3",
+            "5a88b8e755429946c8d6e899",
+            "5adef2be5542993a75d263b1",
+            "5a84918e5542990548d0b2cf",
+            "5a740aa955429974ef308ba3",
+            "5ac3bf5e5542995ef918c20f"
+          ],
+          "lost_ids": [
+            "5a7cb4595542996dd594b99f",
+            "5a8d209555429941ae14df84",
+            "5a731dee5542992359bc3238",
+            "5a8f11fd554299458435d544",
+            "5ab413e55542996a3a969f1b",
+            "5a7b26d255429931da12ca00",
+            "5a7134ef5542994082a3e668",
+            "5ae5e49f55429929b08079f8"
+          ]
+        },
+        "initial_support_complete_False": {
+          "reader_fixed": {
+            "n": 92,
+            "correct": 24
+          },
+          "reader_gold": {
+            "n": 92,
+            "correct": 54
+          }
+        },
+        "initial_support_complete_True": {
+          "reader_fixed": {
+            "n": 35,
+            "correct": 25
+          },
+          "reader_gold": {
+            "n": 35,
+            "correct": 24
+          }
+        }
+      }
+    },
+    "interpretation": "Identical reader inputs isolate checkpoint differences for this prompt. Oracle evidence is labeled diagnosis, not deployment performance. Adaptive development intervals are descriptive."
+  },
+  "shared_reader_inputs_verified": true,
+  "tag_probe_interpretation": "Not run",
+  "oracle_interpretation": "Labeled supporting sentences replace evidence for an eligible paired reader-only diagnostic",
+  "verified_at": "2026-11-05T06:10:08.853427+00:00",
+  "provenance": {
+    "source_hash_recomputed": "7f7331d782fe32d26ed575a0beffa58cf411d9d59ff4bb05c1325efc632d3dc6",
+    "input_sha256": "fa6489adef68c2ce399b266d32e77a3b70c939c3b610b6e333890618110ede5a",
+    "returned_source_files_exact": 18,
+    "manifest_config_exact": true,
+    "kernel": "akshitad23/ta-hotpot-repair-reader-comparison",
+    "version": 1,
+    "account": 4,
+    "local_source_differences": [],
+    "auditor_imported_from_accepted_sources": true,
+    "reader_plan_matches_preflight": true,
+    "adapter_specs": [
+      {
+        "name": "weighted",
+        "weights": {
+          "filename": "weights-dfdc3f6e65363201.safetensors",
+          "sha256": "dfdc3f6e6536320168ffb204ae253460eec0e0827773856e5f7637c1eb17a799"
+        },
+        "adapter_config": {
+          "filename": "adapter_config-d5a0401091802b32.json",
+          "sha256": "d5a0401091802b32629ab9a11566883ef3f11770ef68b738f1766b7a8bf54d3d"
+        },
+        "state_hash": "b6771982309efa49d6a9b72446ff42af3aa7f1e657998985a7a1d76d373997c6",
+        "source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f"
+      },
+      {
+        "name": "ordinary",
+        "weights": {
+          "filename": "weights-fb4f33e654e3a6c4.safetensors",
+          "sha256": "fb4f33e654e3a6c464e2308fdef81d8e47ddfd77dc1636961eb0d05719f78d36"
+        },
+        "adapter_config": {
+          "filename": "adapter_config-95ac436d033e83df.json",
+          "sha256": "95ac436d033e83df418325e7810a209e02417d247bec8c6de053b56a05df00f6"
+        },
+        "state_hash": "e3427437879e456adf46f64417405328b336008be03ac3506f798c56af9bf652",
+        "source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f"
+      },
+      {
+        "name": "answer_repair",
+        "weights": {
+          "filename": "weights-9ad7ebeff18b0ce0.safetensors",
+          "sha256": "9ad7ebeff18b0ce040777adddcc64aa1a6de77a046c5cfe5ed54ce9a295954bd"
+        },
+        "adapter_config": {
+          "filename": "adapter_config-95ac436d033e83df.json",
+          "sha256": "95ac436d033e83df418325e7810a209e02417d247bec8c6de053b56a05df00f6"
+        },
+        "state_hash": "3a9a1f35fb018bbc6b621fb99c269164be49fc321c07e418d2cd9cb985ca5e29",
+        "source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f"
+      },
+      {
+        "name": "search_continuation",
+        "weights": {
+          "filename": "weights-7aae8861324f4bf9.safetensors",
+          "sha256": "7aae8861324f4bf957e98b61d783753c4b62ba298915af8ad5187fd1169db61d"
+        },
+        "adapter_config": {
+          "filename": "adapter_config-95ac436d033e83df.json",
+          "sha256": "95ac436d033e83df418325e7810a209e02417d247bec8c6de053b56a05df00f6"
+        },
+        "state_hash": "3a2e169b5edf283b4dd00cefd6a9be570018b49732d8f6a8be35ddcf71e5d041",
+        "source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f"
+      },
+      {
+        "name": "sft192",
+        "weights": {
+          "filename": "weights-acb060d5dfce7f9c.safetensors",
+          "sha256": "acb060d5dfce7f9ccbef40e6ebf5d837b218e635828d7918e3a960d1747a4618"
+        },
+        "adapter_config": {
+          "filename": "adapter_config-4fa16983e5ab1b94.json",
+          "sha256": "4fa16983e5ab1b94c0d25850f539aa3d3f8ce499d6065d21988fe6cddf423283"
+        },
+        "state_hash": "47ea0d4787c8def7778d75f8ba6b5f7d486e6bcb46ed56f85d4a5a927fbc13e2",
+        "source_hash": "27b885afc48c7b714c31a892db761867dd07d3e6ade0b86b86c54e7144246d3b"
+      }
+    ]
+  },
+  "runtime": {
+    "checkpoints": [
+      "weighted",
+      "ordinary",
+      "answer_repair",
+      "search_continuation",
+      "sft192"
+    ],
+    "training_updates": 0,
+    "seconds": 1094.8044573939999,
+    "data_hash": "c53de44e9ce05dd5183295f4fa79d4ecfc2eaea477d9d5c30d5ae2ec3243349e",
+    "performance_claim": false
+  },
+  "runtime_manifest": {
+    "config": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "dataset_id": "hotpotqa/hotpot_qa",
+      "dataset_config": "distractor",
+      "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+      "seed": 42,
+      "adapter": null,
+      "modes": [
+        "search"
+      ],
+      "train_rows": 256,
+      "dev_rows": 128,
+      "num_generations": 4,
+      "max_updates": 4,
+      "max_attempts": 24,
+      "max_train_seconds": 900,
+      "max_context": 1536,
+      "max_prompt_tokens": 768,
+      "max_new_tokens": 96,
+      "max_observation_tokens": 256,
+      "passage_tokens": 96,
+      "k": 3,
+      "max_searches": 2,
+      "learning_rate": 1e-05,
+      "beta": 0.02,
+      "clip": 0.2,
+      "grad_clip": 1.0,
+      "lora_r": 8,
+      "dependencies": [
+        "transformers==4.57.1",
+        "peft==0.17.1",
+        "accelerate==1.10.1",
+        "datasets==4.3.0",
+        "bm25s==0.3.11",
+        "pyyaml"
+      ],
+      "claim": "Five frozen checkpoints with exact natural parent replay, identical fixed and oracle reader inputs and paired retention contrasts; zero optimizer updates, no tag probes, no final-test scoring",
+      "profiles": {
+        "reader-comparison": {
+          "experiment": "tool-diagnosis",
+          "reader_comparison": true,
+          "reader_references": [
+            "weighted",
+            "ordinary",
+            "sft192"
+          ],
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "train_probe_rows": 0,
+          "max_diagnostic_seconds": 3000,
+          "claim": "Five frozen checkpoints with exact natural parent replay, identical fixed and oracle reader inputs and paired retention contrasts; zero optimizer updates, no tag probes, no final-test scoring"
+        },
+        "fresh-corrections": {
+          "experiment": "grounded-ablation",
+          "fresh_corrections": true,
+          "starting_adapter_name": "weighted",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 64,
+          "min_corrections_per_kind": 4,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 3000,
+          "claim": "Single-seed fresh training-error census followed by matched-question ordinary SFT, answer repair and search-continuation arms from the verified weighted checkpoint; token-mean objectives, equal updates, differing token counts; development evidence only"
+        },
+        "decision-weighting": {
+          "experiment": "grounded-ablation",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 128,
+          "first_decision_mass": 0.5,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 2400,
+          "claim": "Single-seed identical-grounded-trace token-mean versus first-decision-weighted SFT, same SFT128 start, updates and order; development evidence only"
+        },
+        "grounded-ablation": {
+          "experiment": "grounded-ablation",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "ablation_steps": 128,
+          "warmstart_lr": 0.0001,
+          "max_ablation_seconds": 2400,
+          "claim": "Single-seed paired-question original versus grounded SFT continuation from identical SFT128 weights, equal updates and order, differing token counts; development evidence only"
+        },
+        "format-smoke": {
+          "modes": [
+            "search"
+          ],
+          "warmstart_steps": 24,
+          "warmstart_lr": 0.0001,
+          "format_penalty": 0.0,
+          "max_updates": 8,
+          "max_attempts": 32
+        },
+        "tool-diagnosis": {
+          "experiment": "tool-diagnosis",
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "train_probe_rows": 64,
+          "max_diagnostic_seconds": 2400,
+          "claim": "Frozen-weight parent replay, matched-length evidence distraction, paired oracle reader diagnostic and opening-tag likelihood probes; no training or final-test scoring"
+        },
+        "controlled-pilot": {
+          "modes": [
+            "search"
+          ],
+          "train_rows": 256,
+          "dev_rows": 128,
+          "audit_rows": 128,
+          "warmstart_steps": 128,
+          "warmstart_lr": 0.0001,
+          "sft_control_steps": 64,
+          "format_penalty": 0.0,
+          "max_updates": 64,
+          "max_attempts": 192,
+          "max_train_seconds": 1200,
+          "claim": "Single-seed bounded-corpus development comparison of outcome RL, shared SFT baseline, and additional SFT; not a 9B replication or final-test claim"
+        }
+      },
+      "experiment": "tool-diagnosis",
+      "reader_comparison": true,
+      "reader_references": [
+        "weighted",
+        "ordinary",
+        "sft192"
+      ],
+      "audit_rows": 128,
+      "train_probe_rows": 0,
+      "max_diagnostic_seconds": 3000,
+      "profile": "reader-comparison",
+      "runtime_env": {
+        "CUDA_VISIBLE_DEVICES": "0",
+        "TOKENIZERS_PARALLELISM": "false",
+        "HF_HUB_DISABLE_XET": "1",
+        "WANDB_DISABLED": "true",
+        "USE_TF": "0",
+        "USE_FLAX": "0",
+        "JAX_PLATFORMS": "cpu",
+        "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+      },
+      "source_hash": "7f7331d782fe32d26ed575a0beffa58cf411d9d59ff4bb05c1325efc632d3dc6"
+    },
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "bm25s": "0.3.11",
+      "numpy": "2.1.3",
+      "tokenizers": "0.22.2"
+    },
+    "device": "Tesla T4",
+    "parent_source_hash": "09ee726da6fee98fc44ac07566c9c502444f1baa8cfb8dae118ac28e5cc2dd0f",
+    "training_updates": 0,
+    "final_test_loaded": false
+  },
+  "paired_reader_cases_file": "paired-reader-cases.json",
+  "supplement": {
+    "no_optimizer_artifacts": true,
+    "actual_episode_count": 1915,
+    "checkpoints": {
+      "weighted": {
+        "natural": {
+          "n": 128,
+          "correct": 47,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 10,
+          "incorrect_with_zero_token_overlap": 71,
+          "mean_f1": 0.4142485119047619,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 4
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 17,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 44,
+          "incorrect_with_zero_token_overlap": 67,
+          "mean_f1": 0.21624467400029534,
+          "median_prediction_words": 9.0,
+          "incorrect_containing_gold_phrase": 30
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 46,
+          "answer_stops": 127,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 45,
+          "incorrect_with_zero_token_overlap": 36,
+          "mean_f1": 0.4796241481615311,
+          "median_prediction_words": 3,
+          "incorrect_containing_gold_phrase": 37
+        },
+        "gold_errors_with_gold_answer_literal_in_evidence": 80,
+        "reader_fixed_minus_natural_on_natural_no_search_subset": {
+          "delta": -0.26732673267326734,
+          "ci95_lo": -0.3564356435643564,
+          "ci95_hi": -0.16831683168316833,
+          "n": 101,
+          "n_boot": 2000,
+          "natural_correct": 38,
+          "reader_fixed_correct": 11,
+          "gained_ids": [
+            "5a8885b4554299206df2b2e4",
+            "5a827a9f55429940e5e1a8cf"
+          ],
+          "lost_ids": [
+            "5ae25ac85542996483e64983",
+            "5abe37295542993f32c2a090",
+            "5ab6e84a554299710c8d1fab",
+            "5a727bb95542991f9a20c48d",
+            "5a8d209555429941ae14df84",
+            "5a7af39755429931da12c99d",
+            "5a7a8dab554299042af8f66a",
+            "5a7221c955429971e9dc92b7",
+            "5ab708c25542991d32223763",
+            "5ac4f4255542996feb3fe99d",
+            "5a8a30ad5542992d82986eec",
+            "5abdbeed5542993062266cdd",
+            "5ab5e4d0554299494045f0a7",
+            "5ae1aed65542997f29b3c0ff",
+            "5ac25b125542992f1f2b3872",
+            "5a7b26d255429931da12ca00",
+            "5ae717ec5542995703ce8bd0",
+            "5ae3e6f85542996836b02bee",
+            "5a8113ca55429938b61422ab",
+            "5ae55c2b5542992663a4f1e4",
+            "5a8b1fc955429971feec4643",
+            "5a7642a05542992d0ec06072",
+            "5a7134ef5542994082a3e668",
+            "5ab6ea2955429954757d33b8",
+            "5a7794525542995d831811f3",
+            "5adf9e7e5542992d7e9f93be",
+            "5ac3bf5e5542995ef918c20f",
+            "5ac4f46555429924173fb510",
+            "5ab8a17955429916710eb09e"
+          ],
+          "interpretation": "Same initial evidence and questions, no actual tool calls in either output. Reader instruction differs from the natural tool prompt. Subset selected by the natural policy."
+        }
+      },
+      "ordinary": {
+        "natural": {
+          "n": 128,
+          "correct": 41,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 16,
+          "incorrect_with_zero_token_overlap": 71,
+          "mean_f1": 0.39155505952380953,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 6
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 40,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 10,
+          "incorrect_with_zero_token_overlap": 78,
+          "mean_f1": 0.35126488095238095,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 3
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 71,
+          "answer_stops": 127,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 19,
+          "incorrect_with_zero_token_overlap": 37,
+          "mean_f1": 0.6440569928758905,
+          "median_prediction_words": 2,
+          "incorrect_containing_gold_phrase": 9
+        },
+        "gold_errors_with_gold_answer_literal_in_evidence": 55,
+        "reader_fixed_minus_natural_on_natural_no_search_subset": {
+          "delta": 0.0,
+          "ci95_lo": -0.056179775280898875,
+          "ci95_hi": 0.056179775280898875,
+          "n": 89,
+          "n_boot": 2000,
+          "natural_correct": 32,
+          "reader_fixed_correct": 32,
+          "gained_ids": [
+            "5a78d1bd55429974737f78bd",
+            "5ab5e4d0554299494045f0a7",
+            "5ae5e49f55429929b08079f8"
+          ],
+          "lost_ids": [
+            "5a8a30ad5542992d82986eec",
+            "5a731dee5542992359bc3238",
+            "5ae717ec5542995703ce8bd0"
+          ],
+          "interpretation": "Same initial evidence and questions, no actual tool calls in either output. Reader instruction differs from the natural tool prompt. Subset selected by the natural policy."
+        }
+      },
+      "answer_repair": {
+        "natural": {
+          "n": 128,
+          "correct": 38,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 16,
+          "incorrect_with_zero_token_overlap": 74,
+          "mean_f1": 0.3657738095238095,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 5
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 38,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 10,
+          "incorrect_with_zero_token_overlap": 80,
+          "mean_f1": 0.3377604166666667,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 3
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 70,
+          "answer_stops": 127,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 20,
+          "incorrect_with_zero_token_overlap": 37,
+          "mean_f1": 0.6307351286971482,
+          "median_prediction_words": 2,
+          "incorrect_containing_gold_phrase": 9
+        },
+        "gold_errors_with_gold_answer_literal_in_evidence": 56,
+        "reader_fixed_minus_natural_on_natural_no_search_subset": {
+          "delta": 0.015151515151515152,
+          "ci95_lo": -0.030303030303030304,
+          "ci95_hi": 0.07575757575757576,
+          "n": 66,
+          "n_boot": 2000,
+          "natural_correct": 25,
+          "reader_fixed_correct": 26,
+          "gained_ids": [
+            "5a78d1bd55429974737f78bd",
+            "5a8f11fd554299458435d544"
+          ],
+          "lost_ids": [
+            "5ab413e55542996a3a969f1b"
+          ],
+          "interpretation": "Same initial evidence and questions, no actual tool calls in either output. Reader instruction differs from the natural tool prompt. Subset selected by the natural policy."
+        }
+      },
+      "search_continuation": {
+        "natural": {
+          "n": 128,
+          "correct": 42,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 11,
+          "incorrect_with_zero_token_overlap": 75,
+          "mean_f1": 0.37864583333333335,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 3
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 42,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 10,
+          "incorrect_with_zero_token_overlap": 76,
+          "mean_f1": 0.37135416666666665,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 4
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 72,
+          "answer_stops": 127,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 20,
+          "incorrect_with_zero_token_overlap": 35,
+          "mean_f1": 0.6496702618055096,
+          "median_prediction_words": 2,
+          "incorrect_containing_gold_phrase": 8
+        },
+        "gold_errors_with_gold_answer_literal_in_evidence": 54,
+        "reader_fixed_minus_natural_on_natural_no_search_subset": {
+          "delta": 0.0,
+          "ci95_lo": -0.04395604395604396,
+          "ci95_hi": 0.04395604395604396,
+          "n": 91,
+          "n_boot": 2000,
+          "natural_correct": 34,
+          "reader_fixed_correct": 34,
+          "gained_ids": [
+            "5a7b26d255429931da12ca00",
+            "5ae70f035542991bbc9761b1"
+          ],
+          "lost_ids": [
+            "5adcf98255429947343537e9",
+            "5a731dee5542992359bc3238"
+          ],
+          "interpretation": "Same initial evidence and questions, no actual tool calls in either output. Reader instruction differs from the natural tool prompt. Subset selected by the natural policy."
+        }
+      },
+      "sft192": {
+        "natural": {
+          "n": 128,
+          "correct": 51,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 12,
+          "incorrect_with_zero_token_overlap": 65,
+          "mean_f1": 0.45808531746031744,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 5
+        },
+        "reader_fixed": {
+          "n": 128,
+          "correct": 49,
+          "answer_stops": 128,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 12,
+          "incorrect_with_zero_token_overlap": 67,
+          "mean_f1": 0.4346277854090354,
+          "median_prediction_words": 2.0,
+          "incorrect_containing_gold_phrase": 6
+        },
+        "reader_gold": {
+          "n": 127,
+          "correct": 78,
+          "answer_stops": 127,
+          "nonanswer_errors": 0,
+          "incorrect_with_partial_token_overlap": 14,
+          "incorrect_with_zero_token_overlap": 35,
+          "mean_f1": 0.6847019122609673,
+          "median_prediction_words": 2,
+          "incorrect_containing_gold_phrase": 7
+        },
+        "gold_errors_with_gold_answer_literal_in_evidence": 48,
+        "reader_fixed_minus_natural_on_natural_no_search_subset": {
+          "delta": -0.011764705882352941,
+          "ci95_lo": -0.08235294117647059,
+          "ci95_hi": 0.058823529411764705,
+          "n": 85,
+          "n_boot": 2000,
+          "natural_correct": 37,
+          "reader_fixed_correct": 36,
+          "gained_ids": [
+            "5a78d1bd55429974737f78bd",
+            "5ab53b48554299488d4d9919",
+            "5ae73a195542991e8301cbfd",
+            "5ae5e49f55429929b08079f8"
+          ],
+          "lost_ids": [
+            "5a778e1b5542995d831811c5",
+            "5ac4f4255542996feb3fe99d",
+            "5a8a30ad5542992d82986eec",
+            "5ae1aed65542997f29b3c0ff",
+            "5ac3bf5e5542995ef918c20f"
+          ],
+          "interpretation": "Same initial evidence and questions, no actual tool calls in either output. Reader instruction differs from the natural tool prompt. Subset selected by the natural policy."
+        }
+      }
+    },
+    "natural_regression_overlap": {
+      "ordinary": {
+        "natural_lost_vs_weighted": 10,
+        "categories": {
+          "both_oracle_correct": 4,
+          "oracle_gained": 1,
+          "oracle_also_lost": 2,
+          "both_oracle_incorrect": 3
+        },
+        "cases": [
+          {
+            "id": "5abe37295542993f32c2a090",
+            "question": "Who is the current world record holder in high jump and uncle of Lorenzo Sotomayor Collazo? ",
+            "gold": "Javier Sotomayor",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "Javier Sotomayor",
+            "natural_prediction": "Javier Sotomayor Sanabria",
+            "reference_gold_prediction": "Javier Sotomayor",
+            "gold_prediction": "Javier Sotomayor"
+          },
+          {
+            "id": "5a8019cb5542992bc0c4a6a6",
+            "question": "Snow White is a Disney media franchise based on a German fairy tale by who?",
+            "gold": "Brothers Grimm",
+            "category": "oracle_gained",
+            "reference_natural_prediction": "the Brothers Grimm",
+            "natural_prediction": "German",
+            "reference_gold_prediction": "Snow White is a Disney media franchise based on a German fairy tale by the Brothers Grimm.",
+            "gold_prediction": "the Brothers Grimm"
+          },
+          {
+            "id": "5a77251055429966f1a36ca5",
+            "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+            "gold": "Meadowbank Gold Mine",
+            "category": "oracle_also_lost",
+            "reference_natural_prediction": "Meadowbank Gold Mine",
+            "natural_prediction": "Temagami-Lorrain Mine",
+            "reference_gold_prediction": "Meadowbank Gold Mine",
+            "gold_prediction": "Temagami-Lorrain Mine"
+          },
+          {
+            "id": "5ab5e4d0554299494045f0a7",
+            "question": "Jinchang and Liling, are located in which country?",
+            "gold": "China",
+            "category": "oracle_also_lost",
+            "reference_natural_prediction": "China",
+            "natural_prediction": "Gansu province, People's Republic of China",
+            "reference_gold_prediction": "China",
+            "gold_prediction": "People's Republic of China"
+          },
+          {
+            "id": "5ae1aed65542997f29b3c0ff",
+            "question": "What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?",
+            "gold": "Northwest Side",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "the Northwest Side",
+            "natural_prediction": "southeast side",
+            "reference_gold_prediction": "Northwest Side",
+            "gold_prediction": "Northwest Side"
+          },
+          {
+            "id": "5ab53b48554299488d4d9919",
+            "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+            "gold": "documentary",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "documentary",
+            "natural_prediction": "drama",
+            "reference_gold_prediction": "The Seoul Train and Making North America are both films in the documentary film style or film making genre.",
+            "gold_prediction": "drama"
+          },
+          {
+            "id": "5a7b26d255429931da12ca00",
+            "question": "Which was available first the No Card or the Octopus card?",
+            "gold": "Octopus card",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "Octopus card",
+            "natural_prediction": "Octopus card Limited",
+            "reference_gold_prediction": "The Octopus card was available first.",
+            "gold_prediction": "The Octopus card was available first."
+          },
+          {
+            "id": "5a8113ca55429938b61422ab",
+            "question": "What is found in Prochlorococcus and essential for photosynthesis?",
+            "gold": "Chlorophyll",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "Chlorophyll",
+            "natural_prediction": "Auxiliary metabolic genes (AMGs)",
+            "reference_gold_prediction": "chlorophyll \"a2\" and \"b2\"",
+            "gold_prediction": "chlorophyll \"a2\" and \"b2\""
+          },
+          {
+            "id": "5a7642a05542992d0ec06072",
+            "question": "Which was halted by a natural disaster, Camlaren Mine or Barton Mine?",
+            "gold": "Barton Mine",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "Barton Mine",
+            "natural_prediction": "Camlaren Mine",
+            "reference_gold_prediction": "Barton Mine",
+            "gold_prediction": "Barton Mine"
+          },
+          {
+            "id": "5ae060415542993d6555eb19",
+            "question": "Are Calochone and Adlumia both plants?",
+            "gold": "yes",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "yes",
+            "natural_prediction": "no",
+            "reference_gold_prediction": "yes",
+            "gold_prediction": "yes"
+          }
+        ]
+      },
+      "answer_repair": {
+        "natural_lost_vs_weighted": 14,
+        "categories": {
+          "both_oracle_correct": 5,
+          "both_oracle_incorrect": 6,
+          "oracle_gained": 2,
+          "oracle_also_lost": 1
+        },
+        "cases": [
+          {
+            "id": "5abe37295542993f32c2a090",
+            "question": "Who is the current world record holder in high jump and uncle of Lorenzo Sotomayor Collazo? ",
+            "gold": "Javier Sotomayor",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "Javier Sotomayor",
+            "natural_prediction": "Javier Sotomayor Sanabria",
+            "reference_gold_prediction": "Javier Sotomayor",
+            "gold_prediction": "Javier Sotomayor"
+          },
+          {
+            "id": "5a8d209555429941ae14df84",
+            "question": "Who is the former professional tennis player from Italy, Chris Evert or Mara Santangelo?",
+            "gold": "Mara Santangelo",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "Mara Santangelo",
+            "natural_prediction": "Christine Marie Evert",
+            "reference_gold_prediction": "Chris Evert",
+            "gold_prediction": "Chris Evert"
+          },
+          {
+            "id": "5ab708c25542991d32223763",
+            "question": "What state are both Wizzo and YG based in?",
+            "gold": "California",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "California",
+            "natural_prediction": "Santa Ana, Ca.",
+            "reference_gold_prediction": "Santa Ana, Ca",
+            "gold_prediction": "Santa Ana, Ca."
+          },
+          {
+            "id": "5a8a30ad5542992d82986eec",
+            "question": "What television series did the actor that Penny Layden performed with in The Libertine star in and subsequently became a teen idol?",
+            "gold": "21 Jump Street",
+            "category": "oracle_gained",
+            "reference_natural_prediction": "21 Jump Street",
+            "natural_prediction": "Kraft Television Theater",
+            "reference_gold_prediction": "The Libertine starred Johnny Depp, and he rose to prominence on the 1980s television series \"21 Jump Street\".",
+            "gold_prediction": "21 Jump Street"
+          },
+          {
+            "id": "5ade8f5e55429975fa854f11",
+            "question": "What is the name of the movie in which Edwin Brown plays a man that executed at least 400 people, including William Joyce and John Amery?",
+            "gold": "10 Rillington Place",
+            "category": "oracle_gained",
+            "reference_natural_prediction": "10 Rillington Place",
+            "natural_prediction": "Edwin Brown",
+            "reference_gold_prediction": "The movie in which Edwin Brown plays a man that executed at least 400 people, including William Joyce and John Amery is \"10 Rillington Place\" (1971).",
+            "gold_prediction": "10 Rillington Place"
+          },
+          {
+            "id": "5a77251055429966f1a36ca5",
+            "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+            "gold": "Meadowbank Gold Mine",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "Meadowbank Gold Mine",
+            "natural_prediction": "Temagami-Lorrain Mine",
+            "reference_gold_prediction": "Meadowbank Gold Mine",
+            "gold_prediction": "Meadowbank Gold Mine"
+          },
+          {
+            "id": "5ae1aed65542997f29b3c0ff",
+            "question": "What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?",
+            "gold": "Northwest Side",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "the Northwest Side",
+            "natural_prediction": "southeast side",
+            "reference_gold_prediction": "Northwest Side",
+            "gold_prediction": "Northwest Side"
+          },
+          {
+            "id": "5ab53b48554299488d4d9919",
+            "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+            "gold": "documentary",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "documentary",
+            "natural_prediction": "cinema",
+            "reference_gold_prediction": "The Seoul Train and Making North America are both films in the documentary film style or film making genre.",
+            "gold_prediction": "drama"
+          },
+          {
+            "id": "5ae717ec5542995703ce8bd0",
+            "question": "Name the mother of Edward Stafford, 4th Baron Stafford, who was the daughter of the English nobleman and politician Edward Stanley, 3rd Earl of Derby?",
+            "gold": "Mary Stanley",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "Mary Stanley",
+            "natural_prediction": "10 May 1509 \u2013 24 October 1572",
+            "reference_gold_prediction": "The mother of Edward Stafford, 4th Baron Stafford, was Mary Stanley, daughter of the English nobleman and politician Edward Stanley, 3rd Earl of Derby.",
+            "gold_prediction": "Dorothy Howard"
+          },
+          {
+            "id": "5a8113ca55429938b61422ab",
+            "question": "What is found in Prochlorococcus and essential for photosynthesis?",
+            "gold": "Chlorophyll",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "Chlorophyll",
+            "natural_prediction": "cyanobacteria",
+            "reference_gold_prediction": "chlorophyll \"a2\" and \"b2\"",
+            "gold_prediction": "chlorophyll \"a2\" and \"b2\""
+          },
+          {
+            "id": "5a7642a05542992d0ec06072",
+            "question": "Which was halted by a natural disaster, Camlaren Mine or Barton Mine?",
+            "gold": "Barton Mine",
+            "category": "oracle_also_lost",
+            "reference_natural_prediction": "Barton Mine",
+            "natural_prediction": "Camlaren Mine",
+            "reference_gold_prediction": "Barton Mine",
+            "gold_prediction": "Camlaren Mine"
+          },
+          {
+            "id": "5ab6ea2955429954757d33b8",
+            "question": "The Grand Lodge of the Republic of Liberia is based on a branch of North American Freemasonry founded on what date?",
+            "gold": "September 29, 1784",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "September 29, 1784",
+            "natural_prediction": "Sep 29, 1784",
+            "reference_gold_prediction": "The Grand Lodge of the Republic of Liberia is based on a branch of North American Freemasonry founded on September 29, 1784.",
+            "gold_prediction": "Sep 29, 1784"
+          },
+          {
+            "id": "5ae70f035542991bbc9761b1",
+            "question": "Who's the Hungarian-born US film director renowned for adapting Stephen King novellas to the screen, including The Mist and The Green Mile?",
+            "gold": "Frank Darabont",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "Frank Darabont",
+            "natural_prediction": "Frank \u00c1rp\u00e1d Darabont",
+            "reference_gold_prediction": "Frank Darabont",
+            "gold_prediction": "Frank Darabont"
+          },
+          {
+            "id": "5ae060415542993d6555eb19",
+            "question": "Are Calochone and Adlumia both plants?",
+            "gold": "yes",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "yes",
+            "natural_prediction": "no",
+            "reference_gold_prediction": "yes",
+            "gold_prediction": "yes"
+          }
+        ]
+      },
+      "search_continuation": {
+        "natural_lost_vs_weighted": 11,
+        "categories": {
+          "both_oracle_correct": 4,
+          "oracle_gained": 2,
+          "oracle_also_lost": 2,
+          "both_oracle_incorrect": 3
+        },
+        "cases": [
+          {
+            "id": "5abe37295542993f32c2a090",
+            "question": "Who is the current world record holder in high jump and uncle of Lorenzo Sotomayor Collazo? ",
+            "gold": "Javier Sotomayor",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "Javier Sotomayor",
+            "natural_prediction": "Javier Sotomayor Sanabria",
+            "reference_gold_prediction": "Javier Sotomayor",
+            "gold_prediction": "Javier Sotomayor"
+          },
+          {
+            "id": "5a8019cb5542992bc0c4a6a6",
+            "question": "Snow White is a Disney media franchise based on a German fairy tale by who?",
+            "gold": "Brothers Grimm",
+            "category": "oracle_gained",
+            "reference_natural_prediction": "the Brothers Grimm",
+            "natural_prediction": "Walt Disney Pictures",
+            "reference_gold_prediction": "Snow White is a Disney media franchise based on a German fairy tale by the Brothers Grimm.",
+            "gold_prediction": "the Brothers Grimm"
+          },
+          {
+            "id": "5a8a30ad5542992d82986eec",
+            "question": "What television series did the actor that Penny Layden performed with in The Libertine star in and subsequently became a teen idol?",
+            "gold": "21 Jump Street",
+            "category": "oracle_gained",
+            "reference_natural_prediction": "21 Jump Street",
+            "natural_prediction": "The Libertine",
+            "reference_gold_prediction": "The Libertine starred Johnny Depp, and he rose to prominence on the 1980s television series \"21 Jump Street\".",
+            "gold_prediction": "21 Jump Street"
+          },
+          {
+            "id": "5a77251055429966f1a36ca5",
+            "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+            "gold": "Meadowbank Gold Mine",
+            "category": "oracle_also_lost",
+            "reference_natural_prediction": "Meadowbank Gold Mine",
+            "natural_prediction": "Temagami-Lorrain Mine",
+            "reference_gold_prediction": "Meadowbank Gold Mine",
+            "gold_prediction": "Temagami-Lorrain Mine"
+          },
+          {
+            "id": "5ae1aed65542997f29b3c0ff",
+            "question": "What side of town is the Chicago Mayer-endorsed, 38th Ward of the City of Chicago alderman serving?",
+            "gold": "Northwest Side",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "the Northwest Side",
+            "natural_prediction": "southeast",
+            "reference_gold_prediction": "Northwest Side",
+            "gold_prediction": "Northwest Side"
+          },
+          {
+            "id": "5ab53b48554299488d4d9919",
+            "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+            "gold": "documentary",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "documentary",
+            "natural_prediction": "drama",
+            "reference_gold_prediction": "The Seoul Train and Making North America are both films in the documentary film style or film making genre.",
+            "gold_prediction": "drama"
+          },
+          {
+            "id": "5a7b26d255429931da12ca00",
+            "question": "Which was available first the No Card or the Octopus card?",
+            "gold": "Octopus card",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "Octopus card",
+            "natural_prediction": "Visa Buxx",
+            "reference_gold_prediction": "The Octopus card was available first.",
+            "gold_prediction": "Nol Card"
+          },
+          {
+            "id": "5a8113ca55429938b61422ab",
+            "question": "What is found in Prochlorococcus and essential for photosynthesis?",
+            "gold": "Chlorophyll",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "Chlorophyll",
+            "natural_prediction": "cyanobacteria",
+            "reference_gold_prediction": "chlorophyll \"a2\" and \"b2\"",
+            "gold_prediction": "chlorophyll \"a2\" and \"b2\""
+          },
+          {
+            "id": "5a7642a05542992d0ec06072",
+            "question": "Which was halted by a natural disaster, Camlaren Mine or Barton Mine?",
+            "gold": "Barton Mine",
+            "category": "oracle_also_lost",
+            "reference_natural_prediction": "Barton Mine",
+            "natural_prediction": "Camlaren Mine",
+            "reference_gold_prediction": "Barton Mine",
+            "gold_prediction": "Camlaren Mine"
+          },
+          {
+            "id": "5ae70f035542991bbc9761b1",
+            "question": "Who's the Hungarian-born US film director renowned for adapting Stephen King novellas to the screen, including The Mist and The Green Mile?",
+            "gold": "Frank Darabont",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "Frank Darabont",
+            "natural_prediction": "Frank \u00c1rp\u00e1d Darabont",
+            "reference_gold_prediction": "Frank Darabont",
+            "gold_prediction": "Frank Darabont"
+          },
+          {
+            "id": "5ae060415542993d6555eb19",
+            "question": "Are Calochone and Adlumia both plants?",
+            "gold": "yes",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "yes",
+            "natural_prediction": "no",
+            "reference_gold_prediction": "yes",
+            "gold_prediction": "yes"
+          }
+        ]
+      },
+      "sft192": {
+        "natural_lost_vs_weighted": 5,
+        "categories": {
+          "oracle_also_lost": 2,
+          "oracle_gained": 1,
+          "both_oracle_incorrect": 1,
+          "both_oracle_correct": 1
+        },
+        "cases": [
+          {
+            "id": "5a77251055429966f1a36ca5",
+            "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+            "gold": "Meadowbank Gold Mine",
+            "category": "oracle_also_lost",
+            "reference_natural_prediction": "Meadowbank Gold Mine",
+            "natural_prediction": "Temagami-Lorrain Mine",
+            "reference_gold_prediction": "Meadowbank Gold Mine",
+            "gold_prediction": "Temagami-Lorrain Mine"
+          },
+          {
+            "id": "5ab53b48554299488d4d9919",
+            "question": "Seoul Train and Making North America are both films in what style of cinema or film making genre?",
+            "gold": "documentary",
+            "category": "oracle_gained",
+            "reference_natural_prediction": "documentary",
+            "natural_prediction": "Drama",
+            "reference_gold_prediction": "The Seoul Train and Making North America are both films in the documentary film style or film making genre.",
+            "gold_prediction": "documentary"
+          },
+          {
+            "id": "5a89a59555429946c8d6e97e",
+            "question": "Do both Juniper and Indigofera belong to the cypress family Cupressaceae?",
+            "gold": "no",
+            "category": "both_oracle_incorrect",
+            "reference_natural_prediction": "no",
+            "natural_prediction": "yes",
+            "reference_gold_prediction": "yes",
+            "gold_prediction": "yes"
+          },
+          {
+            "id": "5a7642a05542992d0ec06072",
+            "question": "Which was halted by a natural disaster, Camlaren Mine or Barton Mine?",
+            "gold": "Barton Mine",
+            "category": "oracle_also_lost",
+            "reference_natural_prediction": "Barton Mine",
+            "natural_prediction": "Camlaren Mine",
+            "reference_gold_prediction": "Barton Mine",
+            "gold_prediction": "Camlaren Mine"
+          },
+          {
+            "id": "5adf9e7e5542992d7e9f93be",
+            "question": "Were Eatza Pizza and Your Pie founded in the same state?",
+            "gold": "no",
+            "category": "both_oracle_correct",
+            "reference_natural_prediction": "no",
+            "natural_prediction": "Arizona",
+            "reference_gold_prediction": "no",
+            "gold_prediction": "no"
+          }
+        ]
+      }
+    },
+    "all_stops": {
+      "answer": 1915
+    },
+    "interpretation": "Gold-reader gains mix supporting evidence availability, distractor removal and prompt length. Same-prompt checkpoint differences do not prove that the reader prompt explains natural-policy regressions. F1 and literal answer matches are secondary diagnostics; original EM is unchanged."
+  },
+  "terminal_review": {
+    "status": "COMPLETE_VERIFIED",
+    "accepted_version": 1,
+    "reviewed_at": "2026-11-05T06:16:37.978229+00:00",
+    "collection_exit_code": 0,
+    "collection_method": "native account-4 selector",
+    "finish_automation_id": "review-hotpot-frozen-reader-comparison",
+    "finish_automation_deleted": true,
+    "new_experiment_launched": false,
+    "optimizer_updates": 0,
+    "reserved_questions_scored": false
+  }
+}

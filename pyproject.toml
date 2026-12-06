@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posttrain"
+version = "0.1.0"
+description = "Hotpot-style multi-hop QA post-training and Stage 0 RAG baseline"
+readme = "PROJECT_PLAN.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "transformers",
+    "datasets",
+    "sentence-transformers",
+    "faiss-cpu",
+    "bm25s",
+    "pyyaml",
+    "numpy",
+    "tqdm",
+    "pytest",
+]
+
+[project.optional-dependencies]
+gpu = ["unsloth"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,113 @@
+{
+  "verified_at": "2026-12-05T10:19:46.481037+00:00",
+  "pool": {
+    "path": "/data/TA_Project/scratch/hotpot-repair/qwen35-rl-data-gates-v1/frozen-training-pool.json",
+    "sha256": "bbe3ed44fbd87eb17bbe886457180b8b796338d41486fb27295e6e2cec87e5cd",
+    "summary": {
+      "questions": 64,
+      "episodes": 256,
+      "strata": {
+        "supported_error_contrast": 3,
+        "all_canonical_correct": 40,
+        "unresolved": 8,
+        "answer_form_only": 12,
+        "no_supported_sample": 1
+      },
+      "supported_error_contrast_groups": 3,
+      "contrast_groups_with_supported_variants": 2,
+      "strict_original_reward_contrast_groups": 1,
+      "strict_contrasts_with_factual_wrong_answer": 0
+    },
+    "training_ready": false
+  },
+  "shared_regressions": {
+    "path": "/data/TA_Project/scratch/hotpot-repair/qwen35-rl-data-gates-v1/shared-regression-review.json",
+    "sha256": "d1348ec643e56b97430e845824e2d7c878461bf64b4f9509564bfc8407ba86ba",
+    "summary": {
+      "search_budget": 7,
+      "supported_variant": 3,
+      "ambiguous_source_relation": 1,
+      "answer_selection": 2,
+      "mixed_variant_and_search_budget": 1
+    },
+    "new_inference": 0,
+    "development_cases_used_for_training": 0
+  },
+  "memory_run": {
+    "submission": {
+      "state": "submitted",
+      "account": 1,
+      "owner": "ekanshkhullar",
+      "kernel": "ekanshkhullar/ta-hotpot-qwen35-rl-memory",
+      "requested_kernel": "ekanshkhullar/ta-hotpot-qwen35-rl-memory",
+      "source_hash": "5da80dd51caa7ff45808e42cd20ca04a1af48f9444844bd3f825e74c26689b38",
+      "timeout": 3600,
+      "quota": [
+        {
+          "resource": "GPU",
+          "used": "0.20h",
+          "remaining": "29.80h",
+          "total": "30.00h",
+          "refreshAt": "2026-12-12T00:00:00"
+        },
+        {
+          "resource": "TPU",
+          "used": "0.00h",
+          "remaining": "20.00h",
+          "total": "20.00h",
+          "refreshAt": "2026-12-12T00:00:00"
+        }
+      ],
+      "started_at": "2026-12-05T10:14:40.023432+00:00",
+      "version": 1,
+      "cli_output": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\nKernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/ekanshkhullar/ta-hotpot-qwen35-rl-memory\n",
+      "submitted_at": "2026-12-05T10:14:44.394049+00:00"
+    },
+    "accepted_source": {
+      "source_exact": true,
+      "private": true,
+      "dataset_exact": true,
+      "version": 1,
+      "script_sha256": "366e6c2d2b179ce3d3801cbae3f302f38ba92914d5423b9b6f85522a97eb09fc"
+    },
+    "status": {
+      "status": {
+        "exit": 0,
+        "output": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\nekanshkhullar/ta-hotpot-qwen35-rl-memory has status \"KernelWorkerStatus.QUEUED\"\nKaggle account 1: ekanshkhullar\n"
+      },
+      "logs": {
+        "exit": 0,
+        "output": "Kaggle account 1: ekanshkhullar\n"
+      },
+      "progress": [],
+      "checked_at": "2026-12-05T10:19:29.346847+00:00"
+    },
+    "results_verified": false
+  },
+  "reranking_pilot": {
+    "kernel": "khullarekansh/ta-hotpot-qwen35-rerank-citations",
+    "version": 2,
+    "status": {
+      "status": {
+        "exit": 0,
+        "output": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\nkhullarekansh/ta-hotpot-qwen35-rerank-citations has status \"KernelWorkerStatus.QUEUED\"\nKaggle account 2: khullarekansh\n"
+      },
+      "logs": {
+        "exit": 0,
+        "output": "Kaggle account 2: khullarekansh\n"
+      },
+      "progress": [],
+      "checked_at": "2026-12-05T10:19:30.202538+00:00"
+    },
+    "results_verified": false
+  },
+  "tests": {
+    "project_and_new_checks": "199 passed",
+    "memory_hybrid_and_density": "6 passed",
+    "source_provenance_selftest": "40 exact files and source-tamper rejection"
+  },
+  "baseline_retained": "ordinary-SFT128",
+  "full_rl_campaign_started": false,
+  "continuation_recipe_expanded": false,
+  "limits": "Pool strata are reviewed diagnostics, not semantic reward values. Three contrast groups include two with valid variants; only one alias-free mixed-EM group remains and its negative is an abstention. Pending GPU runs establish no memory or accuracy result."
+}

@@ -1,0 +1,820 @@
+{
+  "source_hash": "dc36457cde974477632786297f3c177c50c44d6ba2d34651ed919f88295909ac",
+  "input_sha256": "974e1bc037cfa784c08295dae532a80396468f0f2fe7e5d39eb7924b8ffc1807",
+  "premise": "More lexical coverage preserves answer-bearing evidence and improves answer selection.",
+  "method": "Offline reconstruction of audited trajectories; no new model inference or scoring changes.",
+  "raw_file_sha256": {
+    "data.json": "bef6a0bd817aff9df6c24e5c4530f2a71b9207c3caf73d67eca004f5b7834cb4",
+    "packing_plan.json": "18f3d3f0f809e5ef6d44c4c1810cbdecf070f024b727715d9909d6f44d2ac1a8",
+    "prefix.json": "8871d5d39009fec86c3f0d936e742bf62fe8ec0dc50067f120b8d458c6c00f1e",
+    "all_documents.json": "7df54ebb1c39bf74a662ffbde31e837052cd5876b5fb4874e4eb8282aef31120",
+    "selection_records.json": "5ce8b15c87fe51979471e9b46e7566123f125720842f891ba3ef117458c0ea7b"
+  },
+  "counts": {
+    "gained": 7,
+    "lost": 6
+  },
+  "annotation_sha256": "e301597ccb5aac8938e2f79024f18e52980d563fdd7ad91cd2ca0dfbd6e99360",
+  "diagnosis_script_sha256": "4e2ffabf75935053796a19541e58dee320833a5f140db53a821b44ab7703d650",
+  "evidence_file": "/data/TA_Project/scratch/hotpot-repair/document-selection-v1/case-evidence.json",
+  "tag_counts": {
+    "new_answer_evidence": 3,
+    "body_prefix_gap": 2,
+    "query_path_changed": 3,
+    "entity_evidence_removed": 1,
+    "direct_answer_relation_retained": 3,
+    "distractor_answer_selection": 3,
+    "search_skipped": 3,
+    "annotated_support_removed": 3,
+    "alternative_relation_retained": 1,
+    "gain_without_more_complete_support": 1,
+    "support_tradeoff": 1,
+    "question_ambiguity": 1,
+    "partial_relation_retained": 1,
+    "answer_form": 2,
+    "answer_type_confusion": 1,
+    "annotation_complete_not_relation_complete": 1,
+    "same_answer_evidence": 2,
+    "partial_support_only": 1,
+    "order_only": 1
+  },
+  "cases": [
+    {
+      "id": "5aba5a4d5542994dbf0198ed",
+      "question": "Both Corydalis and Cedrus are what level of classification in the naming system?",
+      "gold": "genus",
+      "direction": "gained",
+      "initial_titles_removed": [
+        "Amphirhina",
+        "Autonomous prefectures of China"
+      ],
+      "initial_titles_added": [
+        "Cedrus",
+        "Corydalis"
+      ],
+      "annotation_complete_transition": [
+        false,
+        true
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": true,
+      "predictions": {
+        "prefix": "scientific",
+        "all_documents": "genus"
+      },
+      "queries": {
+        "prefix": [],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "gained",
+        "tags": [
+          "new_answer_evidence"
+        ],
+        "observed": "Corydalis and Cedrus replace two irrelevant initial documents. Both visible definitions say genus; scientific becomes genus without search.",
+        "interpretation": "A concrete evidence-acquisition success. It does not show that lexical diversity is generally safe.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Cedrus (common English name cedar) is a genus",
+            "present": true
+          },
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "Title: Corydalis",
+            "present": false
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Corydalis (Greek",
+            "present": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a89b8f1554299669944a581",
+      "question": "Have James Agee and Nelly Sachs both won a Nobel Prize in Literature?",
+      "gold": "no",
+      "direction": "lost",
+      "initial_titles_removed": [
+        "List of Danish Nobel laureates",
+        "Nelly Sachs"
+      ],
+      "initial_titles_added": [
+        "James Agee",
+        "List of Japanese Nobel laureates"
+      ],
+      "annotation_complete_transition": [
+        false,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": false,
+      "predictions": {
+        "prefix": "no",
+        "all_documents": "yes"
+      },
+      "queries": {
+        "prefix": [
+          "James Agee",
+          "Nelly Sachs"
+        ],
+        "all_documents": [
+          "James Rufus Agee"
+        ]
+      },
+      "review": {
+        "direction": "lost",
+        "tags": [
+          "body_prefix_gap",
+          "query_path_changed",
+          "entity_evidence_removed"
+        ],
+        "observed": "James Agee replaces Nelly Sachs initially; the second added passage is a Japanese Nobel list. Agee's text stops at posthumous 19 before Pulitzer Prize. Prefix searches both people and answers no; treatment searches only James Rufus Agee and answers yes. Neither arm receives the annotated award sentences.",
+        "interpretation": "Incomplete award evidence plus a changed query path. This is not proof that the baseline derived the negative answer from the displayed text. The visible prefix never establishes that Agee won a Nobel Prize.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "posthumous 19",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Pulitzer Prize",
+            "present": false
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Title: Nelly Sachs\n",
+            "present": false
+          },
+          {
+            "location": "source",
+            "title": "James Agee",
+            "text": "1958 Pulitzer Prize"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a73d26b5542992d56e7e3a6",
+      "question": "Which 2017 Indian crime action film includes the song Zaalima written by Amitabh Bhattacharya?",
+      "gold": "Raees",
+      "direction": "lost",
+      "initial_titles_removed": [
+        "Janam Janam"
+      ],
+      "initial_titles_added": [
+        "Yeidhavan"
+      ],
+      "annotation_complete_transition": [
+        false,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": true,
+      "predictions": {
+        "prefix": "Raees",
+        "all_documents": "Yeidhavan"
+      },
+      "queries": {
+        "prefix": [],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "lost",
+        "tags": [
+          "direct_answer_relation_retained",
+          "distractor_answer_selection"
+        ],
+        "observed": "The exact Zaalima-to-Raees relation and writer sentence stay unchanged. Yeidhavan is newly inserted, matching 2017 crime action but not the song relation; the answer changes from Raees to Yeidhavan without search.",
+        "interpretation": "The treatment still displays the answer-bearing relation. Generic attribute coverage introduces a competing film. Membership and order change together, so the per-document causal contribution remains untested.",
+        "checks": [
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "song from the Indian film \"Raees\"",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "song from the Indian film \"Raees\"",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Title: Yeidhavan",
+            "present": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a88ff8d5542993b751ca8e6",
+      "question": "What award did a single from the first Foo Fighters album to feature Chris Shiflett win?",
+      "gold": "Grammy Award",
+      "direction": "gained",
+      "initial_titles_removed": [
+        "Foo Fighters discography"
+      ],
+      "initial_titles_added": [
+        "All My Life (Foo Fighters song)"
+      ],
+      "annotation_complete_transition": [
+        false,
+        true
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": false,
+      "predictions": {
+        "prefix": "Billboard 200",
+        "all_documents": "Grammy Award"
+      },
+      "queries": {
+        "prefix": [
+          "Chris Shiflett"
+        ],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "gained",
+        "tags": [
+          "new_answer_evidence",
+          "search_skipped"
+        ],
+        "observed": "All My Life is newly selected and explicitly connects the album One by One to a Grammy Award. Both required links are initially visible. The wrong Billboard 200 answer after an unhelpful Chris Shiflett search becomes Grammy Award with no search.",
+        "interpretation": "Useful evidence acquisition followed by a plausible justified search omission. Fewer searches in aggregate are not necessarily justified.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "The song won a Grammy Award",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "first single from their fourth album, \"One by One\"",
+            "present": true
+          },
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "Grammy Award",
+            "present": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ab56bbe554299494045efbe",
+      "question": "Have Peter Cetera and Jeremy McKinnon both been members of a band?",
+      "gold": "yes",
+      "direction": "lost",
+      "initial_titles_removed": [
+        "Peter Cetera"
+      ],
+      "initial_titles_added": [
+        "Solitude/Solitaire"
+      ],
+      "annotation_complete_transition": [
+        true,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": false,
+      "predictions": {
+        "prefix": "yes",
+        "all_documents": "no"
+      },
+      "queries": {
+        "prefix": [
+          "Chicago (band)"
+        ],
+        "all_documents": [
+          "Jeremy Wade McKinnon"
+        ]
+      },
+      "review": {
+        "direction": "lost",
+        "tags": [
+          "annotated_support_removed",
+          "alternative_relation_retained",
+          "query_path_changed"
+        ],
+        "observed": "The Peter Cetera biography is replaced by Solitude/Solitaire. Literal annotated completeness falls, but the replacement calls him former Chicago bassist and says after leaving the band. Jeremy McKinnon's founding-membership sentence remains. The query shifts from Chicago to Jeremy Wade McKinnon and yes becomes no.",
+        "interpretation": "Loss of the annotated biography does not equal loss of the band-membership relation. Reader integration and changed attention/query choice remain plausible; treating this only as retrieval failure would be misleading.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "former Chicago bassist and vocalist Peter Cetera",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "after leaving the band in 1985",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "founding member and the lead vocalist of A Day to Remember",
+            "present": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ac39af3554299391541380e",
+      "question": "Are Ima Robot and Of Montreal music bands ?",
+      "gold": "yes",
+      "direction": "gained",
+      "initial_titles_removed": [
+        "Ima Robot"
+      ],
+      "initial_titles_added": [
+        "The Planet Smashers"
+      ],
+      "annotation_complete_transition": [
+        true,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": false,
+      "predictions": {
+        "prefix": "no",
+        "all_documents": "yes"
+      },
+      "queries": {
+        "prefix": [
+          "Of Montreal"
+        ],
+        "all_documents": [
+          "Ima Robot"
+        ]
+      },
+      "review": {
+        "direction": "gained",
+        "tags": [
+          "annotated_support_removed",
+          "query_path_changed",
+          "gain_without_more_complete_support"
+        ],
+        "observed": "Prefix sees both band definitions and still answers no. Treatment removes the Ima Robot biography initially, later retrieves it, and never receives Of Montreal's definition; it nevertheless answers yes.",
+        "interpretation": "A correctness gain with less literal complete support. It cannot be credited as improved support retrieval. Changed queries, context and prior model knowledge are confounded.",
+        "checks": [
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "of Montreal is an American experimental pop band",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "of Montreal is an American experimental pop band",
+            "present": false
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Ima Robot is a band",
+            "present": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a72b5dd5542991f9a20c57b",
+      "question": "What major Albanian musical event did Aurela Ga\u00e7e win?",
+      "gold": "K\u00ebnga Magjike",
+      "direction": "gained",
+      "initial_titles_removed": [
+        "Aurela Ga\u00e7e",
+        "Feel the Passion"
+      ],
+      "initial_titles_added": [
+        "1999 Citrix Tennis Championships \u2013 Singles",
+        "K\u00ebnga Magjike"
+      ],
+      "annotation_complete_transition": [
+        false,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": true,
+      "predictions": {
+        "prefix": "Festivali i K\u00ebng\u00ebs",
+        "all_documents": "K\u00ebnga Magjike"
+      },
+      "queries": {
+        "prefix": [],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "gained",
+        "tags": [
+          "support_tradeoff",
+          "question_ambiguity"
+        ],
+        "observed": "The treatment swaps out the Aurela Gace winner biography and inserts the Kenga Magjike definition plus a tennis result. The correct gold event becomes visible but the singer-to-winner link disappears. The baseline biography explicitly says she won both Festivali i Kenges and Kenga Magjike.",
+        "interpretation": "The broad question admits multiple winning-event names in the supplied context. Preserve original EM, but do not equate this label gain with better complete reasoning. The new tennis document was selected for win, an unrelated relation.",
+        "checks": [
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "three-time Festivali i K\u00ebng\u00ebs winner, a three-time K\u00ebnga Magjike winner",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "K\u00ebnga Magjike (\"Magical Song\" in English) is a major musical event in Albania.",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "three-time",
+            "present": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "5adead795542992fa25da801",
+      "question": "Jordan Fished played the role of John Laurens in which Broadway production?",
+      "gold": "Hamilton",
+      "direction": "lost",
+      "initial_titles_removed": [
+        "Nick Cordero"
+      ],
+      "initial_titles_added": [
+        "Matthew Schechter"
+      ],
+      "annotation_complete_transition": [
+        false,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": true,
+      "predictions": {
+        "prefix": "Hamilton",
+        "all_documents": "Waiting for Godot"
+      },
+      "queries": {
+        "prefix": [],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "lost",
+        "tags": [
+          "body_prefix_gap",
+          "partial_relation_retained",
+          "distractor_answer_selection"
+        ],
+        "observed": "Jordan Fisher's own John Laurens/Hamilton sentence lies beyond its 96-token prefix in both arms. The Anthony Ramos passage linking John Laurens to Hamilton remains verbatim. Adding Matthew Schechter introduces Waiting for Godot, which becomes the answer.",
+        "interpretation": "A wrong-entity production distracts answer selection while helpful partial evidence is retained. The retained Ramos relation concerns another actor, so it is not complete proof for the exact question.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "roles of John Laurens and Philip Hamilton",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "revival of Waiting for Godot",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "He assumed the role of John Laurens/Philip Hamilton",
+            "present": false
+          },
+          {
+            "location": "source",
+            "title": "Jordan Fisher",
+            "text": "He assumed the role of John Laurens/Philip Hamilton"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ac1326b55429964131be179",
+      "question": "K. Shivaram Karanth is what type of artist, which combines dance, costum, makeup, and dialogue?",
+      "gold": "Yakshagana",
+      "direction": "lost",
+      "initial_titles_removed": [
+        "Marali Mannige"
+      ],
+      "initial_titles_added": [
+        "Barry Van Dyke"
+      ],
+      "annotation_complete_transition": [
+        true,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": false,
+      "predictions": {
+        "prefix": "Yakshagana",
+        "all_documents": "Yakshagana artist"
+      },
+      "queries": {
+        "prefix": [
+          "Yakshagana"
+        ],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "lost",
+        "tags": [
+          "direct_answer_relation_retained",
+          "answer_form",
+          "search_skipped",
+          "annotated_support_removed"
+        ],
+        "observed": "Karanth's biography still says Yakshagana artist. The treatment answers that whole phrase, skips the baseline's Yakshagana search and never receives the theatre definition. A Barry Van Dyke biography enters for makeup.",
+        "interpretation": "This mixes an exact-answer boundary error with a lost supporting search. Deleting the word artist from this known case is not a valid general parser fix; original EM stays unchanged.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "environmentalist, Yakshagana artist, film maker",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Title: Barry Van Dyke",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "traditional theatre form",
+            "present": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a809c385542996402f6a5a4",
+      "question": "What is a 2011 British action comedy film parodying the James Bond secret agent genre, that features a song by the band Primal Scream?",
+      "gold": "Johnny English Reborn",
+      "direction": "lost",
+      "initial_titles_removed": [
+        "Johnny English"
+      ],
+      "initial_titles_added": [
+        "Can't Go Back (Primal Scream song)"
+      ],
+      "annotation_complete_transition": [
+        false,
+        true
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": true,
+      "predictions": {
+        "prefix": "Johnny English Reborn",
+        "all_documents": "Can't Go Back"
+      },
+      "queries": {
+        "prefix": [],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "lost",
+        "tags": [
+          "direct_answer_relation_retained",
+          "distractor_answer_selection",
+          "answer_type_confusion",
+          "annotation_complete_not_relation_complete"
+        ],
+        "observed": "The full Johnny English Reborn film definition remains rank one. Adding Can't Go Back makes both annotated sentences visible but flips the answer to the song title. The unannotated sentence linking that song to Johnny English Reborn is beyond the song's 96-token prefix.",
+        "interpretation": "The answer has the wrong requested entity type despite an intact film description. Also, annotated completeness here omits a necessary bridge sentence, so it is not a guaranteed reasoning-sufficiency label.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Johnny English Reborn is a 2011 British action comedy film",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "\"Can't Go Back\" is a song by the band Primal Scream.",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "trailers for the 2011 film",
+            "present": false
+          },
+          {
+            "location": "source",
+            "title": "Can't Go Back (Primal Scream song)",
+            "text": "trailers for the 2011 film \"Johnny English Reborn\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a84306c5542996488c2e502",
+      "question": "Doloroso, Mississippi rests on the US highway that runs for how many miles?",
+      "gold": "1400 mi",
+      "direction": "gained",
+      "initial_titles_removed": [
+        "U.S. Route 12 in Michigan"
+      ],
+      "initial_titles_added": [
+        "U.S. Virgin Islands Highway 40"
+      ],
+      "annotation_complete_transition": [
+        true,
+        true
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": true,
+      "predictions": {
+        "prefix": "1400",
+        "all_documents": "1400 mi"
+      },
+      "queries": {
+        "prefix": [],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "gained",
+        "tags": [
+          "answer_form",
+          "same_answer_evidence"
+        ],
+        "observed": "Both initial prompts retain identical Doloroso and U.S. Route 61 passages including runs 1400 mi. An irrelevant third highway changes. Neither arm searches; only the unit changes the output from 1400 to 1400 mi.",
+        "interpretation": "An original-EM gain from answer form, not new evidence or numerical knowledge. It demonstrates context sensitivity of the chosen answer span.",
+        "checks": [
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "highway that runs 1400 mi",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "highway that runs 1400 mi",
+            "present": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a7148ac5542994082a3e762",
+      "question": "What music magazine ran from 1942 to 2008 and had a compilation album \"The Wild Bunch\" in 1984?",
+      "gold": "Hit Parader",
+      "direction": "gained",
+      "initial_titles_removed": [
+        "Wild Bunch (company)"
+      ],
+      "initial_titles_added": [
+        "Hit Parader"
+      ],
+      "annotation_complete_transition": [
+        false,
+        false
+      ],
+      "initial_membership_same": false,
+      "identical_initial_document_bodies": false,
+      "search_observations_identical": false,
+      "predictions": {
+        "prefix": "Billboard",
+        "all_documents": "Hit Parader"
+      },
+      "queries": {
+        "prefix": [
+          "Billboard"
+        ],
+        "all_documents": []
+      },
+      "review": {
+        "direction": "gained",
+        "tags": [
+          "new_answer_evidence",
+          "search_skipped",
+          "partial_support_only"
+        ],
+        "observed": "Hit Parader is newly included and explicitly matches music magazine and 1942-2008. Treatment answers it immediately. The baseline lacks it and searches Billboard. Neither arm receives the compilation-album link from Antix.",
+        "interpretation": "Useful acquisition of the decisive identifying definition, with incomplete annotated bridge coverage. Full support completion would undercount this practical success.",
+        "checks": [
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Hit Parader was an American music magazine that operated between 1942 and 2008.",
+            "present": true
+          },
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "Title: Hit Parader",
+            "present": false
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Daze Gone By",
+            "present": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ac14ee95542991316484aea",
+      "question": "Are both the A\u015fiyan Museum and Sultan Ahmed Mosque located in Istanbul?",
+      "gold": "yes",
+      "direction": "gained",
+      "initial_titles_removed": [],
+      "initial_titles_added": [],
+      "annotation_complete_transition": [
+        true,
+        true
+      ],
+      "initial_membership_same": true,
+      "identical_initial_document_bodies": true,
+      "search_observations_identical": true,
+      "predictions": {
+        "prefix": "no",
+        "all_documents": "yes"
+      },
+      "queries": {
+        "prefix": [
+          "A\u015fiyan Museum"
+        ],
+        "all_documents": [
+          "A\u015fiyan Museum"
+        ]
+      },
+      "review": {
+        "direction": "gained",
+        "tags": [
+          "order_only",
+          "same_answer_evidence"
+        ],
+        "observed": "Initial documents and body text are identical as a set; only Asiyan and Sabanci exchange positions. The Asiyan Museum query and every returned observation token remain identical. With both location facts visible, no becomes yes.",
+        "interpretation": "This observed pair isolates an initial document-order change from document acquisition. It is one order-sensitive example, not evidence that a globally preferred order or a retention rule will repair other questions.",
+        "checks": [
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "historic mosque located in Istanbul, Turkey",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "historic mosque located in Istanbul, Turkey",
+            "present": true
+          },
+          {
+            "arm": "prefix",
+            "location": "observed",
+            "text": "Be\u015fikta\u015f district in Istanbul",
+            "present": true
+          },
+          {
+            "arm": "all_documents",
+            "location": "observed",
+            "text": "Be\u015fikta\u015f district in Istanbul",
+            "present": true
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": "Post-hoc descriptive case review. Tags overlap and do not identify independent causal effects. No new inference, training, prompt changes or EM changes. Cases must not become development-label training examples."
+}

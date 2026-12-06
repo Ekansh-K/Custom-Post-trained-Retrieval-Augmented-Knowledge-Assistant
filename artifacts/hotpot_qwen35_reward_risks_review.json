@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "questions": 64,
+    "episodes": 256,
+    "original_em_correct": 191,
+    "mismatch_episodes": 65,
+    "mismatch_questions": 24,
+    "mismatch_categories": {
+      "supported_variant": 39,
+      "clearly_wrong": 8,
+      "unsupported_or_ambiguous": 15,
+      "no_answer": 3
+    },
+    "partial_credit_mismatches": 35,
+    "partial_credit_categories": {
+      "supported_variant": 31,
+      "unsupported_or_ambiguous": 4
+    },
+    "positive_f1_advantage_mismatches": 10,
+    "positive_f1_advantage_categories": {
+      "supported_variant": 10
+    },
+    "supported_variants_with_zero_em_and_f1": 8,
+    "mixed_em_groups": 16,
+    "mixed_em_but_all_four_supported": 9,
+    "mixed_em_with_clear_supported_wrong_variation": 2,
+    "mixed_em_with_unresolved_case": 5,
+    "optimizer_updates": 0,
+    "development_questions_scored": 0
+  },
+  "provenance": {
+    "source_hash": "b51db5378e5ff082174f4031bfea7719bf75df408bc9737c2f124a202da1cb94",
+    "input_sha256": "6c52a2164b1d0ff1fa05807c757114ed891262578ef47190aa7befb90d637c9e",
+    "source_files_exact": 31,
+    "local_source_differences": [
+      "src/posttrain/rl/sft_comparison.py",
+      "src/posttrain/rl/stopping.py"
+    ],
+    "kernel": "khullarekansh/ta-hotpot-qwen35-sft-census-stopping",
+    "account": 2,
+    "version": 1
+  },
+  "parent_review_sha256": "ea53569673416d6fdda9c90f347f213911d7b13f2137364530d08bb138a54f6a",
+  "review_hash": "979c94b5a3c98bc224a9737a3348deffe5f9e7df060b5362c67e7418eab4d219",
+  "case_record_hash": "5eff325d99ba98f0dfa12216d056da0c4957a78012330872af865419eecf6ea4",
+  "review_path": "/data/TA_Project/scratch/hotpot-repair/qwen35-reward-audit-v1/reward-risk-review.json",
+  "limits": "One selected in-sample training census. Case judgments use the public question and frozen source support, with unresolved specificity or wording retained. They are qualitative reward-risk annotations, not semantic rescoring, an automatic reward model, deployment accuracy or proof that evidence was used.",
+  "unchanged_metrics": true,
+  "training_decisions_changed": false,
+  "independent_numeric_check": {
+    "raw_episode_hashes_exact": 65,
+    "original_rewards_unchanged": true,
+    "advantages_recomputed_without_rl_helper": true
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "verified_at": "2026-12-06T00:46:20.881846+00:00",
+  "dev_split_hash": "3a07a3ac089152eabba885ad2d477c8a56d6d9ecf6e51480bf69001aba4d6029",
+  "dev_n": 256,
+  "baselines": {
+    "v0_em": 161,
+    "b1_em": 194,
+    "a3_em": 197,
+    "g2_em": 204
+  },
+  "runs": {
+    "s1_256": {
+      "tag": "stage1_rft_sft_256_search2x",
+      "account": 4,
+      "kernel_slug": "akshitad23/ta-hotpot-qwen35-think-rft-sft",
+      "unique_train_questions": 224,
+      "scheduled_steps": 256,
+      "searched_train_examples": 146,
+      "config": {
+        "lora_r": 8,
+        "lr": 1e-05,
+        "epochs": null,
+        "seed": 42,
+        "search_repeat": 2,
+        "max_steps": 256
+      },
+      "train": {
+        "updates": 256,
+        "overflow_retries": 2,
+        "final_scale": 8.0,
+        "train_seconds": 1554.51,
+        "mean_loss_first16": 0.207,
+        "mean_loss_last16": 0.1295,
+        "before_hash": "470e9bc41051e61d8ac704d2d9027842bf98ad3923d4ec54d0de6bc2508c6fd4",
+        "after_hash": "e219700f93635ccd4df39650e669a692e64017c9b84d291b4acd58be8b8b8587",
+        "adapter_sha256": "869d454e87a09dd6530b71fc3ab1047b135ddf630cb40eee7ad691c32191a9dc",
+        "adapter_bytes": 86623432
+      },
+      "dev_eval": {
+        "n": 256,
+        "correct": 195,
+        "em": 0.76171875,
+        "mean_f1": 0.8371806795634921,
+        "searched_questions": 93,
+        "search_calls": 105,
+        "second_search_questions": 12,
+        "stop_reasons": {
+          "answer": 256
+        },
+        "action_tokens": 14558,
+        "context_tokens": 230855,
+        "mean_action_tokens": 56.8671875,
+        "reasoning_episodes": 256,
+        "gold_both_titles_init": 206,
+        "gold_both_titles_final": 241,
+        "coverage_eligible": 256,
+        "support_visible_init": 206,
+        "support_visible_final": 240,
+        "eval_seconds": 2523.0
+      },
+      "distractor_control": null,
+      "error_breakdown": {
+        "total_errors": 61,
+        "high_f1_ge_0_5": 26,
+        "mid_f1_0_to_0_5": 4,
+        "zero_f1": 31,
+        "abstention_like": 9
+      }
+    },
+    "s1_427": {
+      "tag": "stage1_rft_sft_427_r8_1ep",
+      "account": 3,
+      "kernel_slug": "ekanshgit/ta-hotpot-qwen35-think-rft-sft-r16",
+      "unique_train_questions": 427,
+      "scheduled_steps": 427,
+      "searched_train_examples": 167,
+      "config": {
+        "lora_r": 8,
+        "lr": 1e-05,
+        "epochs": null,
+        "seed": 43,
+        "search_repeat": 1,
+        "max_steps": 427
+      },
+      "train": {
+        "updates": 427,
+        "overflow_retries": 0,
+        "final_scale": 32.0,
+        "train_seconds": 2448.74,
+        "mean_loss_first16": 0.1701,
+        "mean_loss_last16": 0.092,
+        "before_hash": "99b1d6381b6f2a2830368851373d3cb41c9fe9c64970ba1d50e7fdf5ad395e93",
+        "after_hash": "f3e821276c37a1e1a2c996cd9e6f84c2f5fff791472b95dfdf915bcc56a41ac9",
+        "adapter_sha256": "b33bc0eb8cf8fb7630f4b757b080b32b1284f5fb9d85b9e0135ff95e0dfb0f72",
+        "adapter_bytes": 86623432
+      },
+      "dev_eval": {
+        "n": 256,
+        "correct": 201,
+        "em": 0.78515625,
+        "mean_f1": 0.8622819527116402,
+        "searched_questions": 79,
+        "search_calls": 90,
+        "second_search_questions": 11,
+        "stop_reasons": {
+          "answer": 254,
+          "answer_after_limit": 2
+        },
+        "action_tokens": 14139,
+        "context_tokens": 225508,
+        "mean_action_tokens": 55.23046875,
+        "reasoning_episodes": 256,
+        "gold_both_titles_init": 206,
+        "gold_both_titles_final": 239,
+        "coverage_eligible": 256,
+        "support_visible_init": 206,
+        "support_visible_final": 238,
+        "eval_seconds": 2430.2
+      },
+      "distractor_control": null,
+      "error_breakdown": {
+        "total_errors": 55,
+        "high_f1_ge_0_5": 26,
+        "mid_f1_0_to_0_5": 4,
+        "zero_f1": 25,
+        "abstention_like": 6
+      }
+    },
+    "s1_r16_1ep": {
+      "tag": "stage1_rft_sft_427_r16_1ep",
+      "account": 2,
+      "kernel_slug": "khullarekansh/ta-hotpot-qwen35-think-rft-sft-r16-1ep",
+      "unique_train_questions": 427,
+      "scheduled_steps": 427,
+      "searched_train_examples": 167,
+      "config": {
+        "lora_r": 16,
+        "lr": 2e-05,
+        "epochs": 1,
+        "seed": 44,
+        "search_repeat": 1,
+        "max_steps": null
+      },
+      "train": {
+        "updates": 427,
+        "overflow_retries": 1,
+        "final_scale": 16.0,
+        "train_seconds": 2418.8,
+        "mean_loss_first16": 0.1739,
+        "mean_loss_last16": 0.1082,
+        "before_hash": "5f3e5f04f5e206d1c0aaec3d525150a3b381b0483fa6eef0a8d06643d9e4ef20",
+        "after_hash": "22a0180af25a2473cba56c1f264ae82975a1b0f80bf8fbec8fc09e82dc32e8a0",
+        "adapter_sha256": "b9a5dea12209c1e34138e89f647bd1016da9e8d01406a26385f795bd7df1f4fe",
+        "adapter_bytes": 173181072
+      },
+      "dev_eval": {
+        "n": 256,
+        "correct": 198,
+        "em": 0.7734375,
+        "mean_f1": 0.8567324887740184,
+        "searched_questions": 90,
+        "search_calls": 98,
+        "second_search_questions": 8,
+        "stop_reasons": {
+          "answer": 254,
+          "answer_after_limit": 2
+        },
+        "action_tokens": 14391,
+        "context_tokens": 227976,
+        "mean_action_tokens": 56.21484375,
+        "reasoning_episodes": 256,
+        "gold_both_titles_init": 206,
+        "gold_both_titles_final": 243,
+        "coverage_eligible": 256,
+        "support_visible_init": 206,
+        "support_visible_final": 242,
+        "evidence_control_n": 64,
+        "evidence_control_searched_n": 22,
+        "eval_seconds": 2835.1
+      },
+      "distractor_control": {
+        "n": 64,
+        "searched_n": 22,
+        "all_delta_pp": 10.94,
+        "all_ci95_pp": [
+          4.69,
+          20.31
+        ],
+        "all_gained": 7,
+        "all_lost": 0,
+        "searched_delta_pp": 31.82,
+        "searched_ci95_pp": [
+          13.64,
+          54.55
+        ]
+      },
+      "error_breakdown": {
+        "total_errors": 58,
+        "high_f1_ge_0_5": 29,
+        "mid_f1_0_to_0_5": 4,
+        "zero_f1": 25,
+        "abstention_like": 4
+      }
+    },
+    "s1_r16_2ep": {
+      "tag": "stage1_rft_sft_854_r16_2ep",
+      "account": 4,
+      "kernel_slug": "akshitad23/ta-hotpot-qwen35-think-rft-sft-r16-2ep",
+      "unique_train_questions": 427,
+      "scheduled_steps": 854,
+      "searched_train_examples": 334,
+      "config": {
+        "lora_r": 16,
+        "lr": 1.5e-05,
+        "epochs": 2,
+        "seed": 45,
+        "search_repeat": 1,
+        "max_steps": null
+      },
+      "train": {
+        "updates": 854,
+        "overflow_retries": 1,
+        "final_scale": 16.0,
+        "train_seconds": 5000.33,
+        "mean_loss_first16": 0.1845,
+        "mean_loss_last16": 0.0908,
+        "before_hash": "ee04ef3c1a99e496bb7499ae84c9bbb1178b4d7b2ac63d0a11a96b8dda5d3d5b",
+        "after_hash": "83e8a09b28cd6f21fe43c9f338ad51c364474466663e70c8ddd4154af2ce28d7",
+        "adapter_sha256": "0f41b5fcca539e3c597a40e869aa14a9bfa972da9365c947cc58ee8cbf0877da",
+        "adapter_bytes": 173181072
+      },
+      "dev_eval": {
+        "n": 256,
+        "correct": 199,
+        "em": 0.77734375,
+        "mean_f1": 0.8554461882689679,
+        "searched_questions": 84,
+        "search_calls": 98,
+        "second_search_questions": 14,
+        "stop_reasons": {
+          "answer": 253,
+          "answer_after_limit": 2,
+          "completion_limit": 1
+        },
+        "action_tokens": 14909,
+        "context_tokens": 228094,
+        "mean_action_tokens": 58.23828125,
+        "reasoning_episodes": 256,
+        "gold_both_titles_init": 206,
+        "gold_both_titles_final": 242,
+        "coverage_eligible": 256,
+        "support_visible_init": 206,
+        "support_visible_final": 241,
+        "evidence_control_n": 64,
+        "evidence_control_searched_n": 23,
+        "eval_seconds": 3218.2
+      },
+      "distractor_control": {
+        "n": 64,
+        "searched_n": 23,
+        "all_delta_pp": 7.81,
+        "all_ci95_pp": [
+          0.0,
+          15.62
+        ],
+        "all_gained": 6,
+        "all_lost": 1,
+        "searched_delta_pp": 21.74,
+        "searched_ci95_pp": [
+          0.0,
+          43.48
+        ]
+      },
+      "error_breakdown": {
+        "total_errors": 57,
+        "high_f1_ge_0_5": 26,
+        "mid_f1_0_to_0_5": 6,
+        "zero_f1": 25,
+        "abstention_like": 6
+      }
+    }
+  },
+  "paired_comparisons": {
+    "s1_256_vs_v0": {
+      "delta_em_pp": 13.28,
+      "ci95_pp": [
+        7.42,
+        19.14
+      ],
+      "gained": 48,
+      "lost": 14,
+      "delta_f1": 0.1303
+    },
+    "s1_256_vs_b1": {
+      "delta_em_pp": 0.39,
+      "ci95_pp": [
+        -2.34,
+        3.12
+      ],
+      "gained": 7,
+      "lost": 6,
+      "delta_f1": 0.0015
+    },
+    "s1_256_vs_a3": {
+      "delta_em_pp": -0.78,
+      "ci95_pp": [
+        -5.47,
+        3.52
+      ],
+      "gained": 16,
+      "lost": 18,
+      "delta_f1": -0.0111
+    },
+    "s1_256_vs_g2": {
+      "delta_em_pp": -3.52,
+      "ci95_pp": [
+        -7.42,
+        0.0
+      ],
+      "gained": 8,
+      "lost": 17,
+      "delta_f1": -0.0375
+    },
+    "s1_427_vs_s1_256": {
+      "delta_em_pp": 2.34,
+      "ci95_pp": [
+        0.39,
+        4.69
+      ],
+      "gained": 7,
+      "lost": 1,
+      "delta_f1": 0.0251
+    },
+    "s1_427_vs_v0": {
+      "delta_em_pp": 15.62,
+      "ci95_pp": [
+        9.77,
+        21.48
+      ],
+      "gained": 51,
+      "lost": 11,
+      "delta_f1": 0.1554
+    },
+    "s1_427_vs_b1": {
+      "delta_em_pp": 2.73,
+      "ci95_pp": [
+        0.0,
+        5.47
+      ],
+      "gained": 10,
+      "lost": 3,
+      "delta_f1": 0.0266
+    },
+    "s1_427_vs_a3": {
+      "delta_em_pp": 1.56,
+      "ci95_pp": [
+        -2.73,
+        5.86
+      ],
+      "gained": 17,
+      "lost": 13,
+      "delta_f1": 0.014
+    },
+    "s1_427_vs_g2": {
+      "delta_em_pp": -1.17,
+      "ci95_pp": [
+        -4.69,
+        2.34
+      ],
+      "gained": 9,
+      "lost": 12,
+      "delta_f1": -0.0124
+    },
+    "s1_r16_1ep_vs_v0": {
+      "delta_em_pp": 14.45,
+      "ci95_pp": [
+        8.98,
+        19.92
+      ],
+      "gained": 47,
+      "lost": 10,
+      "delta_f1": 0.1499
+    },
+    "s1_r16_1ep_vs_b1": {
+      "delta_em_pp": 1.56,
+      "ci95_pp": [
+        -1.56,
+        5.08
+      ],
+      "gained": 11,
+      "lost": 7,
+      "delta_f1": 0.021
+    },
+    "s1_r16_1ep_vs_a3": {
+      "delta_em_pp": 0.39,
+      "ci95_pp": [
+        -3.91,
+        4.69
+      ],
+      "gained": 17,
+      "lost": 16,
+      "delta_f1": 0.0084
+    },
+    "s1_r16_1ep_vs_g2": {
+      "delta_em_pp": -2.34,
+      "ci95_pp": [
+        -5.86,
+        1.17
+      ],
+      "gained": 8,
+      "lost": 14,
+      "delta_f1": -0.018
+    },
+    "s1_427_vs_s1_r16_1ep": {
+      "delta_em_pp": 1.17,
+      "ci95_pp": [
+        -1.56,
+        3.91
+      ],
+      "gained": 7,
+      "lost": 4,
+      "delta_f1": 0.0055
+    },
+    "s1_r16_2ep_vs_v0": {
+      "delta_em_pp": 14.84,
+      "ci95_pp": [
+        8.59,
+        20.7
+      ],
+      "gained": 50,
+      "lost": 12,
+      "delta_f1": 0.1486
+    },
+    "s1_r16_2ep_vs_b1": {
+      "delta_em_pp": 1.95,
+      "ci95_pp": [
+        -1.17,
+        5.08
+      ],
+      "gained": 11,
+      "lost": 6,
+      "delta_f1": 0.0197
+    },
+    "s1_r16_2ep_vs_a3": {
+      "delta_em_pp": 0.78,
+      "ci95_pp": [
+        -3.52,
+        5.08
+      ],
+      "gained": 18,
+      "lost": 16,
+      "delta_f1": 0.0071
+    },
+    "s1_r16_2ep_vs_g2": {
+      "delta_em_pp": -1.95,
+      "ci95_pp": [
+        -5.47,
+        1.56
+      ],
+      "gained": 9,
+      "lost": 14,
+      "delta_f1": -0.0192
+    },
+    "s1_427_vs_s1_r16_2ep": {
+      "delta_em_pp": 0.78,
+      "ci95_pp": [
+        -1.95,
+        3.52
+      ],
+      "gained": 7,
+      "lost": 5,
+      "delta_f1": 0.0068
+    }
+  },
+  "oracle_unions": {
+    "winner_or_a3": 214,
+    "winner_or_g2": 213,
+    "all_stage1_union": 206
+  },
+  "winner": "s1_427"
+}

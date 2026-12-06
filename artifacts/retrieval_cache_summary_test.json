@@ -1,0 +1,148 @@
+{
+  "k": 100,
+  "eval_examples": "data/eval/test_examples.jsonl",
+  "retrievers": [
+    "bm25",
+    "dense",
+    "hybrid"
+  ],
+  "n": 500,
+  "metrics": {
+    "bm25": {
+      "k10": {
+        "k": 10,
+        "n": 500,
+        "recall": 0.612,
+        "hit": 0.886,
+        "ndcg": 0.5748207714341342,
+        "both_gold_rate": 0.338,
+        "slices": {
+          "all": 169,
+          "partial": 274,
+          "zero": 57,
+          "empty": 0
+        }
+      },
+      "k5": {
+        "k": 5,
+        "n": 500,
+        "recall": 0.548,
+        "hit": 0.822,
+        "ndcg": 0.5495300705477265,
+        "both_gold_rate": 0.274,
+        "slices": {
+          "all": 137,
+          "partial": 274,
+          "zero": 89,
+          "empty": 0
+        }
+      },
+      "k100": {
+        "k": 100,
+        "n": 500,
+        "recall": 0.765,
+        "hit": 0.98,
+        "ndcg": 0.6141139711563621,
+        "both_gold_rate": 0.55,
+        "slices": {
+          "all": 275,
+          "partial": 215,
+          "zero": 10,
+          "empty": 0
+        }
+      },
+      "sec": 29.76999282836914
+    },
+    "dense": {
+      "k10": {
+        "k": 10,
+        "n": 500,
+        "recall": 0.66,
+        "hit": 0.9,
+        "ndcg": 0.638906308050338,
+        "both_gold_rate": 0.42,
+        "slices": {
+          "all": 210,
+          "partial": 240,
+          "zero": 50,
+          "empty": 0
+        }
+      },
+      "k5": {
+        "k": 5,
+        "n": 500,
+        "recall": 0.614,
+        "hit": 0.864,
+        "ndcg": 0.6205013978188767,
+        "both_gold_rate": 0.364,
+        "slices": {
+          "all": 182,
+          "partial": 250,
+          "zero": 68,
+          "empty": 0
+        }
+      },
+      "k100": {
+        "k": 100,
+        "n": 500,
+        "recall": 0.778,
+        "hit": 0.954,
+        "ndcg": 0.6689038293618773,
+        "both_gold_rate": 0.602,
+        "slices": {
+          "all": 301,
+          "partial": 176,
+          "zero": 23,
+          "empty": 0
+        }
+      },
+      "sec": 163.00102400779724
+    },
+    "hybrid": {
+      "k10": {
+        "k": 10,
+        "n": 500,
+        "recall": 0.71,
+        "hit": 0.934,
+        "ndcg": 0.672989211472358,
+        "both_gold_rate": 0.486,
+        "slices": {
+          "all": 243,
+          "partial": 224,
+          "zero": 33,
+          "empty": 0
+        }
+      },
+      "k5": {
+        "k": 5,
+        "n": 500,
+        "recall": 0.648,
+        "hit": 0.916,
+        "ndcg": 0.6483240303555837,
+        "both_gold_rate": 0.38,
+        "slices": {
+          "all": 190,
+          "partial": 268,
+          "zero": 42,
+          "empty": 0
+        }
+      },
+      "k100": {
+        "k": 100,
+        "n": 500,
+        "recall": 0.832,
+        "hit": 0.988,
+        "ndcg": 0.7054090447105001,
+        "both_gold_rate": 0.676,
+        "slices": {
+          "all": 338,
+          "partial": 156,
+          "zero": 6,
+          "empty": 0
+        }
+      },
+      "sec": 193.1556088924408
+    }
+  },
+  "sec": 385.9268789291382
+}

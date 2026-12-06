@@ -1,0 +1,11 @@
+s4_adapter: artifacts/s4_grpo
+output_dir: artifacts/s5_search
+max_rows_hard: 2000
+max_rows_easy: 1000
+num_generations: 2
+max_extra_hops: 2
+max_new_tokens: 64
+lr: 5.0e-6
+max_steps: 150
+max_seq_len: 2048
+k: 10
