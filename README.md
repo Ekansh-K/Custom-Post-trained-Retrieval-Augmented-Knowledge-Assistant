@@ -1,8 +1,5 @@
 # Custom Post-Trained Retrieval-Augmented Knowledge Assistant
 
-**Course:** 23AID472 Text Analytics — Amrita Vishwa Vidyapeetham (Team 4)  
-**Team:** Akshita Dindukurthi (`BL.AI.U4AID24004`), C. Harshith Reddy (`BL.AI.U4AID24015`), Ekansh Khullar (`BL.AI.U4AID24075`)  
-**Faculty Guide:** Prof. Priyanka Vivek
 
 End-to-end LLM post-training and systems optimization pipeline for `Qwen/Qwen3.5-9B` operating as an open-book multi-hop retrieval-augmented knowledge assistant on HotpotQA.
 
@@ -24,17 +21,6 @@ Evaluated strictly once on 500 unseen HotpotQA validation questions (400 bridge,
 | `stage2_drgrpo_step_060` (Unified RL) | **58.60% (293/500)** | **0.7295** | **+106.3% (2.06x)** | 55.50% | 71.00% | 89.2% | **175** | **0** | 15 |
 | `g2_gated_v2` (Adapter-Gated) | **60.80% (304/500)** | **0.7566** | **+114.1% (2.14x)** | **57.75%** | **73.00%** | **90.6%** | 225 | **0** | **6** |
 
-## Repository Layout
-
-- `reports/IEEE_Report_Text_Analytics.pdf` — IEEE conference-style project report (plus `.tex` source and `reports/figures/`).
-- `reports/Presentation_Text_Analytics.pptx` — 25-slide project presentation (plus `.pdf` preview).
-- `src/posttrain/` — Core retrieval, multi-hop environment, LoRA SFT/RFT, Dr. GRPO RL trainer, and dynamic adapter-gating runners.
-- `scripts/` — Training, evaluation, Kaggle launcher, and Colab A100 BF16 RL scripts (`run_stage2_colab_drgrpo.py`, `colab_qwen35_9b_multiturn_drgrpo.ipynb`, `launch_think_rft_sft.py`, `launch_final_500_test.py`).
-- `configs/` — Experiment and pipeline configuration files.
-- `tests/` — Unit test suite (`204 passed, 1 skipped`).
-- `artifacts/` — Verified JSON evaluation and audit summaries.
-- `data/eval/` — SHA-256 locked evaluation split IDs and metadata (see `data/README.md` for corpus rebuilding).
-- `docs/hotpot-repair.md` — Detailed experiment log and verification trail.
 
 ## Running Tests
 
