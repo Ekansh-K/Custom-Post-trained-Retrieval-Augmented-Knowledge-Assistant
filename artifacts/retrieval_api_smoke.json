@@ -1,0 +1,107 @@
+{
+  "checked_at_utc": "2026-12-11T08:35:31.085676+00:00",
+  "base_url": "http://127.0.0.1:8000",
+  "corpus": {
+    "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+    "pipeline_fingerprint": "698a4ac010349f12e2d01fe6e269853cba44c760ab3a5327a88c93a52827a458",
+    "baseline_kind": "reconstructed_public_train_v1",
+    "document_count": 20855,
+    "embedding": {
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "reranker": {
+      "model_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "retrieval": {
+      "bm25_candidates": 60,
+      "dense_candidates": 60,
+      "rrf_constant": 60,
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "reranker_max_length": 512
+    },
+    "answer_generation": false
+  },
+  "ready": {
+    "status": "ready",
+    "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c"
+  },
+  "source_lookups_verified": 4,
+  "initial_search": {
+    "request_id": "f5ba40d1-4f76-4b3e-84e3-cd77ae29ce13",
+    "query": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "search_type": "initial",
+    "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+    "pipeline_fingerprint": "698a4ac010349f12e2d01fe6e269853cba44c760ab3a5327a88c93a52827a458",
+    "elapsed_ms": 2457.51580002252,
+    "passages": [
+      {
+        "source_id": "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "title": "The Oberoi Group",
+        "text": "The Oberoi Group is a hotel company with its head office in Delhi.  Founded in 1934, the company owns and/or operates 30+ luxury hotels and two river cruise ships in six countries, primarily under its Oberoi Hotels & Resorts and Trident Hotels brands.",
+        "source_url": "/v1/sources/0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "rank": 1
+      },
+      {
+        "source_id": "d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "title": "Oberoi family",
+        "text": "The Oberoi family is an Indian family that is famous for its involvement in hotels, namely through The Oberoi Group.",
+        "source_url": "/v1/sources/d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "rank": 2
+      },
+      {
+        "source_id": "7cbad56c-031d-5a71-b861-712f9295554b",
+        "title": "The Venetian Las Vegas",
+        "text": "The Venetian Resort Hotel Casino is a five-diamond luxury hotel and casino resort located on the Las Vegas Strip in Paradise, Nevada, United States, on the site of the old Sands Hotel.  Designed by KlingStubbins, the hotel tower contains 36 stories and rises 475 ft .  The Venetian is owned and operated by Las Vegas Sands.  The Venetian also serves as the seat of the corporate headquarters for its parent company.",
+        "source_url": "/v1/sources/7cbad56c-031d-5a71-b861-712f9295554b",
+        "rank": 3
+      }
+    ]
+  },
+  "followup_search": {
+    "request_id": "11e3edf0-8008-4a71-bde7-7c0aee9f3e46",
+    "query": "The Oberoi Group",
+    "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "search_type": "followup",
+    "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+    "pipeline_fingerprint": "698a4ac010349f12e2d01fe6e269853cba44c760ab3a5327a88c93a52827a458",
+    "elapsed_ms": 339.9005000246689,
+    "passages": [
+      {
+        "source_id": "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "title": "The Oberoi Group",
+        "text": "The Oberoi Group is a hotel company with its head office in Delhi.  Founded in 1934, the company owns and/or operates 30+ luxury hotels and two river cruise ships in six countries, primarily under its Oberoi Hotels & Resorts and Trident Hotels brands.",
+        "source_url": "/v1/sources/0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "rank": 1
+      },
+      {
+        "source_id": "d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "title": "Oberoi family",
+        "text": "The Oberoi family is an Indian family that is famous for its involvement in hotels, namely through The Oberoi Group.",
+        "source_url": "/v1/sources/d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "rank": 2
+      },
+      {
+        "source_id": "07b843f6-4de5-5564-9e16-26b1e38b7632",
+        "title": "Mohan Singh Oberoi",
+        "text": "Rai Bahadur Mohan Singh Oberoi (15 August 1898 – 3 May 2002) was an Indian hotelier, the founder and chairman of Oberoi Hotels & Resorts, India's second-largest hotel company, with 35 hotels in India, Sri Lanka, Nepal, Egypt, Australia and Hungary.",
+        "source_url": "/v1/sources/07b843f6-4de5-5564-9e16-26b1e38b7632",
+        "rank": 3
+      }
+    ]
+  },
+  "invalid_request_status": 422,
+  "oversized_request_status": 413,
+  "unknown_source_status": 404,
+  "openapi_verified": true,
+  "generation_executed": false,
+  "packages": {
+    "fastapi": "0.136.1",
+    "starlette": "1.0.0",
+    "uvicorn": "0.47.0",
+    "pydantic": "2.13.2"
+  }
+}

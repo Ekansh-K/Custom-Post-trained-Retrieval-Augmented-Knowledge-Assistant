@@ -1,0 +1,10 @@
+# Install the appropriate PyTorch build first. See docs/qdrant-migration.md.
+torch==2.5.1
+transformers==5.3.0
+numpy==2.2.6
+bm25s==0.3.17
+qdrant-client==1.20.0
+huggingface-hub==1.14.0
+pyarrow==24.0.0
+PyYAML==6.0.2
+threadpoolctl==3.5.0

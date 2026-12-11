@@ -1,0 +1,121 @@
+"""FastAPI app with one retrieval service per process."""
+from __future__ import annotations
+
+from contextlib import asynccontextmanager
+import logging
+from pathlib import Path
+from typing import Callable
+from uuid import UUID
+
+from fastapi import FastAPI, Request
+from fastapi.responses import JSONResponse
+from starlette.concurrency import run_in_threadpool
+
+from posttrain.api.schemas import RetrieveRequest, RetrieveResponse, SourceResponse
+from posttrain.retrieve.service import (
+    RetrievalBusy, RetrievalService, RetrievalUnavailable, SourceNotFound, load_retrieval_service,
+)
+
+ROOT = Path(__file__).resolve().parents[3]
+MAX_BODY_BYTES = 32 * 1024
+logger = logging.getLogger(__name__)
+
+
+class BodyLimitMiddleware:
+    """Bound buffered JSON bodies, including requests without Content-Length."""
+    def __init__(self, app, max_bytes=MAX_BODY_BYTES):
+        self.app, self.max_bytes = app, max_bytes
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http" or scope["method"] != "POST":
+            return await self.app(scope, receive, send)
+        chunks, size = [], 0
+        while True:
+            message = await receive()
+            if message["type"] == "http.disconnect":
+                return
+            chunk = message.get("body", b"")
+            size += len(chunk)
+            if size > self.max_bytes:
+                return await JSONResponse(status_code=413, content={"detail": {
+                    "code": "body_too_large", "message": "Request body exceeds 32 KiB"}})(scope, receive, send)
+            chunks.append(chunk)
+            if not message.get("more_body", False):
+                break
+        body, delivered = b"".join(chunks), False
+
+        async def buffered_receive():
+            nonlocal delivered
+            if delivered:
+                return await receive()
+            delivered = True
+            return {"type": "http.request", "body": body, "more_body": False}
+
+        await self.app(scope, buffered_receive, send)
+
+
+def create_app(config_path: Path | None = None, *, service_factory: Callable[[], RetrievalService] | None = None) -> FastAPI:
+    def default_factory():
+        return load_retrieval_service(config_path or ROOT / "configs/qdrant.hotpot.yaml", project_root=ROOT)
+
+    @asynccontextmanager
+    async def lifespan(app):
+        service = await run_in_threadpool(service_factory or default_factory)
+        app.state.retrieval = service
+        try:
+            yield
+        finally:
+            await run_in_threadpool(service.close)
+            app.state.retrieval = None
+
+    app = FastAPI(title="HotpotQA retrieval API", version="0.1.0", lifespan=lifespan,
+                  description="Retrieve source passages with BM25, Qdrant, RRF, and a cross-encoder. Answer generation is not enabled.")
+    app.state.retrieval = None
+    app.add_middleware(BodyLimitMiddleware)
+
+    def service(request: Request) -> RetrievalService:
+        if request.app.state.retrieval is None:
+            raise RetrievalUnavailable("Retrieval service has not started")
+        return request.app.state.retrieval
+
+    @app.exception_handler(RetrievalBusy)
+    async def busy_handler(request, error):
+        return JSONResponse(status_code=429, headers={"Retry-After": "1"}, content={"detail": {
+            "code": "retrieval_busy", "message": "Another retrieval request is running. Retry shortly."}})
+
+    @app.exception_handler(RetrievalUnavailable)
+    async def unavailable_handler(request, error):
+        logger.warning("Retrieval unavailable", exc_info=error)
+        return JSONResponse(status_code=503, content={"detail": {
+            "code": "retrieval_unavailable", "message": "The retrieval service is unavailable."}})
+
+    @app.exception_handler(SourceNotFound)
+    async def missing_handler(request, error):
+        return JSONResponse(status_code=404, content={"detail": {
+            "code": "source_not_found", "message": "Source ID does not belong to this corpus."}})
+
+    @app.get("/healthz", tags=["status"])
+    def health():
+        return {"status": "ok"}
+
+    @app.get("/readyz", tags=["status"], responses={503: {"description": "Retrieval index unavailable"}})
+    def ready(request: Request):
+        return service(request).ready()
+
+    @app.get("/v1/corpus", tags=["retrieval"])
+    def corpus(request: Request):
+        return service(request).describe()
+
+    @app.post("/v1/retrieve", response_model=RetrieveResponse, tags=["retrieval"], responses={
+        413: {"description": "Request body exceeds 32 KiB"},
+        429: {"description": "Retrieval models busy; retry after one second"},
+        503: {"description": "Retrieval unavailable"}})
+    def retrieve(body: RetrieveRequest, request: Request):
+        return service(request).retrieve(body.query, question=body.question)
+
+    @app.get("/v1/sources/{source_id}", response_model=SourceResponse, tags=["retrieval"], responses={
+        404: {"description": "Unknown source ID"}, 503: {"description": "Source index unavailable"}})
+    def source(source_id: UUID, request: Request):
+        return service(request).source(str(source_id))
+
+    return app

@@ -3,6 +3,8 @@
 
 End-to-end LLM post-training and systems optimization pipeline for `Qwen/Qwen3.5-9B` operating as an open-book multi-hop retrieval-augmented knowledge assistant on HotpotQA.
 
+The [local Qdrant migration guide](docs/qdrant-migration.md) covers the persistent 20,855-passage retrieval backend, setup, query command, benchmark, and backup verification. The [retrieval API guide](docs/retrieval-api.md) covers the local HTTP service and source endpoints. Their reconstructed development baseline is separate from the historical model results below.
+
 ## Highlights
 
 - **Hybrid Retrieval & Environment Stack:** 256-token passage preservation, Hybrid BM25 + dense `BAAI/bge-small-en-v1.5` (Reciprocal Rank Fusion top-20) + `BAAI/bge-reranker-v2-m3` cross-encoder reranking (top-3), and graceful search-cap recovery (eliminating all episode aborts).

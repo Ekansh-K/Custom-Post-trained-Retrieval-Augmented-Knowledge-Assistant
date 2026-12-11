@@ -72,6 +72,8 @@ def crop_corpus_passages(corpus: list[dict], tokenizer, passage_tokens: int) -> 
     cropped: dict[str, dict] = {}
     for doc in corpus:
         title = doc["title"]
+        if title in cropped:
+            raise ValueError(f"Duplicate corpus title: {title}")
         ids = tok.encode(doc["text"], add_special_tokens=False)
         text = doc["text"] if len(ids) <= passage_tokens else tok.decode(
             ids[:passage_tokens], skip_special_tokens=True
@@ -117,6 +119,10 @@ class HybridRerankEnvironment:
             for doc in corpus
         ]
         self.cropped_docs = cropped_docs
+        if len({d["title"] for d in self.corpus}) != len(self.corpus):
+            raise ValueError("Hybrid retrieval requires unique corpus titles")
+        if set(cropped_docs) != {d["title"] for d in self.corpus}:
+            raise ValueError("Cropped passages do not match the retrieval corpus")
         self.order = {doc["title"]: i for i, doc in enumerate(self.corpus)}
         self.index = Bm25Index(self.corpus)
         self.k = k
