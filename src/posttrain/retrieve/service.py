@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from copy import deepcopy
+from contextlib import contextmanager
 import json
 from pathlib import Path
 import re
@@ -84,28 +85,35 @@ class RetrievalService:
             raise RetrievalUnavailable("Source verification failed") from error
         return {"index_fingerprint": self._info["index_fingerprint"], "source": self._source(doc)}
 
-    def retrieve(self, query: str, *, question: str | None = None) -> dict:
+    @contextmanager
+    def inference_session(self):
+        """Serialize model work and clear request caches, including failed generation."""
         if not self._lock.acquire(blocking=False):
             raise RetrievalBusy("The retrieval models are busy")
-        started = time.perf_counter()
         try:
             self.ready()
             self._clear_query_caches()
-            docs = self.env.retrieve_hybrid_rerank(question or query, query, initial=question is None)
-            self.dense.index.fetch([d["title"] for d in docs])
-            return {"request_id": str(uuid.uuid4()), "query": query, "question": question or query,
-                    "search_type": "initial" if question is None else "followup",
-                    "index_fingerprint": self._info["index_fingerprint"],
-                    "pipeline_fingerprint": self._info["pipeline_fingerprint"],
-                    "elapsed_ms": (time.perf_counter() - started) * 1000,
-                    "passages": [{**self._source(d), "rank": i} for i, d in enumerate(docs, start=1)]}
-        except RetrievalUnavailable:
-            raise
-        except Exception as error:
-            raise RetrievalUnavailable("Retrieval failed") from error
+            yield self.env
         finally:
             self._clear_query_caches()
             self._lock.release()
+
+    def retrieve(self, query: str, *, question: str | None = None) -> dict:
+        started = time.perf_counter()
+        with self.inference_session():
+            try:
+                docs = self.env.retrieve_hybrid_rerank(question or query, query, initial=question is None)
+                self.dense.index.fetch([d["title"] for d in docs])
+                return {"request_id": str(uuid.uuid4()), "query": query, "question": question or query,
+                        "search_type": "initial" if question is None else "followup",
+                        "index_fingerprint": self._info["index_fingerprint"],
+                        "pipeline_fingerprint": self._info["pipeline_fingerprint"],
+                        "elapsed_ms": (time.perf_counter() - started) * 1000,
+                        "passages": [{**self._source(d), "rank": i} for i, d in enumerate(docs, start=1)]}
+            except RetrievalUnavailable:
+                raise
+            except Exception as error:
+                raise RetrievalUnavailable("Retrieval failed") from error
 
     def close(self):
         with self._lock:

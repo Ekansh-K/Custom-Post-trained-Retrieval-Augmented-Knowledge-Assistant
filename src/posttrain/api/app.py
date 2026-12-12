@@ -8,17 +8,27 @@ from typing import Callable
 from uuid import UUID
 
 from fastapi import FastAPI, Request
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from starlette.concurrency import run_in_threadpool
+from starlette.staticfiles import StaticFiles
 
-from posttrain.api.schemas import RetrieveRequest, RetrieveResponse, SourceResponse
+from posttrain.api.schemas import AnswerRequest, AnswerResponse, RetrieveRequest, RetrieveResponse, SourceResponse
+from posttrain.generate.service import GenerationUnavailable, load_generation_service
 from posttrain.retrieve.service import (
     RetrievalBusy, RetrievalService, RetrievalUnavailable, SourceNotFound, load_retrieval_service,
 )
 
 ROOT = Path(__file__).resolve().parents[3]
 MAX_BODY_BYTES = 32 * 1024
+STATIC = Path(__file__).with_name("static")
 logger = logging.getLogger(__name__)
+
+
+class RevalidatedStaticFiles(StaticFiles):
+    async def get_response(self, path, scope):
+        response = await super().get_response(path, scope)
+        response.headers["Cache-Control"] = "no-cache"
+        return response
 
 
 class BodyLimitMiddleware:
@@ -54,7 +64,8 @@ class BodyLimitMiddleware:
         await self.app(scope, buffered_receive, send)
 
 
-def create_app(config_path: Path | None = None, *, service_factory: Callable[[], RetrievalService] | None = None) -> FastAPI:
+def create_app(config_path: Path | None = None, *, service_factory: Callable[[], RetrievalService] | None = None,
+               generation_config_path: Path | None = None, generation_factory=None) -> FastAPI:
     def default_factory():
         return load_retrieval_service(config_path or ROOT / "configs/qdrant.hotpot.yaml", project_root=ROOT)
 
@@ -62,16 +73,29 @@ def create_app(config_path: Path | None = None, *, service_factory: Callable[[],
     async def lifespan(app):
         service = await run_in_threadpool(service_factory or default_factory)
         app.state.retrieval = service
+        app.state.generation = None
         try:
+            factory = generation_factory or (lambda retrieval: load_generation_service(
+                generation_config_path, retrieval, project_root=ROOT))
+            app.state.generation = await run_in_threadpool(factory, service)
             yield
         finally:
+            if app.state.generation is not None:
+                await run_in_threadpool(app.state.generation.close)
+                app.state.generation = None
             await run_in_threadpool(service.close)
             app.state.retrieval = None
 
     app = FastAPI(title="HotpotQA retrieval API", version="0.1.0", lifespan=lifespan,
-                  description="Retrieve source passages with BM25, Qdrant, RRF, and a cross-encoder. Answer generation is not enabled.")
+                  description="Hybrid passage retrieval with optional original Qwen adapter-gated answer generation.")
     app.state.retrieval = None
+    app.state.generation = None
     app.add_middleware(BodyLimitMiddleware)
+    app.mount("/assets", RevalidatedStaticFiles(directory=STATIC), name="assets")
+
+    @app.get("/", include_in_schema=False)
+    def search_interface():
+        return FileResponse(STATIC / "index.html", headers={"Cache-Control": "no-cache"})
 
     def service(request: Request) -> RetrievalService:
         if request.app.state.retrieval is None:
@@ -94,6 +118,11 @@ def create_app(config_path: Path | None = None, *, service_factory: Callable[[],
         return JSONResponse(status_code=404, content={"detail": {
             "code": "source_not_found", "message": "Source ID does not belong to this corpus."}})
 
+    @app.exception_handler(GenerationUnavailable)
+    async def generation_unavailable_handler(request, error):
+        return JSONResponse(status_code=503, content={"detail": {
+            "code": "generation_unavailable", "message": str(error)}})
+
     @app.get("/healthz", tags=["status"])
     def health():
         return {"status": "ok"}
@@ -104,7 +133,26 @@ def create_app(config_path: Path | None = None, *, service_factory: Callable[[],
 
     @app.get("/v1/corpus", tags=["retrieval"])
     def corpus(request: Request):
-        return service(request).describe()
+        info = service(request).describe()
+        generation = request.app.state.generation
+        info["answer_generation"] = generation is not None and generation.status()["ready"]
+        return info
+
+    @app.get("/v1/generation", tags=["generation"])
+    def generation_status(request: Request):
+        generation = request.app.state.generation
+        if generation is None:
+            return {"ready": False, "blockers": [{"code": "not_started", "message": "Generation has not started."}]}
+        return generation.status()
+
+    @app.post("/v1/answer", response_model=AnswerResponse, tags=["generation"], responses={
+        429: {"description": "Retrieval or generation is busy"},
+        503: {"description": "Original generation assets or runtime are unavailable"}})
+    def answer(body: AnswerRequest, request: Request):
+        generation = request.app.state.generation
+        if generation is None:
+            raise GenerationUnavailable("Original answer generation is unavailable.")
+        return generation.answer(body.question)
 
     @app.post("/v1/retrieve", response_model=RetrieveResponse, tags=["retrieval"], responses={
         413: {"description": "Request body exceeds 32 KiB"},

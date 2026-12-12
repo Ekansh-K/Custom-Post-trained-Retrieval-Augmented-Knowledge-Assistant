@@ -29,7 +29,17 @@ def main():
         corpus.raise_for_status()
         info = corpus.json()
         assert info["answer_generation"] is False
+        generation = http.get("/v1/generation")
+        generation.raise_for_status()
+        assert generation.json()["ready"] is False
+        answer_unavailable = http.post("/v1/answer", json={"question": question})
+        assert answer_unavailable.status_code == 503
         http.get("/docs").raise_for_status()
+        interface = http.get("/")
+        interface.raise_for_status()
+        assert 'id="search-form"' in interface.text and 'id="source-dialog"' in interface.text
+        for asset in ("/assets/app.js", "/assets/app.css"):
+            http.get(asset).raise_for_status()
         spec = http.get("/openapi.json")
         spec.raise_for_status()
         assert "/v1/retrieve" in spec.json()["paths"]
@@ -58,8 +68,9 @@ def main():
                   "corpus": info, "ready": ready.json(), "source_lookups_verified": len(checked_sources),
                   "initial_search": results[0], "followup_search": results[1],
                   "invalid_request_status": validation, "oversized_request_status": oversized,
-                  "unknown_source_status": missing, "openapi_verified": True,
+                  "unknown_source_status": missing, "openapi_verified": True, "search_interface_assets_verified": True,
                   "generation_executed": False,
+                  "generation_status": generation.json(), "answer_unavailable_status": answer_unavailable.status_code,
                   "packages": {p: importlib.metadata.version(p) for p in ("fastapi", "starlette", "uvicorn", "pydantic")}}
         write_json(ROOT / "artifacts/retrieval_api_smoke.json", report)
         print(f"HTTP checks passed: {info['document_count']} passages, initial and follow-up retrieval, "

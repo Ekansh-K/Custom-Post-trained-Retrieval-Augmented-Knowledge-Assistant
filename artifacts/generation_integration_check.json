@@ -1,0 +1,107 @@
+{
+  "checked_at_utc": "2026-12-11T22:42:29Z",
+  "browser": "ChatGPT inbuilt browser",
+  "branch": "akshita",
+  "head_commit": "483fcaa3b93bd74f33d17728c282e4c85afdd786",
+  "original_pipeline": {
+    "policy": "g2_gated_v2",
+    "model_id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "adapter_sha256": "67dab8bb7174a516324159f53e2678c1490dc7a1fa8087aaf5e1be7a5af791d6",
+    "loader_rollout_gating_and_training_files_changed": false,
+    "training_executed": false,
+    "reserved_final_test_executed": false
+  },
+  "integration": {
+    "optional_generation_endpoints": ["GET /v1/generation", "POST /v1/answer"],
+    "original_rollout_and_extractor_reused": true,
+    "retrieval_and_generation_share_inference_lock": true,
+    "planner_reasoning_exposed_in_response": false,
+    "unavailable_generation_preserves_retrieval": true
+  },
+  "controlled_browser_checks": {
+    "base_url": "http://127.0.0.1:8001/",
+    "uses_real_ui_assets": true,
+    "uses_real_qwen_model": false,
+    "passed": [
+      "Generation loading disables overlapping controls.",
+      "Double-click produced one answer request, verified through the fixture status page.",
+      "Answer markup rendered as plain text.",
+      "Nine evidence cards rendered and the ninth source identity and passage were verified.",
+      "The 390-pixel mobile layout had no horizontal overflow.",
+      "Generation 503 preserved retrieval readiness and retry succeeded.",
+      "Reset cleared the generated answer."
+    ],
+    "fixture_final_state": "stopped"
+  },
+  "real_local_checks": {
+    "base_url": "http://127.0.0.1:8000/",
+    "document_count": 20855,
+    "retrieval_and_source_verification": "passed",
+    "static_cache_headers_active_after_restart": true,
+    "script_version": "app.js?v=3",
+    "generation_ready": false,
+    "generation_blockers": ["adapter_missing", "gpu_count"],
+    "answer_button_hidden": true,
+    "docker_qdrant": "running"
+  },
+  "file_backed_qdrant_check": {
+    "document_count": 20855,
+    "import_resume_reopen_and_real_retrieval": "passed",
+    "verified_source_count": 3,
+    "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+    "search_mode": "exact"
+  },
+  "kaggle": {
+    "notebook_url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime",
+    "notebook_private": true,
+    "dataset_private": true,
+    "dataset_version": 2,
+    "accelerator": "GPU T4 x2",
+    "original_adapter_output_attached": true,
+    "package_sha256": "443a2fa69b52aaa7964d1484d98d61a8bf4dca34a30069657e11e089d53ede9d",
+    "packaged_file_count": 90,
+    "version_1": "canceled before execution after finding the Qdrant client cleanup error locally",
+    "version_2_id": 381401326,
+    "version_2_status": "canceled before execution after eight minutes queued; switched to interactive execution",
+    "interactive_status": "completed; GPU session verified off after interruption",
+    "saved_version": 3,
+    "saved_version_id": 381407890,
+    "saved_version_status": "successful quick save with output files",
+    "report": "artifacts/generation_kaggle_smoke.json",
+    "adapter_config_sha256": "c0807042a5f88b3d88e31279d4e1382e031923b17af97421bcf70414bbbc0fff",
+    "gpu_free_gib_at_preflight": [14.45977783203125, 14.45977783203125],
+    "gpu_generation_verified": true,
+    "completed_questions": 3,
+    "verified_source_responses": 9,
+    "downloaded_report_matches_local_questions_and_passages": true,
+    "exact_matches": 2,
+    "token_f1_by_question": [1.0, 1.0, 0.5],
+    "followup_search_queries": 0,
+    "api_process_shutdown_verified": true,
+    "laptop_ui_connected_to_kaggle": false
+  },
+  "cpu_regression": {
+    "passed": 253,
+    "warnings": 13,
+    "elapsed_seconds": 86.62,
+    "cuda_visible_devices": "-1"
+  },
+  "normal_regression_after_cpu_fixture_fix": {
+    "passed": 253,
+    "warnings": 13,
+    "elapsed_seconds": 62.94,
+    "cuda_available": true,
+    "cuda_visible_devices": null,
+    "production_training_code_changed": false
+  },
+  "verification_limits": [
+    "Scripted CPU model turns verify integration behavior, not real Qwen quality.",
+    "The initial unrestricted run exposed a CPU fixture that selected the GPU scoring path when CUDA was available. Its test now explicitly selects CPU; the production training code is unchanged.",
+    "The three real GPU questions used only their initial passages. Follow-up tool calls were checked with scripted turns, not exercised by these GPU smoke questions.",
+    "The runtime uses reconstructed development questions, not the historical evaluation or reserved final test.",
+    "File-backed Qdrant exact search does not verify server HNSW behavior."
+  ],
+  "committed": false,
+  "pushed": false
+}

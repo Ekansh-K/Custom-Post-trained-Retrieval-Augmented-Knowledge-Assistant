@@ -29,6 +29,9 @@ api = ["qdrant-client==1.20.0", "fastapi==0.136.1", "starlette==1.0.0", "uvicorn
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+"posttrain.api" = ["static/*.html", "static/*.css", "static/*.js"]
+
 [tool.pytest.ini_options]
 pythonpath = ["src", "tests"]
 testpaths = ["tests"]

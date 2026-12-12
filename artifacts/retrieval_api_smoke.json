@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T08:35:31.085676+00:00",
+  "checked_at_utc": "2026-12-11T17:31:40.858677+00:00",
   "base_url": "http://127.0.0.1:8000",
   "corpus": {
     "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
@@ -30,13 +30,13 @@
   },
   "source_lookups_verified": 4,
   "initial_search": {
-    "request_id": "f5ba40d1-4f76-4b3e-84e3-cd77ae29ce13",
+    "request_id": "e8cd3c85-b67f-4083-9bc1-8c1a6cf5c41a",
     "query": "The Oberoi family is part of a hotel company that has a head office in what city?",
     "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
     "search_type": "initial",
     "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
     "pipeline_fingerprint": "698a4ac010349f12e2d01fe6e269853cba44c760ab3a5327a88c93a52827a458",
-    "elapsed_ms": 2457.51580002252,
+    "elapsed_ms": 4152.818799950182,
     "passages": [
       {
         "source_id": "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
@@ -62,13 +62,13 @@
     ]
   },
   "followup_search": {
-    "request_id": "11e3edf0-8008-4a71-bde7-7c0aee9f3e46",
+    "request_id": "377b6dc2-6734-453f-a6f5-0cf28803c097",
     "query": "The Oberoi Group",
     "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
     "search_type": "followup",
     "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
     "pipeline_fingerprint": "698a4ac010349f12e2d01fe6e269853cba44c760ab3a5327a88c93a52827a458",
-    "elapsed_ms": 339.9005000246689,
+    "elapsed_ms": 634.9980999948457,
     "passages": [
       {
         "source_id": "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
@@ -97,7 +97,27 @@
   "oversized_request_status": 413,
   "unknown_source_status": 404,
   "openapi_verified": true,
+  "search_interface_assets_verified": true,
   "generation_executed": false,
+  "generation_status": {
+    "ready": false,
+    "policy": "g2_gated_v2",
+    "model": {
+      "model_id": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "blockers": [
+      {
+        "code": "adapter_missing",
+        "message": "The original adapter weights and configuration are required."
+      },
+      {
+        "code": "gpu_count",
+        "message": "The original FP16 loader requires two CUDA GPUs."
+      }
+    ]
+  },
+  "answer_unavailable_status": 503,
   "packages": {
     "fastapi": "0.136.1",
     "starlette": "1.0.0",

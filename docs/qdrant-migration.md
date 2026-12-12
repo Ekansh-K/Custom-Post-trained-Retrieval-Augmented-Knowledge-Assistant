@@ -125,7 +125,7 @@ Remove-Item Env:CUDA_VISIBLE_DEVICES
 Remove-Item Env:PYTEST_DISABLE_PLUGIN_AUTOLOAD
 ```
 
-Qwen3.5-9B answer generation has not been rerun. Its original adapters, customized development data, and two-GPU runtime remain unavailable locally. The [local retrieval API](retrieval-api.md) now serves this pipeline over HTTP. The historical 5.23-million-document path, larger corpus ingestion, domain data, uploads, UI, deployment, and production operations remain later milestones. No historical final test was used to tune this migration.
+Original Qwen3.5-9B generation completed three reconstructed development smoke questions on Kaggle with the verified Gated V2 adapter and two T4 GPUs. All answer requests and source comparisons passed; two answers matched the gold text exactly. See the [generation runtime guide](generation-runtime.md) for the saved results and limits. The laptop has no compatible local generation runtime, and its UI has no live connection to Kaggle. The [local retrieval API and search interface](retrieval-api.md) remain available independently. The historical 5.23-million-document path, larger corpus ingestion, domain data, uploads, deployment, and production operations remain later milestones. No historical final test was used to tune this migration.
 
 The live [task tracker](https://chatgpt.com/space/page_9374f2e395dc819186bf4bb1181a3a80) records completed and deferred work. Development uses `akshita`; commits and pushes require the user's explicit instruction.
 

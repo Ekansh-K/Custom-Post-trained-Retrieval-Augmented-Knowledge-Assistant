@@ -87,6 +87,24 @@ def test_lifespan_search_source_and_followup(retrieval):
         service.ready()
 
 
+def test_search_interface_assets_and_api_share_the_app(retrieval):
+    service, calls, _ = retrieval
+    with TestClient(create_app(service_factory=lambda: service)) as http:
+        page = http.get("/")
+        assert page.status_code == 200 and "text/html" in page.headers["content-type"]
+        assert page.headers["cache-control"] == "no-cache"
+        assert 'id="search-form"' in page.text and 'id="source-dialog"' in page.text
+        for path, content_type in (("/assets/app.js", "javascript"), ("/assets/app.css", "text/css")):
+            asset = http.get(path)
+            assert asset.status_code == 200 and content_type in asset.headers["content-type"]
+            assert asset.headers["cache-control"] == "no-cache"
+            cached = http.get(path, headers={"If-None-Match": asset.headers["etag"]})
+            assert cached.status_code == 304 and cached.headers["cache-control"] == "no-cache"
+        assert http.get("/assets/%2e%2e/app.py").status_code == 404
+        assert http.get("/assets/missing.js").status_code == 404
+        assert http.get("/readyz").status_code == 200 and calls == []
+
+
 @pytest.mark.parametrize("body", [{}, {"query": ""}, {"query": " \n\t "}, {"query": "x" * 2001},
     {"query": 123}, {"query": None}, {"query": "Film", "question": " "},
     {"query": "Film", "question": "x" * 2001}, {"query": "Film", "top_k": 30}])
@@ -162,7 +180,7 @@ def test_json_body_limit_and_missing_startup(retrieval):
         assert http.post("/v1/retrieve", content=b"x" * (MAX_BODY_BYTES + 1)).status_code == 413
         assert calls == []
         assert http.post("/v1/retrieve", content=b"{").status_code == 422
-        assert http.post("/v1/answer", json={"query": "Film"}).status_code == 404
+        assert http.post("/v1/answer", json={"question": "Film?"}).status_code == 503
     # Without a lifespan, readiness fails explicitly rather than loading models per request.
     no_start = TestClient(create_app(service_factory=lambda: service))
     assert no_start.get("/readyz").status_code == 503

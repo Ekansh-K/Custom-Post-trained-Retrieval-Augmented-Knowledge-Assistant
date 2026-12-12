@@ -15,10 +15,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", default="configs/qdrant.hotpot.yaml")
     parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument("--generation-config", help="Enable the original Qwen policy only after its asset and GPU checks pass")
     args = parser.parse_args()
     if not 1 <= args.port <= 65535:
         parser.error("Port must be between 1 and 65535")
-    uvicorn.run(create_app(ROOT / args.config), host="127.0.0.1", port=args.port,
+    generation_path = ROOT / args.generation_config if args.generation_config else None
+    uvicorn.run(create_app(ROOT / args.config, generation_config_path=generation_path), host="127.0.0.1", port=args.port,
                 workers=1, limit_concurrency=16, timeout_keep_alive=5)
 
 

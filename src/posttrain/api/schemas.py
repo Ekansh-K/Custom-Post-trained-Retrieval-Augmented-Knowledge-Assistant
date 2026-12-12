@@ -39,3 +39,28 @@ class RetrieveResponse(BaseModel):
 class SourceResponse(BaseModel):
     index_fingerprint: str
     source: Source
+
+
+class AnswerRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    question: QueryText
+
+
+class EvidencePassage(Source):
+    rank: int = Field(ge=1, le=9)
+
+
+class AnswerResponse(BaseModel):
+    request_id: UUID
+    question: str
+    search_type: Literal["answer"]
+    answer: str
+    abstained: bool
+    stop_reason: str
+    search_queries: list[str] = Field(max_length=2)
+    policy: Literal["g2_gated_v2"]
+    model: dict[str, str]
+    index_fingerprint: str
+    pipeline_fingerprint: str
+    elapsed_ms: float = Field(ge=0)
+    passages: list[EvidencePassage] = Field(min_length=1, max_length=9)

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121d35">
+  <title>Knowledge assistant</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/app.css">
+  <script type="module" src="/assets/app.js?v=3"></script>
+</head>
+<body>
+  <a class="skip-link" href="#question">Skip to search</a>
+  <aside class="sidebar" aria-label="Workspace">
+    <a class="brand" href="/" aria-label="Knowledge assistant home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h5v14H5zM14 5h5v9h-5zM14 17h5v2h-5z"/></svg></span>
+      <span>Knowledge <br>assistant</span>
+    </a>
+    <div class="sidebar-section">Workspace</div>
+    <button class="nav-current" id="new-search" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+      Search sources
+    </button>
+    <div class="collection">
+      <div class="sidebar-section">Collection</div>
+      <div class="collection-name"><span class="collection-symbol" aria-hidden="true">H</span>HotpotQA</div>
+      <p id="sidebar-count">Loading corpus…</p>
+      <span class="corpus-label" id="corpus-kind">Development corpus</span>
+    </div>
+    <div class="sidebar-bottom">
+      <span class="connection" id="connection" role="status"><span class="status-dot"></span><span id="connection-text">Connecting</span></span>
+      <button id="reconnect" class="reconnect" type="button" hidden>Reconnect</button>
+      <a class="docs-link" href="/docs" target="_blank" rel="noopener">API documentation</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><span>Workspace <span class="slash">/</span> Search</span><span class="mode">Source retrieval</span></header>
+    <div class="content">
+      <section class="search-section" aria-labelledby="page-title">
+        <div class="eyebrow">Knowledge workspace</div>
+        <h1 id="page-title">Search the knowledge base</h1>
+        <p class="intro">Find relevant passages, inspect their sources, and follow up on a missing fact.</p>
+        <form id="search-form" class="search-box">
+          <label for="question">Your question</label>
+          <textarea id="question" name="query" rows="2" maxlength="2000" required placeholder="What would you like to find out?"></textarea>
+          <div class="search-actions"><span class="keyboard-hint">Ctrl + Enter to search</span><button id="search-button" class="primary-button" type="submit" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>Search sources</button></div>
+        </form>
+        <div class="examples" id="examples"><span>Try a question</span><button type="button" data-example="The Oberoi family is part of a hotel company that has a head office in what city?">Oberoi family headquarters</button><button type="button" data-example="Which magazine was started first Arthur's Magazine or First for Women?">Magazine publication dates</button></div>
+      </section>
+
+      <div id="request-status" class="request-status" role="status" aria-live="polite"></div>
+      <div id="error-box" class="error-box" role="alert" hidden><p id="error-message"></p><button id="retry" type="button" class="text-button">Try again</button></div>
+
+      <section id="empty-state" class="empty-state" aria-label="Search results">
+        <div class="empty-illustration" aria-hidden="true"><svg viewBox="0 0 120 90"><rect x="18" y="12" width="58" height="68" rx="8"/><path d="M30 28h33M30 38h26M30 48h16"/><circle cx="77" cy="55" r="18"/><path d="m90 68 16 15"/></svg></div>
+        <h2>Start with a question</h2>
+        <p>Your retrieved passages will appear here, with a source you can open and verify.</p>
+      </section>
+
+      <section id="results-section" hidden aria-labelledby="results-heading">
+        <div class="results-header"><div><h2 id="results-heading">Retrieved sources</h2><p id="results-meta"></p></div><div class="result-actions"><span id="search-type" class="search-type"></span><button id="answer-button" class="secondary-button" type="button" hidden>Generate answer</button></div></div>
+        <section id="answer-section" class="source-card" aria-labelledby="answer-heading" hidden><h2 id="answer-heading">Answer</h2><p id="generated-answer"></p></section>
+        <div id="results" class="results"></div>
+        <form id="followup-form" class="followup-panel">
+          <div class="followup-heading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v8a4 4 0 0 0 4 4h10M14 11l5 5-5 5"/></svg><label for="followup-query">Search for a missing fact</label></div>
+          <p id="followup-context"></p>
+          <div class="followup-controls"><input id="followup-query" name="query" maxlength="2000" required placeholder="An entity, name, or topic"><button id="followup-button" class="secondary-button" type="submit">Follow up</button></div>
+        </form>
+      </section>
+      <footer id="page-note" class="page-note">This workspace searches a reconstructed HotpotQA collection. Generated answers are unavailable on this runtime.</footer>
+    </div>
+  </main>
+
+  <dialog id="source-dialog" class="source-dialog" aria-labelledby="source-title">
+    <div class="source-toolbar"><span>Retrieved passage</span><button id="close-source" class="icon-button" aria-label="Close source" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+    <h2 id="source-title"></h2>
+    <p id="source-status" role="status" aria-live="polite"></p>
+    <p id="source-text" class="source-text"></p>
+    <dl class="source-metadata"><dt>Source ID</dt><dd id="source-id"></dd></dl>
+    <button id="copy-source" class="secondary-button" type="button" disabled>Copy passage</button>
+  </dialog>
+</body>
+</html>

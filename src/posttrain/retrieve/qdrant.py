@@ -217,7 +217,11 @@ class QdrantDenseRetriever:
             raise ValueError("Runtime passages do not match the prepared Qdrant index")
         if spec.get("embedding_recipe", manifest["embedding_recipe"]) != manifest["embedding_recipe"]:
             raise ValueError("Query embedding recipe differs from the index")
-        self.client = QdrantClient(url=spec.get("url", "http://127.0.0.1:6333"), timeout=spec.get("timeout", 60))
+        if spec.get("path") and spec.get("url"):
+            raise ValueError("Choose a Qdrant path or URL, not both")
+        self.client = (QdrantClient(path=spec["path"], force_disable_check_same_thread=True)
+                       if spec.get("path") else QdrantClient(
+                           url=spec.get("url", "http://127.0.0.1:6333"), timeout=spec.get("timeout", 60)))
         try:
             self.index = QdrantIndex(self.client, spec.get("collection", manifest["collection"]), manifest, indexed_docs)
             self.index.check_collection()

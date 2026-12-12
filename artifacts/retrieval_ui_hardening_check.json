@@ -1,0 +1,69 @@
+{
+  "checked_at_utc": "2026-12-11T12:58:32Z",
+  "browser": "ChatGPT inbuilt browser",
+  "branch": "akshita",
+  "head_commit": "483fcaa3b93bd74f33d17728c282e4c85afdd786",
+  "changes": [
+    "Bound browser retrieval requests to 30 seconds and corpus, readiness, and source requests to 10 seconds.",
+    "Release loading controls after a timeout and retain the last request for an explicit retry. A timeout does not cancel server inference.",
+    "Tell the user to rerun the search when source identity or collection fingerprints differ. Keep unverified passage text empty and copying disabled.",
+    "Replace Loading corpus with Corpus unavailable after connection failure.",
+    "Clear an old success message when query validation fails, while preserving existing results.",
+    "Revalidate static assets with Cache-Control: no-cache, including 304 responses. Change the script URL to app.js?v=2 to invalidate the previously cached URL.",
+    "Add a reusable synthetic fault server at scripts/serve_retrieval_ui_fixture.py."
+  ],
+  "controlled_browser_checks": {
+    "base_url": "http://127.0.0.1:8001/",
+    "uses_real_ui_assets": true,
+    "uses_real_models_or_qdrant": false,
+    "scenarios": [
+      {"scenario": "busy", "result": "passed", "observation": "A 429 response displayed Retry-After guidance; Try again completed the next request."},
+      {"scenario": "slow", "result": "passed", "observation": "Double-click submission produced exactly one retrieve request, confirmed through the fixture's visible /__test__/status page."},
+      {"scenario": "missing", "result": "passed", "observation": "A source 404 displayed This source is no longer available, with copying disabled."},
+      {"scenario": "mismatch", "result": "passed", "observation": "A different collection fingerprint displayed the instruction to close the panel and rerun the search; text remained empty and copying disabled."},
+      {"scenario": "source-id-mismatch", "result": "passed", "observation": "A different source ID was rejected with the same rerun instruction and disabled copying."},
+      {"scenario": "source-timeout", "result": "passed", "observation": "A delayed source response reached the 10-second deadline and displayed the source timeout message. Close and Escape remained available."},
+      {"scenario": "timeout", "result": "passed", "observation": "A delayed search reached the 30-second deadline, cleared aria-busy, enabled editing and retry, and displayed the warning that server work may still be running. Try again succeeded."},
+      {"scenario": "readiness-timeout", "result": "passed", "observation": "A delayed readiness response reached the 10-second deadline, displayed Corpus unavailable and Service unavailable, disabled search, and enabled Reconnect."},
+      {"scenario": "source-race", "result": "passed", "observation": "Closing a delayed first source and opening a second source preserved the second source's verified text and ID after the first response completed."},
+      {"scenario": "success", "result": "passed", "observation": "Copied a synthetic source and pasted it into the question field with Ctrl+V. The pasted title, passage, and ID matched the selected source."},
+      {"scenario": "API process stopped and restored", "result": "passed", "observation": "Stopped only the verified temporary fixture process. Search displayed the network failure message and disabled retry until Reconnect. After starting the fixture again, Reconnect and Try again succeeded."},
+      {"scenario": "validation after success", "result": "passed", "observation": "A whitespace follow-up displayed validation feedback, cleared the earlier success status, and retained the three previous result cards."}
+    ]
+  },
+  "real_service_browser_checks": {
+    "base_url": "http://127.0.0.1:8000/",
+    "document_count": 20855,
+    "status": "passed",
+    "observations": [
+      "Reloaded the real page and verified the updated app.js?v=2 script URL.",
+      "Ctrl+Enter submitted the Oberoi question and returned three ranked sources.",
+      "Read source verified The Oberoi Group, its Delhi passage, and ID 0d5d4289-aee3-5fbb-ac0d-542d2a76b268.",
+      "Follow-up search retained the original question and returned The Oberoi Group, Oberoi family, and Mohan Singh Oberoi.",
+      "Whitespace follow-up validation cleared the previous success message.",
+      "At 390 by 844 pixels, the source dialog had no horizontal overflow. Escape closed it and the home link reset the page.",
+      "Restored the browser viewport and left the app in its ready empty state."
+    ]
+  },
+  "regression": {
+    "passed": 241,
+    "warnings": 12,
+    "elapsed_seconds": 35.51,
+    "cuda_visible_devices": "-1",
+    "checks": ["Full CPU pytest suite", "JavaScript syntax check", "Fixture Python compilation", "git diff --check", "Asset cache headers and conditional 304 responses"]
+  },
+  "remaining_limits": [
+    "Complete forward and reverse dialog focus cycling through browser chrome remains unverified. Opening focus, Tab to copy, Escape, and focus return were checked in the earlier browser report.",
+    "Clipboard permission denial was not forced, and browser or security settings were not changed.",
+    "Timeouts and error variants used synthetic HTTP responses. Real Qdrant outage recovery was checked in the earlier browser report.",
+    "Automatic approval review rejected restarting the existing API process without a detailed reason. New Python static-cache headers passed regression tests but require a server restart to become active on the existing port-8000 process. The updated JavaScript and source messages were verified in the real running UI.",
+    "Original generation adapters and runtime remain unavailable. No Qwen generation, RFT, Dr. GRPO training, or adapter-gating execution was performed."
+  ],
+  "final_state": {
+    "real_api_and_qdrant": "running and ready",
+    "temporary_fixture": "stopped after testing",
+    "original_model_pipeline": "unchanged",
+    "committed": false,
+    "pushed": false
+  }
+}
