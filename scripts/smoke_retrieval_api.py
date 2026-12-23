@@ -72,7 +72,8 @@ def main():
                   "generation_executed": False,
                   "generation_status": generation.json(), "answer_unavailable_status": answer_unavailable.status_code,
                   "packages": {p: importlib.metadata.version(p) for p in ("fastapi", "starlette", "uvicorn", "pydantic")}}
-        write_json(ROOT / "artifacts/retrieval_api_smoke.json", report)
+        filename = "beir_retrieval_api_smoke.json" if info["baseline_kind"] == "beir_hotpot_v1" else "retrieval_api_smoke.json"
+        write_json(ROOT / "artifacts" / filename, report)
         print(f"HTTP checks passed: {info['document_count']} passages, initial and follow-up retrieval, "
               f"{len(checked_sources)} verified source IDs, validation, and OpenAPI.")
 

@@ -1,0 +1,1 @@
+When a project change or experiment affects behavior, performance, evaluation or a design decision, update [the implementation history](docs/implementation-history.md) in the same change. Explain the problem, what changed, what was measured, the decision and any remaining uncertainty. Link the report or test when available. Keep development results separate from held-out tests.

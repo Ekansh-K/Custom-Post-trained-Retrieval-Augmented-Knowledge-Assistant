@@ -21,7 +21,7 @@ def cell(kind, text):
     return {"id": hashlib.sha256(text.encode()).hexdigest()[:12], "cell_type": kind, "metadata": {}, "source": text.splitlines(True)}
 
 
-def build(output, *, root=ROOT):
+def build(output, *, root=ROOT, development=False):
     root, output = Path(root), Path(output)
     output.mkdir(parents=True, exist_ok=True)
     files = sorted(p for p in (root / "src/posttrain").rglob("*")
@@ -29,7 +29,7 @@ def build(output, *, root=ROOT):
     files += [root / name for name in (
         "configs/qdrant.hotpot.yaml", "configs/generation.hotpot.yaml",
         "requirements-qdrant.txt", "requirements-api.txt", "requirements-generation.txt",
-        "scripts/serve_retrieval_api.py", "scripts/import_local_qdrant.py",
+        "scripts/serve_retrieval_api.py", "scripts/import_local_qdrant.py", "scripts/eval_generation_dev.py",
         "data/indexes/hotpot_qdrant_v1/artifact.json", "data/indexes/hotpot_qdrant_v1/documents.json",
         "data/indexes/hotpot_qdrant_v1/vectors.npy", "data/processed/hotpot_qdrant_v1/manifest.json",
         "data/processed/hotpot_qdrant_v1/corpus.json", "data/processed/hotpot_qdrant_v1/dev.json")]
@@ -59,6 +59,7 @@ def build(output, *, root=ROOT):
         import hashlib, json, os, subprocess, sys, time, zipfile
         from pathlib import Path
 
+        FULL_DEVELOPMENT = {development!r}
         EXPECTED_ADAPTER_SHA256 = {ADAPTER_SHA256!r}
         EXPECTED_PACKAGE_SHA256 = {archive_sha!r}
         EXPECTED_MANIFEST_SHA256 = {manifest_sha!r}
@@ -154,28 +155,19 @@ def build(output, *, root=ROOT):
                 raise TimeoutError('API startup exceeded 15 minutes. Inspect generation-api.log.')
             status = api('/v1/generation')
             assert status['ready'], json.dumps(status)
-            sys.path.insert(0, str(root / 'src'))
-            from posttrain.eval.metrics import exact_match, token_f1
-            rows = json.loads((root / 'data/processed/hotpot_qdrant_v1/dev.json').read_text())[:3]
-            results = []
-            for row in rows:
-                result = api('/v1/answer', {'question': row['question']})
-                assert not result['abstained'], 'The model did not produce an answer.'
-                for passage in result['passages']:
-                    source = api(passage['source_url'])
-                    assert source['index_fingerprint'] == result['index_fingerprint']
-                    assert source['source'] == {k: v for k, v in passage.items() if k != 'rank'}
-                results.append({'id': row['id'], 'question': row['question'], 'gold': row['answer'],
-                    'em': exact_match(result['answer'], row['answer']), 'f1': token_f1(result['answer'], row['answer']),
-                    'response': result})
-                print(json.dumps({'question': row['question'], 'answer': result['answer'],
-                    'sources': [p['title'] for p in result['passages']]}, ensure_ascii=False))
-            report = {'scope': 'three reconstructed development questions; inference smoke only',
-                'historical_experiment_reproduced': False, 'training_executed': False,
-                'reserved_final_test_executed': False, 'retrieval_backend': 'file-backed Qdrant exact',
-                'package_sha256': EXPECTED_PACKAGE_SHA256, 'preflight': preflight,
-                'generation': status, 'corpus': api('/v1/corpus'), 'results': results}
-            Path('/kaggle/working/generation-smoke.json').write_text(json.dumps(report, indent=2))
+            name = 'generation-development' if FULL_DEVELOPMENT else 'generation-smoke'
+            output_dir = Path('/kaggle/working') / (name + '-' + EXPECTED_PACKAGE_SHA256[:12])
+            metadata_path = Path('/kaggle/working/generation-run-metadata.json')
+            metadata_path.write_text(json.dumps({'package_sha256': EXPECTED_PACKAGE_SHA256,
+                'preflight': preflight, 'retrieval_backend': 'file-backed Qdrant exact'}))
+            # The notebook kernel can retain NumPy from before pip installs. Use a fresh process.
+            command = [sys.executable, 'scripts/eval_generation_dev.py', '--output', str(output_dir),
+                '--run-metadata', str(metadata_path)]
+            if not FULL_DEVELOPMENT:
+                command.extend(['--limit', '3'])
+            subprocess.check_call(command, cwd=root)
+            report = json.loads((output_dir / 'summary.json').read_text())
+            Path('/kaggle/working', name + '.json').write_text(json.dumps(report, indent=2))
         finally:
             server.terminate()
             try:
@@ -184,18 +176,24 @@ def build(output, *, root=ROOT):
                 server.kill()
                 server.wait()
             log.close()
-        print('Generation checks complete. Review generation-smoke.json and generation-api.log.')
+        print('Generation checks complete. Review the saved summary and generation-api.log.')
     ''')]
     notebook = {"cells": cells, "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
                 "language_info": {"name": "python"}},
                 "nbformat": 4, "nbformat_minor": 5}
-    (output / "original-qwen-generation.ipynb").write_text(json.dumps(notebook, indent=2), encoding="utf-8")
-    source = '"""Original-adapter development inference smoke. No training or reserved final test."""\n\n'
+    if development:
+        cells[0] = cell("markdown", "".join(cells[0]["source"]).replace(
+            "three development questions", "the locked 256-question development set"))
+    stem = "original-qwen-development" if development else "original-qwen-generation"
+    (output / f"{stem}.ipynb").write_text(json.dumps(notebook, indent=2), encoding="utf-8")
+    label = "development evaluation" if development else "development inference smoke"
+    source = f'"""Original-adapter {label}. No training or reserved final test."""\n\n'
     source += "\n\n".join("".join(c["source"]) for c in cells if c["cell_type"] == "code")
     compile(source, "original-qwen-generation.py", "exec")
-    (output / "original-qwen-generation.py").write_text(source, encoding="utf-8")
+    (output / f"{stem}.py").write_text(source, encoding="utf-8")
     report = {"package_sha256": archive_sha, "package_bytes": archive.stat().st_size,
-              "file_count": len(files), "adapter_sha256": ADAPTER_SHA256, "notebook_cells": len(cells)}
+              "file_count": len(files), "adapter_sha256": ADAPTER_SHA256, "notebook_cells": len(cells),
+              "evaluation": "development" if development else "smoke"}
     (output / "package-report.json").write_text(json.dumps(report, indent=2))
     return report
 
@@ -203,4 +201,6 @@ def build(output, *, root=ROOT):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", default=str(ROOT / "scratch/kaggle-generation"))
-    print(json.dumps(build(parser.parse_args().output), indent=2))
+    parser.add_argument("--development", action="store_true", help="Evaluate all 256 locked development questions")
+    args = parser.parse_args()
+    print(json.dumps(build(args.output, development=args.development), indent=2))

@@ -1,0 +1,2131 @@
+{
+  "scope": "Default development misses. Outcomes follow run order. Stages describe only the initial search.",
+  "runs": [
+    {
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 3,
+      "sha256": "8f93c99ca63422fd27e1e9feed5ffb94c063fd65ef459ef260521394184a7b9a"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 5,
+      "sha256": "13b9b47880a4fa38a942a49aebcba867b2c663ec7664780f3f4619929141c8a1"
+    }
+  ],
+  "previous_review_sha256": "bea9cb53383df33dae50e3e8f1487fbfa938fe8b6714c84230fb02b05c13cb76",
+  "totals": {
+    "questions": 256,
+    "exact_matches": 189,
+    "exact_lost_in_any_variant": 11,
+    "misses": 67,
+    "misses_with_complete_support": 36,
+    "misses_with_incomplete_support": 31,
+    "incomplete_without_followup": 7,
+    "exact_in_any_variant": 8,
+    "incomplete_exact_in_any_variant": 6,
+    "same_miss_with_complete_support_in_all_runs": 28
+  },
+  "initial_stage_counts_by_question_and_title": {
+    "outside_fusion_pool": 11,
+    "absent_from_both_searches": 20,
+    "outside_top_three": 4
+  },
+  "previous_review_of_same_miss_with_complete_support": {
+    "likely_wording_or_alias": 20,
+    "no_matching_review": 4,
+    "ambiguous_or_annotation_issue": 2,
+    "substantive_mismatch": 2
+  },
+  "misses": [
+    {
+      "id": "5a8d7341554299441c6b9fe5",
+      "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+      "reference": "President Richard Nixon",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "President Richard Nixon's middle name",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "President Richard Nixon's middle name",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "President Richard Nixon's middle name",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a82171f5542990a1d231f4a",
+      "question": "What nationality was James Henry Miller's wife?",
+      "reference": "American",
+      "initial_stage_by_missing_title": {
+        "Ewan MacColl": "outside_fusion_pool",
+        "Peggy Seeger": "absent_from_both_searches"
+      },
+      "followups": [
+        "James Henry Miller wife",
+        "James Henry Miller family"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Welsh",
+          "exact": false,
+          "missing_support_titles": [
+            "Ewan MacColl",
+            "Peggy Seeger"
+          ]
+        },
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Ewan MacColl",
+            "Peggy Seeger"
+          ]
+        },
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Ewan MacColl",
+            "Peggy Seeger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5adf44985542993a75d2646d",
+      "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+      "reference": "Crambidae",
+      "initial_stage_by_missing_title": {
+        "Indogrammodes": "absent_from_both_searches"
+      },
+      "followups": [
+        "world's seventh largest country by area"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Hilaroptera",
+          "exact": false,
+          "missing_support_titles": [
+            "Indogrammodes"
+          ]
+        },
+        {
+          "answer": "Hilaroptera",
+          "exact": false,
+          "missing_support_titles": [
+            "Indogrammodes"
+          ]
+        },
+        {
+          "answer": "Hilaroptera",
+          "exact": false,
+          "missing_support_titles": [
+            "Indogrammodes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a89372855429951533612e6",
+      "question": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?",
+      "reference": "6.213 km long",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "6.213 km",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "6.213 km",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "6.213 km",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5abd90545542996e802b47d7",
+      "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+      "reference": "Jaime Meline",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "El-P record executive"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "El-P",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "El-P",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "El-P",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5aba66c855429939ce03dcdb",
+      "question": "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+      "reference": "Walter Darwin Coy",
+      "initial_stage_by_missing_title": {
+        "Walter Coy": "absent_from_both_searches"
+      },
+      "followups": [
+        "Gunmen from Laredo narrator",
+        "Gunmen from Laredo cast"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Walter Coy"
+          ]
+        },
+        {
+          "answer": "Robert Knapp",
+          "exact": false,
+          "missing_support_titles": [
+            "Walter Coy"
+          ]
+        },
+        {
+          "answer": "Enric Valor i Vives",
+          "exact": false,
+          "missing_support_titles": [
+            "Walter Coy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ab381b155429969a97a816b",
+      "question": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",
+      "reference": "US 60",
+      "initial_stage_by_missing_title": {
+        "Morehead, Kentucky": "absent_from_both_searches"
+      },
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "U.S. Highway 60",
+          "exact": false,
+          "missing_support_titles": [
+            "Morehead, Kentucky"
+          ]
+        },
+        {
+          "answer": "U.S. Highway 60",
+          "exact": false,
+          "missing_support_titles": [
+            "Morehead, Kentucky"
+          ]
+        },
+        {
+          "answer": "U.S. Highway 60",
+          "exact": false,
+          "missing_support_titles": [
+            "Morehead, Kentucky"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac2a5d455429921a00ab01b",
+      "question": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical?",
+      "reference": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Hurt Locker The Musical music writer",
+        "current members of Metallica"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "James Hetfield, Lars Ulrich, Kirk Hammett, and Robert Trujillo",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Jaime St. James, Patrick Young, Pete Holmes, Bob Capka, and Brandon Cook",
+          "exact": false,
+          "missing_support_titles": [
+            "Metallica"
+          ]
+        },
+        {
+          "answer": "James Hetfield, Lars Ulrich, Kirk Hammett, and Robert Trujillo",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a7272eb5542997f827839d7",
+      "question": "How old is the female main protagonist of Catching Fire?",
+      "reference": "16-year-old",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Katniss Everdeen age"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "16",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "16",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "16",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ae3b4d05542992f92d82349",
+      "question": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?",
+      "reference": "Todd Phillips",
+      "initial_stage_by_missing_title": {
+        "Old School (film)": "outside_fusion_pool"
+      },
+      "followups": [
+        "Catch Me If You Can director release year"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Steven Spielberg",
+          "exact": false,
+          "missing_support_titles": [
+            "Old School (film)"
+          ]
+        },
+        {
+          "answer": "Tim Burton",
+          "exact": false,
+          "missing_support_titles": [
+            "Old School (film)"
+          ]
+        },
+        {
+          "answer": "Tim Burton",
+          "exact": false,
+          "missing_support_titles": [
+            "Old School (film)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a76a401554299373536012b",
+      "question": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",
+      "reference": "Carol Lawrence",
+      "initial_stage_by_missing_title": {
+        "Carol Lawrence": "absent_from_both_searches"
+      },
+      "followups": [],
+      "same_normalized_answer": false,
+      "previous_review": "ambiguous_or_annotation_issue",
+      "outcomes": [
+        {
+          "answer": "Eartha Kitt",
+          "exact": false,
+          "missing_support_titles": [
+            "Carol Lawrence"
+          ]
+        },
+        {
+          "answer": "Eartha Kitt",
+          "exact": false,
+          "missing_support_titles": [
+            "Carol Lawrence"
+          ]
+        },
+        {
+          "answer": "Earth Kitt",
+          "exact": false,
+          "missing_support_titles": [
+            "Carol Lawrence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ab5a2f85542997d4ad1f197",
+      "question": "What profession does Nicholas Ray and Elia Kazan have in common?",
+      "reference": "director",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "film director",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "film director",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "film director",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5abee5e25542994516f45473",
+      "question": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+      "reference": "The Joshua Tree",
+      "initial_stage_by_missing_title": {
+        "I Still Haven't Found What I'm Looking For": "absent_from_both_searches"
+      },
+      "followups": [
+        "The Chimes album tracklist"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "substantive_mismatch",
+      "outcomes": [
+        {
+          "answer": "The Chimes",
+          "exact": false,
+          "missing_support_titles": [
+            "I Still Haven't Found What I'm Looking For"
+          ]
+        },
+        {
+          "answer": "The Chimes",
+          "exact": false,
+          "missing_support_titles": [
+            "I Still Haven't Found What I'm Looking For"
+          ]
+        },
+        {
+          "answer": "The Chimes",
+          "exact": false,
+          "missing_support_titles": [
+            "I Still Haven't Found What I'm Looking For"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "question": "Who was born first, Francis Nethersole or Elizabeth Stuart?",
+      "reference": "Sir Francis Nethersole",
+      "initial_stage_by_missing_title": {
+        "Elizabeth Stuart, Queen of Bohemia": "outside_top_three"
+      },
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Francis Nethersole",
+          "exact": false,
+          "missing_support_titles": [
+            "Elizabeth Stuart, Queen of Bohemia"
+          ]
+        },
+        {
+          "answer": "Francis Nethersole",
+          "exact": false,
+          "missing_support_titles": [
+            "Elizabeth Stuart, Queen of Bohemia"
+          ]
+        },
+        {
+          "answer": "Francis Nethersole",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a74248855429929fddd83e5",
+      "question": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",
+      "reference": "Dennis Howard Marks",
+      "initial_stage_by_missing_title": {
+        "Howard Marks": "outside_fusion_pool"
+      },
+      "followups": [
+        "Welsh members of Psychedelic Shamanistic Institute died 10 April 2016",
+        "John Entwistle death date"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "John Entwistle",
+          "exact": false,
+          "missing_support_titles": [
+            "Howard Marks"
+          ]
+        },
+        {
+          "answer": "John Entwistle",
+          "exact": false,
+          "missing_support_titles": [
+            "Howard Marks"
+          ]
+        },
+        {
+          "answer": "John Entwistle",
+          "exact": false,
+          "missing_support_titles": [
+            "Howard Marks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5abd04f15542996e802b467e",
+      "question": "What male actor starred in The Messenger?",
+      "reference": "Robert Sheehan",
+      "initial_stage_by_missing_title": {
+        "Robert Sheehan": "absent_from_both_searches"
+      },
+      "followups": [
+        "actors in The Messenger 2009 film gender"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Ben Foster, Woody Harrelson, Steve Buscemi, Jena Malone, Robert Sheehan, Gaby Morlay, Jean Gabin, Mona Goya",
+          "exact": false,
+          "missing_support_titles": [
+            "Robert Sheehan"
+          ]
+        },
+        {
+          "answer": "Ben Foster, Woody Harrelson, Steve Buscemi, Jena Malone, Robert Sheehan, Gaby Morlay, Jean Gabin, Mona Goya",
+          "exact": false,
+          "missing_support_titles": [
+            "Robert Sheehan"
+          ]
+        },
+        {
+          "answer": "Ben Foster",
+          "exact": false,
+          "missing_support_titles": [
+            "Robert Sheehan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5addfe6c5542997dc790710e",
+      "question": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?",
+      "reference": "March 28, 1941",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "1941",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "1941",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "1941",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a74bdbf5542996c70cfadc7",
+      "question": "Lee Jun-fan played what character in \"The Green Hornet\" television series?",
+      "reference": "Kato",
+      "initial_stage_by_missing_title": {
+        "Bruce Lee": "outside_fusion_pool"
+      },
+      "followups": [
+        "Lee Jun-fan The Green Hornet"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Bruce Lee"
+          ]
+        },
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Bruce Lee"
+          ]
+        },
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Bruce Lee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a904e725542995651fb5118",
+      "question": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?",
+      "reference": "nine",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "nine weeks",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "nine weeks",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "nine",
+          "exact": true,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a73332b5542992359bc3287",
+      "question": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".",
+      "reference": "Victor John Mature",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Victor Mature",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Victor Mature",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Victor Mature",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ac52b495542994611c8b3de",
+      "question": "what is the connection between Peter O'Meara and Norman Dike?",
+      "reference": "Band of Brothers",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Peter O'Meara portrayed Norman Dike in the HBO miniseries \"Band of Brothers\"",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Peter O'Meara portrayed Norman Dike in the HBO miniseries \"Band of Brothers\"",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Peter O'Meara portrayed Norman Dike in the HBO miniseries \"Band of Brothers\"",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a72a00d5542991f9a20c53c",
+      "question": "Who developed the prototype pacemaker used by the 34th President of the USA?",
+      "reference": "R Adams Cowley",
+      "initial_stage_by_missing_title": {
+        "R Adams Cowley": "absent_from_both_searches"
+      },
+      "followups": [
+        "Leon Abrams Dwight Eisenhower pacemaker"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Leon Abrams and Ray Lightwood",
+          "exact": false,
+          "missing_support_titles": [
+            "R Adams Cowley"
+          ]
+        },
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "R Adams Cowley"
+          ]
+        },
+        {
+          "answer": "Earl Bakken",
+          "exact": false,
+          "missing_support_titles": [
+            "R Adams Cowley"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a822d4655429926c1cdae45",
+      "question": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?",
+      "reference": "Max Gail",
+      "initial_stage_by_missing_title": {
+        "Max Gail": "outside_top_three"
+      },
+      "followups": [
+        "Ron Glass D.C. Cab",
+        "Jim Moody D.C. Cab"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Jim Moody",
+          "exact": false,
+          "missing_support_titles": [
+            "Max Gail"
+          ]
+        },
+        {
+          "answer": "Max Gail",
+          "exact": true,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Max Gail",
+          "exact": true,
+          "missing_support_titles": [
+            "Max Gail"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ab9672655429970cfb8eabd",
+      "question": "Which industry do Richard Hawley and Chicago's Catherine belong to?",
+      "reference": "rock band",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "industry of musicians and bands"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "music industry",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "music industry",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "music industry",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5abbbd0f55429931dba144d5",
+      "question": "Maurice Hines and his brother were famous for what?",
+      "reference": "dancer Gregory Hines",
+      "initial_stage_by_missing_title": {
+        "Hot Feet": "absent_from_both_searches"
+      },
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "ambiguous_or_annotation_issue",
+      "outcomes": [
+        {
+          "answer": "dance",
+          "exact": false,
+          "missing_support_titles": [
+            "Hot Feet"
+          ]
+        },
+        {
+          "answer": "dance",
+          "exact": false,
+          "missing_support_titles": [
+            "Hot Feet"
+          ]
+        },
+        {
+          "answer": "dance",
+          "exact": false,
+          "missing_support_titles": [
+            "Hot Feet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac3e8c65542997ea680c993",
+      "question": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?",
+      "reference": "yes",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "length of New Orleans Outfall Canals",
+        "total length of 17th Street Canal"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "ambiguous_or_annotation_issue",
+      "outcomes": [
+        {
+          "answer": "no",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "no",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "no",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a74a3bd55429979e28829da",
+      "question": "Who invented the type of script used in autographs?",
+      "reference": "the Sumerians",
+      "initial_stage_by_missing_title": {
+        "Autograph (Assyriology)": "outside_fusion_pool",
+        "Cuneiform script": "outside_fusion_pool"
+      },
+      "followups": [
+        "invention of handwriting or cursive script",
+        "history of handwriting invention"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "no evidence",
+          "exact": false,
+          "missing_support_titles": [
+            "Autograph (Assyriology)",
+            "Cuneiform script"
+          ]
+        },
+        {
+          "answer": "no one",
+          "exact": false,
+          "missing_support_titles": [
+            "Autograph (Assyriology)",
+            "Cuneiform script"
+          ]
+        },
+        {
+          "answer": "no one",
+          "exact": false,
+          "missing_support_titles": [
+            "Autograph (Assyriology)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5add3b665542997545bbbcd2",
+      "question": "The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?",
+      "reference": "David Lyle Boren",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "David Boren Boren-McCurdy proposals 1992"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "David Boren",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "David Boren",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "David Boren",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "question": "Prince William, Duke of Gloucester and Prince George of Denmark, were eventually monarchs of which Kingdom?",
+      "reference": "Great Britain",
+      "initial_stage_by_missing_title": {
+        "Prince William, Duke of Gloucester": "outside_top_three"
+      },
+      "followups": [
+        "Prince George of Denmark monarch",
+        "Prince William of Gloucester monarch"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "England",
+          "exact": false,
+          "missing_support_titles": [
+            "Prince William, Duke of Gloucester"
+          ]
+        },
+        {
+          "answer": "Great Britain",
+          "exact": true,
+          "missing_support_titles": [
+            "Prince William, Duke of Gloucester"
+          ]
+        },
+        {
+          "answer": "Great Britain",
+          "exact": true,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a832d225542990548d0b1bc",
+      "question": "Where is the base of one of the three main British intelligence agencies?",
+      "reference": "Cheltenham",
+      "initial_stage_by_missing_title": {
+        "Government Communications Headquarters": "absent_from_both_searches"
+      },
+      "followups": [
+        "location of MI6 base",
+        "location of MI5 base"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "85 Albert Embankment in Vauxhall, a south western part of central London, on the bank of the River Thames beside Vauxhall Bridge.",
+          "exact": false,
+          "missing_support_titles": [
+            "Government Communications Headquarters"
+          ]
+        },
+        {
+          "answer": "Cheltenham",
+          "exact": true,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "85 Albert Embankment in Vauxhall, a south western part of central London",
+          "exact": false,
+          "missing_support_titles": [
+            "Government Communications Headquarters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a7a0d455542990783324e13",
+      "question": "When a Man Falls in Love, is a 2013 South Korean television series, starring Song Seung-heon, Shin Se-kyung, Chae Jung-an, and which South Korean actor, born on ?",
+      "reference": "July 5, 1984",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Yeon Woo-jin birth date"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Yeon Woo-jin, July 5, 1984",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Yeon Woo-jin, July 5, 1984",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Yeon Woo-jin",
+          "exact": false,
+          "missing_support_titles": [
+            "Yeon Woo-jin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5add85b65542997545bbbd61",
+      "question": "The Bass Rock Lighthouse was next to what Castle?",
+      "reference": "Tantallon Castle",
+      "initial_stage_by_missing_title": {
+        "Canty Bay": "absent_from_both_searches"
+      },
+      "followups": [],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "castle",
+          "exact": false,
+          "missing_support_titles": [
+            "Canty Bay"
+          ]
+        },
+        {
+          "answer": "castle",
+          "exact": false,
+          "missing_support_titles": [
+            "Canty Bay"
+          ]
+        },
+        {
+          "answer": "Bass Rock",
+          "exact": false,
+          "missing_support_titles": [
+            "Canty Bay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac1b7495542994ab5c67dd9",
+      "question": "What genre of music is the solo artist that contributed to Real Damage a variant of?",
+      "reference": "synth-pop",
+      "initial_stage_by_missing_title": {
+        "Electropop": "absent_from_both_searches"
+      },
+      "followups": [
+        "Tracy + the Plastics genre"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "substantive_mismatch",
+      "outcomes": [
+        {
+          "answer": "electropop",
+          "exact": false,
+          "missing_support_titles": [
+            "Electropop"
+          ]
+        },
+        {
+          "answer": "electropop",
+          "exact": false,
+          "missing_support_titles": [
+            "Electropop"
+          ]
+        },
+        {
+          "answer": "electropop",
+          "exact": false,
+          "missing_support_titles": [
+            "Electropop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ae27edc5542992decbdcd2d",
+      "question": "Jake David Shapiro was best know for being the screenwriter of a film directed by who?",
+      "reference": "Roger Christian",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Battlefield Earth director"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Frank Oz",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Frank Oz",
+          "exact": false,
+          "missing_support_titles": [
+            "Battlefield Earth (film)"
+          ]
+        },
+        {
+          "answer": "Frank Oz",
+          "exact": false,
+          "missing_support_titles": [
+            "Battlefield Earth (film)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a84918e5542990548d0b2cf",
+      "question": "What book contains a poem which, along with \"Beowulf\" and the \"Anglo-Saxon Chronicle\", preserves a legendary list of the kings of the Angles?",
+      "reference": "Exeter Book",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Widsith manuscript"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "substantive_mismatch",
+      "outcomes": [
+        {
+          "answer": "Widsith",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Widsith",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Widsith",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ab93287554299753720f78f",
+      "question": "What type of vegetation does Kniphofia and Baptisia have in common?",
+      "reference": "plant",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "herbaceous",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "herbaceous",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "herbaceous",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ae2e27155429928c423952a",
+      "question": "What is the length of the River which has Wild Horse Creek as a tributary ?",
+      "reference": "375 mi long",
+      "initial_stage_by_missing_title": {
+        "Powder River (Wyoming and Montana)": "absent_from_both_searches"
+      },
+      "followups": [
+        "Kootenay River length"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "781 km",
+          "exact": false,
+          "missing_support_titles": [
+            "Powder River (Wyoming and Montana)"
+          ]
+        },
+        {
+          "answer": "781 km",
+          "exact": false,
+          "missing_support_titles": [
+            "Powder River (Wyoming and Montana)"
+          ]
+        },
+        {
+          "answer": "781 km",
+          "exact": false,
+          "missing_support_titles": [
+            "Powder River (Wyoming and Montana)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "question": "Which American college that has sent students to Centre for Medieval and Renaissance Studies was founded in 1874?",
+      "reference": "St. Olaf College",
+      "initial_stage_by_missing_title": {
+        "St. Olaf College": "outside_fusion_pool"
+      },
+      "followups": [
+        "Macalester College founded year",
+        "University of Georgia founded year"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Macalester College",
+          "exact": false,
+          "missing_support_titles": [
+            "St. Olaf College"
+          ]
+        },
+        {
+          "answer": "St. Olaf College",
+          "exact": true,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "St. Olaf College",
+          "exact": true,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ae3cf7e5542990afbd1e1e2",
+      "question": "what is the 3112 acre Pennsylvania state park that took over 11,000 to make due to the wave action of lake Erie called?",
+      "reference": "Presque Isle",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Presque Isle State Park",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Presque Isle State Park",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Presque Isle State Park",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5adffc93554299025d62a39f",
+      "question": "Teri W. Odom is a member of a scientific journal first published in 2007 by who?",
+      "reference": "the American Chemical Society",
+      "initial_stage_by_missing_title": {
+        "ACS Nano": "outside_fusion_pool"
+      },
+      "followups": [
+        "Teri W. Odom Journal of Earthquake and Tsunami"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "World Scientific",
+          "exact": false,
+          "missing_support_titles": [
+            "ACS Nano"
+          ]
+        },
+        {
+          "answer": "American Chemical Society",
+          "exact": true,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "American Chemical Society",
+          "exact": true,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5adccafb5542992c1e3a2401",
+      "question": "Who chaired the ceremony in which the film written by Canet and Philippe Lefebvre won the award for Best Film?",
+      "reference": "Isabelle Mergault",
+      "initial_stage_by_missing_title": {
+        "12th Lumières Awards": "outside_top_three"
+      },
+      "followups": [
+        "2007 César Awards chair"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Claude Brasseur",
+          "exact": false,
+          "missing_support_titles": [
+            "12th Lumières Awards"
+          ]
+        },
+        {
+          "answer": "Claude Brasseur",
+          "exact": false,
+          "missing_support_titles": [
+            "12th Lumières Awards"
+          ]
+        },
+        {
+          "answer": "Guillaume Canet",
+          "exact": false,
+          "missing_support_titles": [
+            "12th Lumières Awards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac3bb805542993915413909",
+      "question": "The Developing Communities Project's first executive director was which former President?",
+      "reference": "Barack Hussein Obama II",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Barack Obama"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Barack Obama",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Barack Obama",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Barack Obama",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a77a0205542995d83181225",
+      "question": "Throne of Glass is a young adult high fantasy novel series, by which bestselling American fantasy author?",
+      "reference": "Sarah Janet Maas",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Sarah J. Maas",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Sarah J. Maas",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Sarah J. Maas",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a8a45f05542996c9b8d5e89",
+      "question": "\"Let Me Out\" is a song released as the fifth single from what band's fifth studio album \"Humanz\" which was recorded in London, Paris, New York City, Chicago, and Jamaica ?",
+      "reference": "alternative rock virtual band Gorillaz",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Gorillaz",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Gorillaz",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Gorillaz",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "question": "Up to how far off can the Deal Timeball be from Coordinated Universal Time?",
+      "reference": "0.9 s.",
+      "initial_stage_by_missing_title": {
+        "Greenwich Mean Time": "outside_fusion_pool"
+      },
+      "followups": [
+        "Deal Timeball time difference UTC",
+        "Deal Timeball GMT offset"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "1 second",
+          "exact": false,
+          "missing_support_titles": [
+            "Greenwich Mean Time"
+          ]
+        },
+        {
+          "answer": "1 second",
+          "exact": false,
+          "missing_support_titles": [
+            "Greenwich Mean Time"
+          ]
+        },
+        {
+          "answer": "1 second",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5add67b05542995b365fab2a",
+      "question": "What nationality was a  historical drama film directed by?",
+      "reference": "Argentine",
+      "initial_stage_by_missing_title": {
+        "Jauja (film)": "absent_from_both_searches",
+        "Lisandro Alonso": "absent_from_both_searches"
+      },
+      "followups": [
+        "nationality of Roman Polanski",
+        "nationality of Steven Spielberg"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "British-American",
+          "exact": false,
+          "missing_support_titles": [
+            "Jauja (film)",
+            "Lisandro Alonso"
+          ]
+        },
+        {
+          "answer": "British-American",
+          "exact": false,
+          "missing_support_titles": [
+            "Jauja (film)",
+            "Lisandro Alonso"
+          ]
+        },
+        {
+          "answer": "British-American",
+          "exact": false,
+          "missing_support_titles": [
+            "Jauja (film)",
+            "Lisandro Alonso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "question": "Who has more scope of profession, Richard Ford or Robert E. Howard?",
+      "reference": "Richard Ford",
+      "initial_stage_by_missing_title": {
+        "Richard Ford": "outside_fusion_pool"
+      },
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "ambiguous_or_annotation_issue",
+      "outcomes": [
+        {
+          "answer": "Robert E. Howard",
+          "exact": false,
+          "missing_support_titles": [
+            "Richard Ford"
+          ]
+        },
+        {
+          "answer": "Robert E. Howard",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Robert E. Howard",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5adf1bf75542993344016bd9",
+      "question": "Canton Road Station was a planned railway station on the Kowloon Southern Link of West Rail Line, that was to run beneath a large shopping mall located where?",
+      "reference": "Tsim Sha Tsui, Hong Kong",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Harbour City location"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Tsim Sha Tsui",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Tsim Sha Tsui",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Tsim Sha Tsui",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ab90af655429916710eb0ec",
+      "question": "The mother of the vice chair of Hillary Clinton's 2016 campaign for President is the director of what institue?",
+      "reference": "Institute of Muslim Minority Affairs",
+      "initial_stage_by_missing_title": {
+        "Institute of Muslim Minority Affairs": "absent_from_both_searches"
+      },
+      "followups": [
+        "Dorothy Howell Rodham director",
+        "Dorothy Howell Rodham director of institute"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Institute of Muslim Minority Affairs"
+          ]
+        },
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": [
+            "Institute of Muslim Minority Affairs"
+          ]
+        },
+        {
+          "answer": "Clinton Foundation",
+          "exact": false,
+          "missing_support_titles": [
+            "Institute of Muslim Minority Affairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5adf698f5542993a75d264e2",
+      "question": "Who directed a film that included Sarah Manninen?",
+      "reference": "Martha Coolidge",
+      "initial_stage_by_missing_title": {
+        "The Prince and Me": "absent_from_both_searches"
+      },
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "ambiguous_or_annotation_issue",
+      "outcomes": [
+        {
+          "answer": "Greg White",
+          "exact": false,
+          "missing_support_titles": [
+            "The Prince and Me"
+          ]
+        },
+        {
+          "answer": "Greg White",
+          "exact": false,
+          "missing_support_titles": [
+            "The Prince and Me"
+          ]
+        },
+        {
+          "answer": "Greg White",
+          "exact": false,
+          "missing_support_titles": [
+            "The Prince and Me"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ae753b75542997b22f6a6db",
+      "question": "Jayantabhai Ki Luv Story includes a lead role for the film actress and model who is a native of what city?",
+      "reference": "Bihar",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Neha Sharma birthplace"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "ambiguous_or_annotation_issue",
+      "outcomes": [
+        {
+          "answer": "Bhagalpur",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Bhagalpur",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Bhagalpur",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a77251055429966f1a36ca5",
+      "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+      "reference": "Meadowbank Gold Mine",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Meadowbank Gold Mine current value production"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": "ambiguous_or_annotation_issue",
+      "outcomes": [
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "unknown",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Temagami-Lorrain Mine",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ac36a07554299218029dbd5",
+      "question": "Which city is the American rock band, that released their album on March 19, 2012, from?",
+      "reference": "Albuquerque, New Mexico",
+      "initial_stage_by_missing_title": {
+        "Port of Morrow (album)": "absent_from_both_searches",
+        "The Shins": "absent_from_both_searches"
+      },
+      "followups": [
+        "album released March 19 2012 rock band",
+        "album released March 19 2012"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Brooklyn",
+          "exact": false,
+          "missing_support_titles": [
+            "Port of Morrow (album)",
+            "The Shins"
+          ]
+        },
+        {
+          "answer": "New York City",
+          "exact": false,
+          "missing_support_titles": [
+            "Port of Morrow (album)",
+            "The Shins"
+          ]
+        },
+        {
+          "answer": "New York City",
+          "exact": false,
+          "missing_support_titles": [
+            "Port of Morrow (album)",
+            "The Shins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac141dd5542991316484a9b",
+      "question": "The End of the Innocence was a single by which former member of the Eagles?",
+      "reference": "Donald Hugh Henley",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Don Henley",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Don Henley",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Don Henley",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a73f2265542993a88ae2ea9",
+      "question": "Who won a Nobel Prize in 1943 and is associated with Max Volmer?",
+      "reference": "Otto Stern",
+      "initial_stage_by_missing_title": {
+        "Otto Stern": "outside_fusion_pool"
+      },
+      "followups": [
+        "1943 Nobel Prize in Chemistry Max Volmer",
+        "1943 Nobel Prize in Chemistry"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "no one",
+          "exact": false,
+          "missing_support_titles": [
+            "Otto Stern"
+          ]
+        },
+        {
+          "answer": "Otto Stern",
+          "exact": true,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Otto Stern",
+          "exact": true,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a7cbd7c554299452d57b9e6",
+      "question": "Who was born first Neil LaBute or H. Bruce Humberstone?",
+      "reference": "H. Bruce \"Lucky\" Humberstone",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "H. Bruce Humberstone",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "H. Bruce Humberstone",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "H. Bruce Humberstone",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ab265de5542993be8fa9901",
+      "question": "Jonas Hummels is the younger brother of a German professional footballer who plays for the German national team, and who else?",
+      "reference": "Bayern Munich",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Jonas Hummels siblings"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Jonas Hummels is the younger brother of Mats Hummels and Mesut Özil.",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Mats Hummels",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Hermann Hummels",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a78ec67554299148911f9a1",
+      "question": "Which of the following is best known for publicly championing a terminal patient's right to die via physician-assisted suicide: Christy Canyon or Jack Kevorkian?",
+      "reference": "Jacob \"Jack\" Kevorkian",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Jack Kevorkian",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Jack Kevorkian",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Jack Kevorkian",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ae6e5d65542992ae0d163a1",
+      "question": "Who is the mother of the prince that had allegations made against him related to the lawsuit \"Two Jane Does v US\"?",
+      "reference": "Queen Elizabeth II",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Prince Andrew mother"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Princess Alice of Battenberg",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Queen Elizabeth II",
+          "exact": true,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Diana, Princess of Wales",
+          "exact": false,
+          "missing_support_titles": [
+            "Prince Andrew, Duke of York"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ab9149d5542991b5579f0e6",
+      "question": "Which airport is closer to Cleaveland, Ohio, Luis Muñoz Marín International Airport or Rickenbacker International Airport?",
+      "reference": "Rickenbacker International Airport",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "substantive_mismatch",
+      "outcomes": [
+        {
+          "answer": "neither",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "neither",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "neither",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ab5e4d0554299494045f0a7",
+      "question": "Jinchang and Liling, are located in which country?",
+      "reference": "China",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "People's Republic of China",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "People's Republic of China",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "People's Republic of China",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ab71f385542993667793f41",
+      "question": "What type of vegetation does Fothergilla and Clerodendrum have in common?",
+      "reference": "plants",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "flowering plants",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "flowering plants",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "flowering plants",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a846f395542990548d0b2b8",
+      "question": "What actor portrayed a character in a television series about a fictional race of superhumans appearing in American comic books published by Marvel Comics?",
+      "reference": "Kenneth \"Ken\" Leung",
+      "initial_stage_by_missing_title": {
+        "Ken Leung": "absent_from_both_searches"
+      },
+      "followups": [
+        "Marvel Comics superhuman TV series actors",
+        "Clark Gregg Marvel TV series"
+      ],
+      "same_normalized_answer": false,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Clark Gregg",
+          "exact": false,
+          "missing_support_titles": [
+            "Ken Leung"
+          ]
+        },
+        {
+          "answer": "Ken Leung",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Ken Leung, Anson Mount, and Iwan Rheon",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5ac13d745542991316484a91",
+      "question": "What comic book published the female superhero created by J. H. Williams III?",
+      "reference": "DC Comics",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "J. H. Williams III creator Batwoman"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "Chase",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Chase",
+          "exact": false,
+          "missing_support_titles": [
+            "Batwoman"
+          ]
+        },
+        {
+          "answer": "Chase",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a7d24f1554299452d57bb21",
+      "question": "What country of origin does Nick Kroll and Get Him to the Greek have in common?",
+      "reference": "American",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "United States",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "United States",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "United States",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5aba04fb55429939ce03dc54",
+      "question": "Toronto's Insight Sports is partially owned by what Canadian businessman?",
+      "reference": "Lawrence M. Tanenbaum",
+      "initial_stage_by_missing_title": {},
+      "followups": [
+        "Larry Tanenbaum Canadian businessman"
+      ],
+      "same_normalized_answer": true,
+      "previous_review": "likely_wording_or_alias",
+      "outcomes": [
+        {
+          "answer": "Larry Tanenbaum",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Larry Tanenbaum",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "Larry Tanenbaum",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    },
+    {
+      "id": "5a79f2185542996a35c1703d",
+      "question": "Who was born first George Marshall or Allan Dwan ?",
+      "reference": "Allan Dwan",
+      "initial_stage_by_missing_title": {},
+      "followups": [],
+      "same_normalized_answer": true,
+      "previous_review": null,
+      "outcomes": [
+        {
+          "answer": "George Marshall",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "George Marshall",
+          "exact": false,
+          "missing_support_titles": []
+        },
+        {
+          "answer": "George Marshall",
+          "exact": false,
+          "missing_support_titles": []
+        }
+      ]
+    }
+  ]
+}

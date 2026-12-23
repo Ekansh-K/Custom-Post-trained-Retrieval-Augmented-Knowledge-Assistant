@@ -1,0 +1,1464 @@
+{
+  "scope": "Development only. Run indices start at zero. The upper bound uses annotated titles. Fixed follow-up trials use no labels for selection and generate no answers.",
+  "max_passages": 9,
+  "runs": [
+    {
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 3,
+      "sha256": "8f93c99ca63422fd27e1e9feed5ffb94c063fd65ef459ef260521394184a7b9a"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 5,
+      "sha256": "13b9b47880a4fa38a942a49aebcba867b2c663ec7664780f3f4619929141c8a1"
+    }
+  ],
+  "totals": {
+    "initial": 5,
+    "same_query": 0,
+    "new_query": 5,
+    "incomplete": 21,
+    "questions": 256,
+    "incomplete_misses": 31,
+    "complete_before_any_cap": 10,
+    "complete_in_any_run": 10,
+    "exact_in_any_run": 6,
+    "exact_and_complete_in_same_run": 6
+  },
+  "fixed_followups": {
+    "default": {
+      "complete": 205,
+      "gains": 0,
+      "gains_on_misses": 0,
+      "losses": 0,
+      "sentences_gained": 0,
+      "sentences_lost": 0,
+      "passages": 1081,
+      "questions_truncated": 0,
+      "passages_dropped": 0,
+      "sentences_lost_to_limit": 0
+    },
+    "initial_40_3": {
+      "complete": 208,
+      "gains": 4,
+      "gains_on_misses": 2,
+      "losses": 1,
+      "sentences_gained": 4,
+      "sentences_lost": 1,
+      "passages": 1078,
+      "questions_truncated": 0,
+      "passages_dropped": 0,
+      "sentences_lost_to_limit": 0
+    },
+    "initial_40_5": {
+      "complete": 217,
+      "gains": 12,
+      "gains_on_misses": 5,
+      "losses": 0,
+      "sentences_gained": 15,
+      "sentences_lost": 0,
+      "passages": 1550,
+      "questions_truncated": 13,
+      "passages_dropped": 16,
+      "sentences_lost_to_limit": 0
+    },
+    "append_40_5": {
+      "complete": 214,
+      "gains": 9,
+      "gains_on_misses": 4,
+      "losses": 0,
+      "sentences_gained": 12,
+      "sentences_lost": 0,
+      "passages": 1566,
+      "questions_truncated": 14,
+      "passages_dropped": 19,
+      "sentences_lost_to_limit": 3
+    }
+  },
+  "incomplete_misses": [
+    {
+      "id": "5a82171f5542990a1d231f4a",
+      "question": "What nationality was James Henry Miller's wife?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Ewan MacColl",
+          0
+        ],
+        [
+          "Peggy Seeger",
+          0
+        ],
+        [
+          "Peggy Seeger",
+          1
+        ]
+      ],
+      "still_missing": [
+        [
+          "Ewan MacColl",
+          0
+        ],
+        [
+          "Peggy Seeger",
+          0
+        ],
+        [
+          "Peggy Seeger",
+          1
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "James Henry Miller wife",
+          "James Henry Miller family"
+        ],
+        [
+          "James Henry Miller wife",
+          "James Henry Miller family"
+        ],
+        [
+          "James Henry Miller wife",
+          "James Henry Miller wife nationality"
+        ]
+      ]
+    },
+    {
+      "id": "5adf44985542993a75d2646d",
+      "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Indogrammodes",
+          0
+        ],
+        [
+          "Indogrammodes",
+          1
+        ]
+      ],
+      "still_missing": [
+        [
+          "Indogrammodes",
+          0
+        ],
+        [
+          "Indogrammodes",
+          1
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "world's seventh largest country by area"
+        ],
+        [
+          "world's seventh largest country by area"
+        ],
+        [
+          "world's seventh largest country by area",
+          "moth genera found in India"
+        ]
+      ]
+    },
+    {
+      "id": "5aba66c855429939ce03dcdb",
+      "question": "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Walter Coy",
+          0
+        ],
+        [
+          "Walter Coy",
+          1
+        ]
+      ],
+      "still_missing": [
+        [
+          "Walter Coy",
+          0
+        ],
+        [
+          "Walter Coy",
+          1
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Gunmen from Laredo narrator",
+          "Gunmen from Laredo cast"
+        ],
+        [
+          "Frontier Louis L'Amour narrator",
+          "Frontier Louis L'Amour narrator"
+        ],
+        [
+          "Gunmen from Laredo narrator"
+        ]
+      ]
+    },
+    {
+      "id": "5ab381b155429969a97a816b",
+      "question": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Morehead, Kentucky",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Morehead, Kentucky",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "5ae3b4d05542992f92d82349",
+      "question": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Old School (film)",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Old School (film)",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Catch Me If You Can director release year"
+        ],
+        [
+          "Big Fish filming locations Quality Cafe"
+        ],
+        [
+          "Big Fish filming locations",
+          "Hollywood Homicide filming locations"
+        ]
+      ]
+    },
+    {
+      "id": "5a76a401554299373536012b",
+      "question": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Carol Lawrence",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Carol Lawrence",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "5abee5e25542994516f45473",
+      "question": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "I Still Haven't Found What I'm Looking For",
+          0
+        ],
+        [
+          "I Still Haven't Found What I'm Looking For",
+          1
+        ]
+      ],
+      "still_missing": [
+        [
+          "I Still Haven't Found What I'm Looking For",
+          0
+        ],
+        [
+          "I Still Haven't Found What I'm Looking For",
+          1
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "The Chimes album tracklist"
+        ],
+        [
+          "The Chimes album tracklist"
+        ],
+        [
+          "The Chimes album tracklist"
+        ]
+      ]
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "question": "Who was born first, Francis Nethersole or Elizabeth Stuart?",
+      "source": "initial",
+      "missing_before": [
+        [
+          "Elizabeth Stuart, Queen of Bohemia",
+          0
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        2
+      ],
+      "exact_runs": [],
+      "followups": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "5a74248855429929fddd83e5",
+      "question": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Howard Marks",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Howard Marks",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Welsh members of Psychedelic Shamanistic Institute died 10 April 2016",
+          "John Entwistle death date"
+        ],
+        [
+          "Welsh members of Psychedelic Shamanistic Institute died 10 April 2016",
+          "John Entwistle death date"
+        ],
+        [
+          "Meic Stevens death date",
+          "Meic Stevens death date 2016"
+        ]
+      ]
+    },
+    {
+      "id": "5abd04f15542996e802b467e",
+      "question": "What male actor starred in The Messenger?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Robert Sheehan",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Robert Sheehan",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "actors in The Messenger 2009 film gender"
+        ],
+        [
+          "actors in The Messenger 2009 film gender"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "5a74bdbf5542996c70cfadc7",
+      "question": "Lee Jun-fan played what character in \"The Green Hornet\" television series?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Bruce Lee",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Bruce Lee",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Lee Jun-fan The Green Hornet"
+        ],
+        [
+          "Lee Jun-fan The Green Hornet"
+        ],
+        [
+          "Lee Jun-fan The Green Hornet"
+        ]
+      ]
+    },
+    {
+      "id": "5a72a00d5542991f9a20c53c",
+      "question": "Who developed the prototype pacemaker used by the 34th President of the USA?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "R Adams Cowley",
+          0
+        ],
+        [
+          "R Adams Cowley",
+          7
+        ]
+      ],
+      "still_missing": [
+        [
+          "R Adams Cowley",
+          0
+        ],
+        [
+          "R Adams Cowley",
+          7
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Leon Abrams Dwight Eisenhower pacemaker"
+        ],
+        [
+          "Dwight D. Eisenhower pacemaker developer",
+          "Eisenhower pacemaker inventor"
+        ],
+        [
+          "Eisenhower pacemaker"
+        ]
+      ]
+    },
+    {
+      "id": "5a822d4655429926c1cdae45",
+      "question": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?",
+      "source": "new_query",
+      "missing_before": [
+        [
+          "Max Gail",
+          1
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        1
+      ],
+      "exact_runs": [
+        1,
+        2
+      ],
+      "followups": [
+        [
+          "Ron Glass D.C. Cab",
+          "Jim Moody D.C. Cab"
+        ],
+        [
+          "Barney Miller cast list",
+          "Max Gail Barney Miller"
+        ],
+        [
+          "D.C. Cab cast Barney Miller cast overlap",
+          "D.C. Cab cast list"
+        ]
+      ]
+    },
+    {
+      "id": "5abbbd0f55429931dba144d5",
+      "question": "Maurice Hines and his brother were famous for what?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Hot Feet",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Hot Feet",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [],
+        [],
+        [
+          "Maurice Hines and Gregory Hines famous for"
+        ]
+      ]
+    },
+    {
+      "id": "5a74a3bd55429979e28829da",
+      "question": "Who invented the type of script used in autographs?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Autograph (Assyriology)",
+          0
+        ],
+        [
+          "Cuneiform script",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Autograph (Assyriology)",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "invention of handwriting or cursive script",
+          "history of handwriting invention"
+        ],
+        [
+          "invention of handwriting or cursive script"
+        ],
+        [
+          "invention of handwriting script",
+          "who invented handwriting"
+        ]
+      ]
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "question": "Prince William, Duke of Gloucester and Prince George of Denmark, were eventually monarchs of which Kingdom?",
+      "source": "initial",
+      "missing_before": [
+        [
+          "Prince William, Duke of Gloucester",
+          0
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        2
+      ],
+      "exact_runs": [
+        1,
+        2
+      ],
+      "followups": [
+        [
+          "Prince George of Denmark monarch",
+          "Prince William of Gloucester monarch"
+        ],
+        [
+          "Prince George of Denmark monarch",
+          "Prince William of Gloucester monarch"
+        ],
+        [
+          "Prince George of Denmark monarch",
+          "Prince William, Duke of Gloucester monarch"
+        ]
+      ]
+    },
+    {
+      "id": "5a832d225542990548d0b1bc",
+      "question": "Where is the base of one of the three main British intelligence agencies?",
+      "source": "new_query",
+      "missing_before": [
+        [
+          "Government Communications Headquarters",
+          0
+        ],
+        [
+          "Government Communications Headquarters",
+          1
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        1
+      ],
+      "exact_runs": [
+        1
+      ],
+      "followups": [
+        [
+          "location of MI6 base",
+          "location of MI5 base"
+        ],
+        [
+          "MI5 headquarters location",
+          "GCHQ headquarters location"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "5add85b65542997545bbbd61",
+      "question": "The Bass Rock Lighthouse was next to what Castle?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Canty Bay",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Canty Bay",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "5ac1b7495542994ab5c67dd9",
+      "question": "What genre of music is the solo artist that contributed to Real Damage a variant of?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Electropop",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Electropop",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Tracy + the Plastics genre"
+        ],
+        [
+          "Tracy + the Plastics genre"
+        ],
+        [
+          "Tracy + the Plastics genre"
+        ]
+      ]
+    },
+    {
+      "id": "5ae2e27155429928c423952a",
+      "question": "What is the length of the River which has Wild Horse Creek as a tributary ?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Powder River (Wyoming and Montana)",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Powder River (Wyoming and Montana)",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Kootenay River length"
+        ],
+        [
+          "Kootenay River length"
+        ],
+        [
+          "Kootenay River length"
+        ]
+      ]
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "question": "Which American college that has sent students to Centre for Medieval and Renaissance Studies was founded in 1874?",
+      "source": "initial",
+      "missing_before": [
+        [
+          "St. Olaf College",
+          1
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        1,
+        2
+      ],
+      "exact_runs": [
+        1,
+        2
+      ],
+      "followups": [
+        [
+          "Macalester College founded year",
+          "University of Georgia founded year"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "5adffc93554299025d62a39f",
+      "question": "Teri W. Odom is a member of a scientific journal first published in 2007 by who?",
+      "source": "new_query",
+      "missing_before": [
+        [
+          "ACS Nano",
+          0
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        1,
+        2
+      ],
+      "exact_runs": [
+        1,
+        2
+      ],
+      "followups": [
+        [
+          "Teri W. Odom Journal of Earthquake and Tsunami"
+        ],
+        [
+          "publication year ACS Nano Chemical Physics Letters Journal of Physical Chemistry Nano Letters"
+        ],
+        [
+          "publication year ACS Nano Chemical Physics Letters Journal of Physical Chemistry Nano Letters"
+        ]
+      ]
+    },
+    {
+      "id": "5adccafb5542992c1e3a2401",
+      "question": "Who chaired the ceremony in which the film written by Canet and Philippe Lefebvre won the award for Best Film?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "12th Lumières Awards",
+          1
+        ],
+        [
+          "12th Lumières Awards",
+          2
+        ]
+      ],
+      "still_missing": [
+        [
+          "12th Lumières Awards",
+          1
+        ],
+        [
+          "12th Lumières Awards",
+          2
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "2007 César Awards chair"
+        ],
+        [
+          "2007 César Awards chair"
+        ],
+        [
+          "32nd César Awards chair"
+        ]
+      ]
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "question": "Up to how far off can the Deal Timeball be from Coordinated Universal Time?",
+      "source": "initial",
+      "missing_before": [
+        [
+          "Greenwich Mean Time",
+          2
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        2
+      ],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Deal Timeball time difference UTC",
+          "Deal Timeball GMT offset"
+        ],
+        [
+          "Deal Timeball accuracy UTC",
+          "Deal Timeball time signal accuracy"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "5add67b05542995b365fab2a",
+      "question": "What nationality was a  historical drama film directed by?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Jauja (film)",
+          0
+        ],
+        [
+          "Lisandro Alonso",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Jauja (film)",
+          0
+        ],
+        [
+          "Lisandro Alonso",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "nationality of Roman Polanski",
+          "nationality of Steven Spielberg"
+        ],
+        [
+          "nationality of Roman Polanski",
+          "nationality of Steven Spielberg"
+        ],
+        [
+          "nationality of Roman Polanski",
+          "nationality of Steven Spielberg"
+        ]
+      ]
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "question": "Who has more scope of profession, Richard Ford or Robert E. Howard?",
+      "source": "initial",
+      "missing_before": [
+        [
+          "Richard Ford",
+          0
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        1,
+        2
+      ],
+      "exact_runs": [],
+      "followups": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "5ab90af655429916710eb0ec",
+      "question": "The mother of the vice chair of Hillary Clinton's 2016 campaign for President is the director of what institue?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Institute of Muslim Minority Affairs",
+          0
+        ],
+        [
+          "Institute of Muslim Minority Affairs",
+          2
+        ]
+      ],
+      "still_missing": [
+        [
+          "Institute of Muslim Minority Affairs",
+          0
+        ],
+        [
+          "Institute of Muslim Minority Affairs",
+          2
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Dorothy Howell Rodham director",
+          "Dorothy Howell Rodham director of institute"
+        ],
+        [
+          "Dorothy Howell Rodham director",
+          "Dorothy Howell Rodham director of institute"
+        ],
+        [
+          "Dorothy Howell Rodham director institution",
+          "Dorothy Howell Rodham director"
+        ]
+      ]
+    },
+    {
+      "id": "5adf698f5542993a75d264e2",
+      "question": "Who directed a film that included Sarah Manninen?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "The Prince and Me",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "The Prince and Me",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "5ac36a07554299218029dbd5",
+      "question": "Which city is the American rock band, that released their album on March 19, 2012, from?",
+      "source": "incomplete",
+      "missing_before": [
+        [
+          "Port of Morrow (album)",
+          0
+        ],
+        [
+          "Port of Morrow (album)",
+          1
+        ],
+        [
+          "The Shins",
+          0
+        ]
+      ],
+      "still_missing": [
+        [
+          "Port of Morrow (album)",
+          0
+        ],
+        [
+          "Port of Morrow (album)",
+          1
+        ],
+        [
+          "The Shins",
+          0
+        ]
+      ],
+      "complete_runs": [],
+      "exact_runs": [],
+      "followups": [
+        [
+          "album released March 19 2012 rock band",
+          "album released March 19 2012"
+        ],
+        [
+          "album released March 19 2012 rock band"
+        ],
+        [
+          "album released March 19 2012 rock band",
+          "album released March 19 2012 rock band city"
+        ]
+      ]
+    },
+    {
+      "id": "5a73f2265542993a88ae2ea9",
+      "question": "Who won a Nobel Prize in 1943 and is associated with Max Volmer?",
+      "source": "new_query",
+      "missing_before": [
+        [
+          "Otto Stern",
+          1
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        1,
+        2
+      ],
+      "exact_runs": [
+        1,
+        2
+      ],
+      "followups": [
+        [
+          "1943 Nobel Prize in Chemistry Max Volmer",
+          "1943 Nobel Prize in Chemistry"
+        ],
+        [
+          "Nobel Prize 1943 winner",
+          "Max Volmer Otto Stern"
+        ],
+        [
+          "Max Volmer Nobel Prize year",
+          "Nobel Prize winners 1943"
+        ]
+      ]
+    },
+    {
+      "id": "5a846f395542990548d0b2b8",
+      "question": "What actor portrayed a character in a television series about a fictional race of superhumans appearing in American comic books published by Marvel Comics?",
+      "source": "new_query",
+      "missing_before": [
+        [
+          "Ken Leung",
+          0
+        ],
+        [
+          "Ken Leung",
+          1
+        ]
+      ],
+      "still_missing": [],
+      "complete_runs": [
+        1,
+        2
+      ],
+      "exact_runs": [],
+      "followups": [
+        [
+          "Marvel Comics superhuman TV series actors",
+          "Clark Gregg Marvel TV series"
+        ],
+        [
+          "Marvel Comics superhuman TV series actors",
+          "Marvel TV series Inhumans actor"
+        ],
+        [
+          "actor portrayed Inhumans television series"
+        ]
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Elizabeth Stuart, Queen of Bohemia",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Elizabeth Stuart, Queen of Bohemia",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Prince William, Duke of Gloucester",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Prince William, Duke of Gloucester",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab42ebd5542992339550047",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bob Barker",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab42ebd5542992339550047",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bob Barker",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "2001 Asian Junior Athletics Championships",
+          0
+        ],
+        [
+          "2001 Asian Junior Athletics Championships",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "2001 Asian Junior Athletics Championships",
+          0
+        ],
+        [
+          "2001 Asian Junior Athletics Championships",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae0fcb855429945ae959492",
+      "trial": "initial_40_3",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Anna Kournikova",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae0fcb855429945ae959492",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Anna Kournikova",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "trial": "initial_40_3",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "St. Olaf College",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "St. Olaf College",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abb06bc554299232ef4a3bb",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bundestag (Berlin U-Bahn)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abb06bc554299232ef4a3bb",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bundestag (Berlin U-Bahn)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Greenwich Mean Time",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Greenwich Mean Time",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "trial": "initial_40_3",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Richard Ford",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Richard Ford",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Richard Ford",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab808755542990e739ec7f2",
+      "trial": "initial_40_3",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "The Hunchback of Notre Dame (1996 film)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab808755542990e739ec7f2",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "The Hunchback of Notre Dame (1996 film)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab808755542990e739ec7f2",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "The Hunchback of Notre Dame (1996 film)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a817221554299260e20a28d",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Word of Mouth (The Wanted album)",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5addc8765542997dc7907022",
+      "trial": "initial_40_3",
+      "baseline_exact": true,
+      "gained": [],
+      "lost": [
+        [
+          "Peter F. Paul",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "5ae5e2285542996de7b71a5a",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Howard Sings Ashman",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae5e2285542996de7b71a5a",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Howard Sings Ashman",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Hannibal Lecter",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Hannibal Lecter",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Henry Bacon",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Henry Bacon",
+          0
+        ]
+      ],
+      "lost": []
+    }
+  ]
+}

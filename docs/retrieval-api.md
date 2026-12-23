@@ -2,7 +2,7 @@
 
 The API exposes the verified HotpotQA retrieval pipeline over HTTP. It loads BGE, the cross-encoder, and the BM25 index once at startup, then serves initial and follow-up searches from the prepared Qdrant collection.
 
-It returns three ranked source passages with stable IDs and source URLs. Optional [original Qwen generation](generation-runtime.md) requires its verified adapter and two-GPU runtime; the default launcher remains retrieval-only. The corpus remains the separately identified 20,855-passage reconstruction.
+It returns three ranked passages with stable IDs and source URLs. The default launcher searches the 20,855-passage reconstruction. The full BEIR index is available separately. [Original Qwen generation](generation-runtime.md) requires the verified adapter and a compatible two-GPU runtime.
 
 ## Run locally
 
@@ -20,6 +20,20 @@ Open the [search interface](http://127.0.0.1:8000/) or [interactive API docs](ht
 
 Stop a foreground server with Ctrl+C. The API closes its Qdrant client and releases its model references during application shutdown. It leaves the data and Docker volume intact.
 
+## Search the full BEIR index
+
+With the [full index](generation-runtime.md#full-beir-comparison) prepared and Qdrant running, start the server from the repository root.
+
+```powershell
+.\.venv\Scripts\python.exe scripts\serve_retrieval_api.py --full-beir
+```
+
+Wait for `Application startup complete`. The server checks the full collection, opens the disk-backed BM25 index and runs a warm-up search. The sidebar should show **Full BEIR HotpotQA** and 5,233,235 passages. If startup fails, check the index files and Qdrant collection before restarting. The server never switches to the smaller index automatically.
+
+This mode uses `configs/qdrant.hotpot.yaml` and cannot be combined with `--config`. It combines 60 lexical hits with 60 exact dense hits, reranks 20 candidates and verifies the three returned passages against their local shards. Reading a source checks its ID, corpus position and text again. The search UI uses the same endpoints for both collections.
+
+Add `--group-initial-by-length` to `--full-beir` to batch passages of similar length during initial reranking. If any adjacent scores in the top four are within 0.1, the service scores all 20 candidates again in their original batches. This can make close calls slower. Follow-up searches keep their original batches. See the [benchmark guide](qdrant-migration.md#group-initial-passages-by-length).
+
 ## Search interface
 
 Enter a question or choose an example. The interface shows three ranked passages. Select **Read source** to verify a passage against Qdrant, inspect its source ID, and copy the text. Use **Search for a missing fact** for a follow-up query; it retains the original question for reranking. **Search sources** in the sidebar clears the current search.
@@ -28,7 +42,7 @@ The interface runs on the same origin as the API, with no separate frontend buil
 
 Browser searches time out after 30 seconds. Corpus, readiness, and source requests time out after 10 seconds. A timeout releases the controls but does not cancel server inference; an immediate retry can receive `429` while that work finishes. A source identity or collection mismatch requires a new search and leaves copying disabled. Frontend assets revalidate on reload; restart the API after changing Python routes or static-file headers.
 
-The original generation pipeline remains Qwen3.5-9B with LoRA RFT, multi-turn Dr. GRPO RL, and dynamic adapter gating. The interface currently exposes retrieval while the original model adapters and required generation runtime remain unavailable locally. The model loader, training code, and adapter-switching logic have been preserved.
+To generate answers from the laptop, launch with [`--kaggle` and connect a private GPU session](generation-runtime.md#live-answers-with-a-private-kaggle-session). The original Qwen3.5-9B loader, training code and adapter switching remain unchanged.
 
 ## Endpoints
 
@@ -44,6 +58,8 @@ The original generation pipeline remains Qwen3.5-9B with LoRA RFT, multi-turn Dr
 | POST | `/v1/answer` | Optional adapter-gated answer with retrieved evidence |
 | GET | `/docs` | Interactive API documentation |
 | GET | `/openapi.json` | API schema |
+
+`POST /v1/answer` keeps the passages used by Qwen in `passages`. The optional `related_article` field contains `title`, `source_id` and `source_url` for an additional article found after generation. The answer must match a local title exactly, appear as a whole phrase in the retrieved text and be absent from the retrieved titles. The API skips abstentions, yes/no answers, single characters and answers without letters. Open `source_url` to check the article against the same index.
 
 ### Ask an initial question
 
@@ -93,13 +109,17 @@ The process is intended for local development. Authentication, public hosting, m
 .\.venv\Scripts\python.exe scripts\smoke_retrieval_api.py
 ```
 
-The HTTP check exercises the running models, initial and follow-up searches, source lookup, validation, request-size limits, OpenAPI, and frontend asset delivery. It writes `artifacts/retrieval_api_smoke.json`. The verified example returned `The Oberoi Group` and `Oberoi family` for both searches, and the source route returned matching text. Its measured request times are observations from those requests, not a latency benchmark.
+The HTTP check exercises the running models, initial and follow-up searches, source lookup, validation, request-size limits, OpenAPI and frontend asset delivery. It writes a separate report for the [reconstruction](../artifacts/retrieval_api_smoke.json) and the [full index](../artifacts/beir_retrieval_api_smoke.json). Use `--base-url http://127.0.0.1:8014` if the server runs on port 8014.
+
+On 16 December 2026, the full-index check verified four distinct sources across two searches. The in-app browser showed 5,233,235 passages and three ranked results for each search. The follow-up retained the original question and replaced the third result, `Trident, Chennai`, with `Prithvi Raj Singh Oberoi`. The source dialogs matched the API results. Neither the 1,280-pixel desktop view nor the 390-pixel mobile view had horizontal overflow.
 
 On 11 December 2026, the regression suite passed 241 CPU tests with 12 warnings. Checks in ChatGPT's inbuilt browser verified initial and follow-up retrieval, source text and ID, copying, dialog opening focus and focus return, Escape, validation, loading controls, double-click submission handling, Ctrl+Enter, and resetting the search. Desktop and 390-pixel mobile checks found no horizontal overflow. Stopping this project's Qdrant container produced an unavailable-service error; restarting it allowed Reconnect and Try again to recover the failed search.
 
 The [initial browser report](../artifacts/retrieval_ui_browser_check.json) records those observations. The [UI hardening report](../artifacts/retrieval_ui_hardening_check.json) adds controlled browser checks for HTTP 429, missing or mismatched sources, request timeouts, overlapping source responses, exactly one request after a double-click, and API connection loss and recovery. These failure checks use synthetic responses with the real UI assets. Real initial and follow-up retrieval and mobile controls were checked again afterward. Complete dialog focus cycling through browser chrome and clipboard permission denial remain unverified. The later [generation integration report](../artifacts/generation_integration_check.json) records 253 passing CPU tests, controlled answer UI checks, and three completed real Qwen requests on Kaggle. The [generation guide](generation-runtime.md) explains the GPU results and the remaining boundary between Kaggle and the local UI.
 
 ### Browser failure checks
+
+The later [development evaluation](generation-runtime.md#completed-development-evaluation) completed 256 real original-Qwen requests on Kaggle, including 94 follow-up searches and 894 verified passages. This checks the generation API on its compatible GPU runtime. It does not connect the laptop browser to that runtime.
 
 Run the synthetic loopback fixture separately from the real API:
 
@@ -111,13 +131,7 @@ Open `http://127.0.0.1:8001/?scenario=busy` in the inbuilt browser. The hardenin
 
 The API tests use a small persistent Qdrant fixture and stub model scores. They verify model loading once per lifespan, shutdown, source IDs, follow-up prompts, bounded caches, concurrent request rejection, dependency failure after a successful request, and input limits. The real HTTP check covers model integration separately.
 
-```powershell
-$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD='1'
-$env:CUDA_VISIBLE_DEVICES='-1'
-.\.venv\Scripts\python.exe -m pytest -q
-Remove-Item Env:CUDA_VISIBLE_DEVICES
-Remove-Item Env:PYTEST_DISABLE_PLUGIN_AUTOLOAD
-```
+Run the [Windows CPU tests](qdrant-migration.md#windows-cpu-tests) in the isolated `.venv-test` environment. Use `.venv` for the live server and its HTTP checks.
 
 The default CLI also uses the shared service:
 

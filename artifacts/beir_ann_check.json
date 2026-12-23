@@ -1,0 +1,69 @@
+{
+  "scope": "Development sweep only. Production settings unchanged.",
+  "reference_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655",
+  "queries": 256,
+  "threshold": 0.98,
+  "first_passing_ef": 512,
+  "trials": [
+    {
+      "hnsw_ef": 128,
+      "mean_recall_at_60": 0.95390625,
+      "min_recall_at_60": 0.6,
+      "median_ms": 27.45709998998791,
+      "p95_ms": 44.9540249974234,
+      "dense": {
+        "mean_support_title_recall": 0.8203125,
+        "all_support_titles_found": 0.68359375
+      },
+      "fused_top20": {
+        "mean_support_title_recall": 0.806640625,
+        "all_support_titles_found": 0.640625
+      },
+      "reranked_top3": {
+        "mean_support_title_recall": 0.771484375,
+        "all_support_titles_found": 0.58203125
+      },
+      "identical_top3_fraction": 0.93359375
+    },
+    {
+      "hnsw_ef": 256,
+      "mean_recall_at_60": 0.9749999999999999,
+      "min_recall_at_60": 0.6833333333333333,
+      "median_ms": 54.806600004667416,
+      "p95_ms": 357.83112498756964,
+      "dense": {
+        "mean_support_title_recall": 0.828125,
+        "all_support_titles_found": 0.6953125
+      },
+      "fused_top20": {
+        "mean_support_title_recall": 0.806640625,
+        "all_support_titles_found": 0.640625
+      },
+      "reranked_top3": {
+        "mean_support_title_recall": 0.771484375,
+        "all_support_titles_found": 0.58203125
+      },
+      "identical_top3_fraction": 0.94921875
+    },
+    {
+      "hnsw_ef": 512,
+      "mean_recall_at_60": 0.9882161458333333,
+      "min_recall_at_60": 0.8333333333333334,
+      "median_ms": 34.7530500148423,
+      "p95_ms": 56.46720001823269,
+      "dense": {
+        "mean_support_title_recall": 0.837890625,
+        "all_support_titles_found": 0.70703125
+      },
+      "fused_top20": {
+        "mean_support_title_recall": 0.810546875,
+        "all_support_titles_found": 0.64453125
+      },
+      "reranked_top3": {
+        "mean_support_title_recall": 0.7734375,
+        "all_support_titles_found": 0.58203125
+      },
+      "identical_top3_fraction": 0.98046875
+    }
+  ]
+}

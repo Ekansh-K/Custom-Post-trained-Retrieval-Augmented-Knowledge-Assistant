@@ -1,5 +1,6 @@
 # Custom Post-Trained Retrieval-Augmented Knowledge Assistant
 
+Start with the [implementation history](docs/implementation-history.md) for the changes since the original release, the reasons behind them, the measured results and the settings in use.
 
 End-to-end LLM post-training and systems optimization pipeline for `Qwen/Qwen3.5-9B` operating as an open-book multi-hop retrieval-augmented knowledge assistant on HotpotQA.
 

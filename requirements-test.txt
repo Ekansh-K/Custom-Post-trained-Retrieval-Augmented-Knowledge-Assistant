@@ -1,0 +1,12 @@
+# Standalone Windows CPU environment. Keep the serving and CUDA packages separate.
+-r requirements-kaggle-live.txt
+pytest==9.2.0
+trl==0.26.2
+accelerate==1.12.0
+peft==0.18.1
+safetensors==0.7.0
+datasets==3.6.0
+scipy==1.14.1
+pandas==2.2.3
+httpx==0.28.1
+tokenizers==0.22.2

@@ -1,0 +1,89 @@
+{
+  "checked_at_utc": "2026-12-16T10:30:45.002888+00:00",
+  "scope": "Selected development questions for live integration checks only.",
+  "corpus": {
+    "baseline_kind": "beir_hotpot_v1",
+    "document_count": 5233235,
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "e4ddc9d7627e2cd82b806894472352c54cfecba99919cbca5ff3938217b05e5d",
+    "embedding": {
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "reranker": {
+      "model_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "retrieval": {
+      "bm25_candidates": 60,
+      "dense_candidates": 60,
+      "rrf_constant": 60,
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "dense_mode": "exact",
+      "reranker_max_length": 512
+    },
+    "answer_generation": true
+  },
+  "model": {
+    "model_id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "policy": "g2_gated_v2",
+  "adapter_sha256": "67dab8bb7174a516324159f53e2678c1490dc7a1fa8087aaf5e1be7a5af791d6",
+  "results": [
+    {
+      "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+      "reference": "Delhi",
+      "answer": "Delhi",
+      "exact_match": true,
+      "search_queries": [],
+      "verified_source_ids": [
+        "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "b41e992d-2cbb-5333-8d27-5f13b96e7de2"
+      ],
+      "elapsed_ms": 15844.0
+    },
+    {
+      "question": "Where is the company that purchased Aixam based in?",
+      "reference": "Roseau, Minnesota, USA",
+      "answer": "Roseau, Minnesota, USA",
+      "exact_match": true,
+      "search_queries": [
+        "Polaris Industries headquarters location"
+      ],
+      "verified_source_ids": [
+        "7796e1eb-5df4-5965-91f8-132bbbdb1771",
+        "ce11164d-4a93-54a1-8d26-1663af432617",
+        "cbac19ba-d7f9-5dab-9b64-fa92a05163a9",
+        "8b0e56b1-70fa-51a0-8a3e-ee8f7aec10ac",
+        "5bf5c115-eae3-5d11-8bb2-3fcc80be6897",
+        "2f2a2b7d-37f2-594d-a5bb-f72be7d89194"
+      ],
+      "elapsed_ms": 16938.0
+    },
+    {
+      "question": "Which 1999 French Open - Women's Doubles runner-up was born in Russia on 7 June 1981?",
+      "reference": "Anna Kournikova",
+      "answer": "Anna Kournikova",
+      "exact_match": true,
+      "search_queries": [
+        "1999 French Open Women's Doubles runner-up",
+        "Jana Novotná birth date"
+      ],
+      "verified_source_ids": [
+        "3a9fef77-123e-52d6-bc99-61c31131b192",
+        "bfbe18a9-bb44-57cd-86f4-15b331e0c8af",
+        "3c78f827-7f0f-52d5-8fa2-9ede107642cb",
+        "f2da4132-e18e-5450-ba08-9ab00eddd5fc",
+        "12b59ef2-8e9f-5af4-ada3-d17495cf3981",
+        "c5890b8b-fd38-5946-8be4-1d0521502416",
+        "2f5c0bea-4b1e-57da-9a6a-996da116e47d",
+        "2275a59b-9051-54cb-a42e-c230ff589ceb",
+        "91c6f1af-ef3e-511d-af24-cb942e5f43c4"
+      ],
+      "elapsed_ms": 27031.0
+    }
+  ]
+}

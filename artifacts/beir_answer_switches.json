@@ -1,0 +1,423 @@
+{
+  "scope": "Pairs with all annotated sentences in both runs. Run indices start at zero. Mentions are phrase matches in saved titles or bodies, not evidence of copying.",
+  "runs": [
+    {
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 3,
+      "sha256": "8f93c99ca63422fd27e1e9feed5ffb94c063fd65ef459ef260521394184a7b9a"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 5,
+      "sha256": "13b9b47880a4fa38a942a49aebcba867b2c663ec7664780f3f4619929141c8a1"
+    }
+  ],
+  "pairs": [
+    {
+      "runs": [
+        0,
+        1
+      ],
+      "complete_in_both": 199,
+      "gains": 1,
+      "losses": 1,
+      "different_misses": 1
+    },
+    {
+      "runs": [
+        0,
+        2
+      ],
+      "complete_in_both": 196,
+      "gains": 1,
+      "losses": 4,
+      "different_misses": 2
+    },
+    {
+      "runs": [
+        1,
+        2
+      ],
+      "complete_in_both": 201,
+      "gains": 1,
+      "losses": 3,
+      "different_misses": 3
+    }
+  ],
+  "questions_switching_exact_match": 6,
+  "switches": [
+    {
+      "id": "5a904e725542995651fb5118",
+      "question": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?",
+      "reference": "nine",
+      "support_titles": [
+        "Bette Davis Eyes",
+        "Just the Two of Us (Grover Washington Jr. song)"
+      ],
+      "comparisons": [
+        {
+          "exact_run": 2,
+          "miss_run": 0,
+          "miss": "nine weeks",
+          "exact_titles": [
+            "Bette Davis Eyes",
+            "Just the Two of Us (Grover Washington Jr. song)",
+            "Donna Weiss",
+            "Jackie DeShannon",
+            "Being with You (song)"
+          ],
+          "miss_titles": [
+            "Bette Davis Eyes",
+            "Just the Two of Us (Grover Washington Jr. song)",
+            "Donna Weiss"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Bette Davis Eyes"
+          ],
+          "miss_only_mentions": []
+        },
+        {
+          "exact_run": 2,
+          "miss_run": 1,
+          "miss": "nine weeks",
+          "exact_titles": [
+            "Bette Davis Eyes",
+            "Just the Two of Us (Grover Washington Jr. song)",
+            "Donna Weiss",
+            "Jackie DeShannon",
+            "Being with You (song)"
+          ],
+          "miss_titles": [
+            "Bette Davis Eyes",
+            "Just the Two of Us (Grover Washington Jr. song)",
+            "Donna Weiss"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Bette Davis Eyes"
+          ],
+          "miss_only_mentions": []
+        }
+      ]
+    },
+    {
+      "id": "5ab292e4554299545a2cf993",
+      "question": "In what political party was the man who officially opened he Royal Spa Centre in 1972?",
+      "reference": "Conservative",
+      "support_titles": [
+        "Anthony Eden",
+        "Royal Spa Centre"
+      ],
+      "comparisons": [
+        {
+          "exact_run": 0,
+          "miss_run": 1,
+          "miss": "Conservative Party",
+          "exact_titles": [
+            "Royal Spa Centre",
+            "Edward Heath",
+            "James Callaghan",
+            "Anthony Eden",
+            "Eden ministry",
+            "United Kingdom general election, 1955"
+          ],
+          "miss_titles": [
+            "Royal Spa Centre",
+            "John Major",
+            "Boris Johnson",
+            "Anthony Eden",
+            "Eden ministry",
+            "United Kingdom general election, 1955"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Eden ministry"
+          ],
+          "miss_only_mentions": [
+            "John Major",
+            "Boris Johnson"
+          ]
+        },
+        {
+          "exact_run": 0,
+          "miss_run": 2,
+          "miss": "Conservative Party",
+          "exact_titles": [
+            "Royal Spa Centre",
+            "Edward Heath",
+            "James Callaghan",
+            "Anthony Eden",
+            "Eden ministry",
+            "United Kingdom general election, 1955"
+          ],
+          "miss_titles": [
+            "Royal Spa Centre",
+            "John Major",
+            "Boris Johnson",
+            "Edward Heath",
+            "James Callaghan",
+            "Anthony Eden",
+            "Eden ministry",
+            "United Kingdom general election, 1955",
+            "Nicholas Eden, 2nd Earl of Avon"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Edward Heath",
+            "Eden ministry"
+          ],
+          "miss_only_mentions": [
+            "John Major",
+            "Boris Johnson"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a760f6855429976ec32bcf9",
+      "question": "What retailer is the second-largest in the United States and has a commercial featuring the American artist who was 1st runner-up in the 2005 USA Weekend Magazine's songwriting competition?",
+      "reference": "Target Corporation",
+      "support_titles": [
+        "Deanna Loveland",
+        "Target Corporation"
+      ],
+      "comparisons": [
+        {
+          "exact_run": 0,
+          "miss_run": 2,
+          "miss": "Target",
+          "exact_titles": [
+            "Deanna Loveland",
+            "Target Corporation",
+            "Kroger"
+          ],
+          "miss_titles": [
+            "Deanna Loveland",
+            "Target Corporation",
+            "Kroger",
+            "USA Weekend",
+            "Sears"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Deanna Loveland",
+            "Target Corporation"
+          ],
+          "miss_only_mentions": [
+            "Sears"
+          ]
+        },
+        {
+          "exact_run": 1,
+          "miss_run": 2,
+          "miss": "Target",
+          "exact_titles": [
+            "Deanna Loveland",
+            "Target Corporation",
+            "Kroger"
+          ],
+          "miss_titles": [
+            "Deanna Loveland",
+            "Target Corporation",
+            "Kroger",
+            "USA Weekend",
+            "Sears"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Deanna Loveland",
+            "Target Corporation"
+          ],
+          "miss_only_mentions": [
+            "Sears"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ae80b50554299540e5a5701",
+      "question": "Marion is approximately 50 mi north of a city that is the third-most populous what in the U.S.?",
+      "reference": "state capital",
+      "support_titles": [
+        "Columbus, Ohio",
+        "Marion, Ohio"
+      ],
+      "comparisons": [
+        {
+          "exact_run": 0,
+          "miss_run": 2,
+          "miss": "city",
+          "exact_titles": [
+            "Chicago",
+            "Marion, Ohio",
+            "Indianapolis",
+            "Columbus, Ohio",
+            "Columbus metropolitan area (Ohio)",
+            "Ohio"
+          ],
+          "miss_titles": [
+            "Chicago",
+            "Marion, Ohio",
+            "Columbus, Ohio",
+            "Indianapolis",
+            "Florida",
+            "Demography of the United States",
+            "Cook County, Illinois"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Chicago",
+            "Marion, Ohio",
+            "Columbus, Ohio",
+            "Indianapolis"
+          ],
+          "miss_only_mentions": [
+            "Florida",
+            "Demography of the United States",
+            "Cook County, Illinois"
+          ]
+        },
+        {
+          "exact_run": 1,
+          "miss_run": 2,
+          "miss": "city",
+          "exact_titles": [
+            "Chicago",
+            "Marion, Ohio",
+            "Columbus, Ohio",
+            "Indianapolis"
+          ],
+          "miss_titles": [
+            "Chicago",
+            "Marion, Ohio",
+            "Columbus, Ohio",
+            "Indianapolis",
+            "Florida",
+            "Demography of the United States",
+            "Cook County, Illinois"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Chicago",
+            "Marion, Ohio",
+            "Columbus, Ohio",
+            "Indianapolis"
+          ],
+          "miss_only_mentions": [
+            "Florida",
+            "Demography of the United States",
+            "Cook County, Illinois"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac3bf5e5542995ef918c20f",
+      "question": "The Rossendale Free Press serves the town how far north of Manchester?",
+      "reference": "19 mi",
+      "support_titles": [
+        "Haslingden",
+        "Rossendale Free Press"
+      ],
+      "comparisons": [
+        {
+          "exact_run": 0,
+          "miss_run": 2,
+          "miss": "17.4 miles",
+          "exact_titles": [
+            "Rossendale Free Press",
+            "Rawtenstall",
+            "Haslingden",
+            "Ramsbottom",
+            "Bacup",
+            "Shuttleworth, Greater Manchester",
+            "Helmshore",
+            "Acre, Lancashire"
+          ],
+          "miss_titles": [
+            "Rossendale Free Press",
+            "Rawtenstall",
+            "Haslingden",
+            "Rossendale",
+            "Loveclough",
+            "Ramsbottom",
+            "Bacup"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Rawtenstall"
+          ],
+          "miss_only_mentions": []
+        },
+        {
+          "exact_run": 1,
+          "miss_run": 2,
+          "miss": "17.4 miles",
+          "exact_titles": [
+            "Rossendale Free Press",
+            "Rawtenstall",
+            "Haslingden",
+            "Ramsbottom",
+            "Bacup"
+          ],
+          "miss_titles": [
+            "Rossendale Free Press",
+            "Rawtenstall",
+            "Haslingden",
+            "Rossendale",
+            "Loveclough",
+            "Ramsbottom",
+            "Bacup"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Rawtenstall"
+          ],
+          "miss_only_mentions": []
+        }
+      ]
+    },
+    {
+      "id": "5ae6e5d65542992ae0d163a1",
+      "question": "Who is the mother of the prince that had allegations made against him related to the lawsuit \"Two Jane Does v US\"?",
+      "reference": "Queen Elizabeth II",
+      "support_titles": [
+        "Prince Andrew, Duke of York",
+        "Two Jane Does v US"
+      ],
+      "comparisons": [
+        {
+          "exact_run": 1,
+          "miss_run": 0,
+          "miss": "Princess Alice of Battenberg",
+          "exact_titles": [
+            "Two Jane Does v US",
+            "Princess Alice of Battenberg",
+            "Prince Harry",
+            "Prince Andrew, Duke of York",
+            "Princess Beatrice of York"
+          ],
+          "miss_titles": [
+            "Two Jane Does v US",
+            "Prince Harry",
+            "Prince William, Duke of Cambridge",
+            "Prince Andrew, Duke of York",
+            "Princess Beatrice of York",
+            "Princess Alice of Battenberg"
+          ],
+          "same_support_passages": true,
+          "shared_mentions": [
+            "Princess Alice of Battenberg"
+          ],
+          "miss_only_mentions": []
+        }
+      ]
+    }
+  ]
+}

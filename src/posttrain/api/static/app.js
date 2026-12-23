@@ -10,6 +10,7 @@ function setConnection(ready, label) {
 }
 
 function updateControls() {
+  $("runtime").disabled = state.busy || $("start-session").disabled;
   $("answer-button").hidden = !state.generationReady;
   $("answer-button").disabled = state.busy || !state.ready || !state.generationReady;
   for (const id of ["search-button", "followup-button", "retry"]) $(id).disabled = state.busy || !state.ready;
@@ -67,10 +68,9 @@ async function connect() {
     ]);
     if (ready.index_fingerprint !== corpus.index_fingerprint) throw new Error("Collection mismatch");
     $("sidebar-count").textContent = `${Number(corpus.document_count).toLocaleString()} passages`;
-    $("corpus-kind").textContent = corpus.baseline_kind.startsWith("reconstructed") ? "Reconstructed collection" : "Prepared collection";
-    state.generationReady = generation.ready === true;
-    $("page-note").textContent = "This workspace searches a reconstructed HotpotQA collection."
-      + (state.generationReady ? " Open a source to check the answer's evidence." : " Generated answers are unavailable on this runtime.");
+    $("corpus-kind").textContent = corpus.baseline_kind === "beir_hotpot_v1" ? "Full BEIR HotpotQA"
+      : corpus.baseline_kind.startsWith("reconstructed") ? "Reconstructed collection" : "Prepared collection";
+    setGeneration(generation);
     setConnection(true, "Ready to search");
   } catch {
     $("sidebar-count").textContent = "Corpus unavailable";
@@ -79,6 +79,64 @@ async function connect() {
     $("reconnect").disabled = false;
   }
 }
+
+function setGeneration(generation) {
+  const remote = generation.runtime === "kaggle";
+  state.generationReady = generation.ready === true;
+  $("runtime").hidden = !remote;
+  $("mode").hidden = remote;
+  $("runtime").textContent = state.generationReady ? "Disconnect Kaggle" : "Connect Kaggle";
+  $("page-note").textContent = remote
+    ? (state.generationReady ? "Qwen answers use your private Kaggle session. Searches run locally."
+      : "Connect Kaggle to generate answers with Qwen.")
+    : (state.generationReady ? "Open a source to check the answer's evidence." : "Generated answers are unavailable on this runtime.");
+  updateControls();
+}
+
+async function changeSession(disconnect) {
+  const body = disconnect ? { disconnect: true } : { url: $("session-url").value.trim() };
+  $("session-url").value = "";
+  $("start-session").disabled = $("session-url").disabled = true;
+  $("session-status").textContent = "Loading Qwen on Kaggle. This can take several minutes.";
+  updateControls();
+  try {
+    const result = await requestJson("/v1/generation/session", {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
+    }, 960000);
+    setGeneration(result);
+    $("session-dialog").close();
+    $("error-box").hidden = true;
+    $("request-status").textContent = disconnect
+      ? "Disconnected. Stop the Kaggle session to release the GPUs." : "Qwen is ready.";
+  } catch (error) {
+    const message = error.code === "generation_unavailable" ? error.message : "Could not update the Kaggle session.";
+    if ($("session-dialog").open) $("session-status").textContent = message;
+    else showError(message);
+  } finally {
+    $("start-session").disabled = $("session-url").disabled = false;
+    updateControls();
+  }
+}
+
+$("runtime").addEventListener("click", () => {
+  if (state.generationReady) return changeSession(true);
+  $("session-status").textContent = "";
+  $("session-dialog").showModal();
+  $("session-url").focus();
+});
+$("session-form").addEventListener("submit", event => {
+  event.preventDefault();
+  if (!$("start-session").disabled) changeSession(false);
+});
+$("cancel-session").addEventListener("click", () => $("session-dialog").close());
+$("session-dialog").addEventListener("close", () => { $("session-url").value = ""; });
+document.addEventListener("visibilitychange", async () => {
+  if (document.hidden || $("runtime").hidden || state.busy || $("start-session").disabled) return;
+  const status = await requestJson("/v1/generation", { cache: "no-store" }).catch(() => null);
+  if (!status || state.busy || $("start-session").disabled) return;
+  if (state.generationReady && !status.ready) $("request-status").textContent = "Kaggle disconnected. Local search is available.";
+  setGeneration(status);
+});
 
 function showError(message, retry = false) {
   $("error-message").textContent = message;
@@ -97,6 +155,12 @@ function renderResults(data) {
   const generated = data.search_type === "answer";
   $("answer-section").hidden = !generated;
   $("generated-answer").textContent = generated ? (data.answer || "No answer was produced.") : "";
+  const queries = generated ? data.search_queries ?? [] : [];
+  const article = generated && data.related_article;
+  $("related-article").hidden = !article;
+  $("read-related").onclick = article ? () => openSource(article, data.index_fingerprint, true) : null;
+  $("search-history").hidden = !queries.length;
+  $("search-history").textContent = queries.length ? "Qwen searched for " + queries.map(q => "“" + q + "”").join(" and ") + "." : "";
   $("results-heading").textContent = generated ? "Retrieved evidence" : "Retrieved sources";
   $("results").replaceChildren();
   for (const passage of data.passages) {
@@ -151,13 +215,18 @@ async function submitRequest(request) {
     renderResults(data);
     state.originalQuestion = data.question;
     $("followup-query").value = "";
-    $("request-status").textContent = generated ? "Answer complete. Open a source to inspect the evidence." : "Search complete. Open a source to inspect the evidence.";
+    $("request-status").textContent = generated
+      ? "Check the sources below. They may support only part of the answer."
+      : "Search complete. Open a source to inspect the evidence.";
   } catch (error) {
     const timedOut = error.name === "TimeoutError";
     const message = timedOut ? (generated ? "The answer took too long. Try again. Generation may still be running." : "Search took too long. Try again. The previous search may still be running.")
       : error instanceof TypeError ? "The API could not be reached. Reconnect and try again." : error.message;
     if (!timedOut && error.code !== "generation_unavailable" && (!error.status || error.status === 503)) setConnection(false, "Service unavailable");
-    showError(message, true);
+    if (error.code === "generation_unavailable" && !$("runtime").hidden) {
+      setGeneration(await requestJson("/v1/generation").catch(() => ({ runtime: "kaggle", ready: false })));
+    }
+    showError(message, !generated || state.generationReady);
     $("request-status").textContent = generated ? "Answer generation did not complete." : "Search did not complete.";
   } finally {
     state.busy = false;
@@ -166,9 +235,10 @@ async function submitRequest(request) {
   }
 }
 
-async function openSource(passage, fingerprint) {
+async function openSource(passage, fingerprint, related = false) {
   const request = ++state.sourceRequest;
   state.source = null;
+  $("source-kind").textContent = related ? "Related article" : "Retrieved passage";
   $("source-title").textContent = passage.title;
   $("source-id").textContent = passage.source_id;
   $("source-text").textContent = "";
@@ -179,14 +249,15 @@ async function openSource(passage, fingerprint) {
   try {
     const data = await requestJson(`/v1/sources/${encodeURIComponent(passage.source_id)}`, { cache: "no-store" });
     if (request !== state.sourceRequest || !$("source-dialog").open) return;
-    if (data.index_fingerprint !== fingerprint || data.source.source_id !== passage.source_id) {
+    if (data.index_fingerprint !== fingerprint || data.source.source_id !== passage.source_id
+        || data.source.title !== passage.title) {
       $("source-status").textContent = "The collection changed. Close this panel and run your search again.";
       return;
     }
     state.source = data.source;
     $("source-title").textContent = data.source.title;
     $("source-text").textContent = data.source.text;
-    $("source-status").textContent = "Source verified";
+    $("source-status").textContent = related ? "Title match found after generation" : "Source verified";
     $("copy-source").disabled = false;
   } catch (error) {
     if (request === state.sourceRequest && $("source-dialog").open) {
@@ -225,6 +296,8 @@ $("new-search").addEventListener("click", () => {
   $("results").replaceChildren();
   $("results-section").hidden = true;
   $("answer-section").hidden = true;
+  $("related-article").hidden = true;
+  $("read-related").onclick = null;
   $("generated-answer").textContent = "";
   $("empty-state").hidden = false;
   $("examples").hidden = false;

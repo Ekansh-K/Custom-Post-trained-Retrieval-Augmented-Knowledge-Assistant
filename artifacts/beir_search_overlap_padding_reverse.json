@@ -1,0 +1,1868 @@
+{
+  "scope": "Live initial retrieval including source checks, excluding HTTP and generation.",
+  "order": "Grouped first on even zero-based rows, original first on odd rows.",
+  "intervening_searches": 255,
+  "reference_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655",
+  "service": {
+    "baseline_kind": "beir_hotpot_v1",
+    "document_count": 5233235,
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "e4ddc9d7627e2cd82b806894472352c54cfecba99919cbca5ff3938217b05e5d",
+    "embedding": {
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "reranker": {
+      "model_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "retrieval": {
+      "bm25_candidates": 60,
+      "dense_candidates": 60,
+      "rrf_constant": 60,
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "dense_mode": "exact",
+      "reranker_max_length": 512
+    },
+    "answer_generation": false
+  },
+  "reserved_final_test_executed": false,
+  "queries": 256,
+  "original": {
+    "median_ms": 570.093,
+    "p95_ms": 731.723
+  },
+  "grouped": {
+    "median_ms": 527.081,
+    "p95_ms": 700.987
+  },
+  "by_order": {
+    "original_first": {
+      "queries": 128,
+      "original": {
+        "median_ms": 593.099,
+        "p95_ms": 741.737
+      },
+      "grouped": {
+        "median_ms": 497.664,
+        "p95_ms": 619.59
+      },
+      "grouped_faster": 128
+    },
+    "grouped_first": {
+      "queries": 128,
+      "original": {
+        "median_ms": 547.981,
+        "p95_ms": 712.696
+      },
+      "grouped": {
+        "median_ms": 556.961,
+        "p95_ms": 725.643
+      },
+      "grouped_faster": 47
+    }
+  },
+  "median_reduction_percent": 7.54,
+  "median_paired_saving_ms": 42.792,
+  "grouped_faster": 175,
+  "matching_bm25_pool_and_passages": 256,
+  "matching_saved_passages": 256,
+  "grouped_override": {
+    "group_initial_by_length": true
+  },
+  "pairs_ms": [
+    {
+      "id": "5a7a06935542990198eaf050",
+      "first": "grouped",
+      "grouped": 574.4341000026907,
+      "original": 513.2178999992902,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a879ab05542996e4f30887e",
+      "first": "original",
+      "original": 733.4193999995477,
+      "grouped": 482.0075999959954,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8d7341554299441c6b9fe5",
+      "first": "grouped",
+      "grouped": 661.9018999990658,
+      "original": 609.757999998692,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a82171f5542990a1d231f4a",
+      "first": "original",
+      "original": 517.9351999977371,
+      "grouped": 401.1141000009957,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a84dd955542997b5ce3ff79",
+      "first": "grouped",
+      "grouped": 548.3995999966282,
+      "original": 531.0690000042086,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7e36045542991319bc9440",
+      "first": "original",
+      "original": 557.105899999442,
+      "grouped": 461.0527999975602,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adf44985542993a75d2646d",
+      "first": "grouped",
+      "grouped": 517.0056999995722,
+      "original": 554.360900001484,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a832c3455429954d2e2ec41",
+      "first": "original",
+      "original": 865.9205000003567,
+      "grouped": 693.3016000039061,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7d0db955429909bec76924",
+      "first": "grouped",
+      "grouped": 612.6575000016601,
+      "original": 573.3242999995127,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a89372855429951533612e6",
+      "first": "original",
+      "original": 543.3577000003424,
+      "grouped": 489.3499999961932,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abd90545542996e802b47d7",
+      "first": "grouped",
+      "grouped": 616.7672000010498,
+      "original": 566.7495999950916,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5aba66c855429939ce03dcdb",
+      "first": "original",
+      "original": 587.8273999987869,
+      "grouped": 479.52140000415966,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7722d655429966f1a36c99",
+      "first": "grouped",
+      "grouped": 572.5937000024715,
+      "original": 529.8465999949258,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ade025e5542997dc790711e",
+      "first": "original",
+      "original": 590.5368999956409,
+      "grouped": 456.83350000035716,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab381b155429969a97a816b",
+      "first": "grouped",
+      "grouped": 535.254000002169,
+      "original": 524.6249999981956,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae0d91e55429924de1b7198",
+      "first": "original",
+      "original": 630.6620999966981,
+      "grouped": 555.5542000001878,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac2a5d455429921a00ab01b",
+      "first": "grouped",
+      "grouped": 538.6529000024893,
+      "original": 628.2042999955593,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adc1309554299438c868d3b",
+      "first": "original",
+      "original": 638.0417999971542,
+      "grouped": 531.4091999971424,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a83168855429966c78a6b2e",
+      "first": "grouped",
+      "grouped": 692.3708000031183,
+      "original": 607.4351999995997,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab698885542995eadef002a",
+      "first": "original",
+      "original": 598.6991000027047,
+      "grouped": 507.2396000032313,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab345db55429969a97a8122",
+      "first": "grouped",
+      "grouped": 576.0580999995,
+      "original": 532.0337000011932,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adf732a5542993a75d264e9",
+      "first": "original",
+      "original": 532.4286000031861,
+      "grouped": 448.26430000102846,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac2a912554299218029dae8",
+      "first": "grouped",
+      "grouped": 583.1892999995034,
+      "original": 559.1783999989275,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7272eb5542997f827839d7",
+      "first": "original",
+      "original": 648.2364999974379,
+      "grouped": 466.0485999993398,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac2c3545542990b17b1548b",
+      "first": "grouped",
+      "grouped": 592.523599996639,
+      "original": 563.9054999992368,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae3b4d05542992f92d82349",
+      "first": "original",
+      "original": 700.4225999990012,
+      "grouped": 535.301799995068,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a76a401554299373536012b",
+      "first": "grouped",
+      "grouped": 630.8931999956258,
+      "original": 599.2939999996452,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae3918b5542994393b9e709",
+      "first": "original",
+      "original": 709.4829000052414,
+      "grouped": 460.0942000033683,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8efd3c55429918e830d179",
+      "first": "grouped",
+      "grouped": 574.4760000015958,
+      "original": 551.3700000010431,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8b63755542997f31a41cfe",
+      "first": "original",
+      "original": 528.2716000001528,
+      "grouped": 445.4706999968039,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac15df95542994d76dccded",
+      "first": "grouped",
+      "grouped": 683.7539999978617,
+      "original": 595.5165000050329,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7a02235542996c55b2dcd3",
+      "first": "original",
+      "original": 611.1206999994465,
+      "grouped": 473.0338999943342,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac061ab554299294b218fac",
+      "first": "grouped",
+      "grouped": 521.9023000026937,
+      "original": 495.50299999827985,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab5a2f85542997d4ad1f197",
+      "first": "original",
+      "original": 577.066099998774,
+      "grouped": 443.0718000003253,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abd7ca05542993062266cab",
+      "first": "grouped",
+      "grouped": 522.6365000053192,
+      "original": 491.9226999991224,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8ce5c7554299441c6b9f64",
+      "first": "original",
+      "original": 688.8128999999026,
+      "grouped": 500.9769000025699,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a81ff1d554299676cceb1c3",
+      "first": "grouped",
+      "grouped": 622.3165999981575,
+      "original": 515.2545000019018,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae732685542991e8301cbc3",
+      "first": "original",
+      "original": 632.7672000043094,
+      "grouped": 465.61449999717297,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8a2ebc5542996c9b8d5e33",
+      "first": "grouped",
+      "grouped": 843.6236999987159,
+      "original": 765.1088999991771,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5add28c85542992ae4cec4be",
+      "first": "original",
+      "original": 717.0415000000503,
+      "grouped": 600.3685000032419,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7d90195542991319bc93cf",
+      "first": "grouped",
+      "grouped": 556.8274000033853,
+      "original": 516.0247000021627,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abe3f9455429976d4830aaa",
+      "first": "original",
+      "original": 826.0091999982251,
+      "grouped": 623.8016999996034,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abee5e25542994516f45473",
+      "first": "grouped",
+      "grouped": 575.397199994768,
+      "original": 565.9110999986297,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae78ec5554299540e5a5605",
+      "first": "original",
+      "original": 596.4114999951562,
+      "grouped": 452.69980000011856,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a760a5f554299109176e629",
+      "first": "grouped",
+      "grouped": 664.3197999947006,
+      "original": 592.893399996683,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "first": "original",
+      "original": 522.4883999981103,
+      "grouped": 403.4560000000056,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac1f7f355429964131be2ae",
+      "first": "grouped",
+      "grouped": 557.0955000002868,
+      "original": 515.4077000042889,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a74248855429929fddd83e5",
+      "first": "original",
+      "original": 704.717200002051,
+      "grouped": 524.7810000000754,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abd04f15542996e802b467e",
+      "first": "grouped",
+      "grouped": 588.3224999997765,
+      "original": 487.50949999521254,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac3ad225542995ef918c1da",
+      "first": "original",
+      "original": 556.3766999985091,
+      "grouped": 445.24709999677725,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a736bfa5542991f29ee2e03",
+      "first": "grouped",
+      "grouped": 609.8869999987073,
+      "original": 551.1242000065977,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5addfe6c5542997dc790710e",
+      "first": "original",
+      "original": 639.4532999984222,
+      "grouped": 534.1184999997495,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7a0a965542996c55b2dce7",
+      "first": "grouped",
+      "grouped": 648.7972999966587,
+      "original": 631.712599999446,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8ae49155429951533613a3",
+      "first": "original",
+      "original": 626.9201000031899,
+      "grouped": 534.1142999968724,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a74bdbf5542996c70cfadc7",
+      "first": "grouped",
+      "grouped": 581.4614999981131,
+      "original": 507.2749000028125,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab99943554299131ca42391",
+      "first": "original",
+      "original": 692.8121000019019,
+      "grouped": 568.2598000057624,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8195f35542995ce29dcc0c",
+      "first": "grouped",
+      "grouped": 779.0530999991461,
+      "original": 721.7019000017899,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab70446554299110f219a94",
+      "first": "original",
+      "original": 759.114699998463,
+      "grouped": 603.7400999994134,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adbe1e755429947ff173853",
+      "first": "grouped",
+      "grouped": 600.2551999990828,
+      "original": 573.8448999982211,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a904e725542995651fb5118",
+      "first": "original",
+      "original": 726.6880000024685,
+      "grouped": 611.7444999981672,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7daae35542990b8f503a1d",
+      "first": "grouped",
+      "grouped": 487.30609999620356,
+      "original": 455.936099999235,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae6038155429929b0807a55",
+      "first": "original",
+      "original": 657.1839999960503,
+      "grouped": 552.3905000009108,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a71458e5542994082a3e738",
+      "first": "grouped",
+      "grouped": 615.6402999986312,
+      "original": 529.198299998825,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a73332b5542992359bc3287",
+      "first": "original",
+      "original": 593.9604000013787,
+      "grouped": 542.3292000050424,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae500fd55429908b63264d8",
+      "first": "grouped",
+      "grouped": 541.3363999978174,
+      "original": 543.9820000028703,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab292e4554299545a2cf993",
+      "first": "original",
+      "original": 570.2243999985512,
+      "grouped": 482.4785999953747,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8514545542992a431d1ad2",
+      "first": "grouped",
+      "grouped": 593.5538999983692,
+      "original": 594.4777999975486,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae3345f55429928c4239682",
+      "first": "original",
+      "original": 604.4301000001724,
+      "grouped": 456.6029999987222,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac1b48f55429963665198f3",
+      "first": "grouped",
+      "grouped": 513.8583000007202,
+      "original": 525.8586000054493,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab9d58855429939ce03dc3a",
+      "first": "original",
+      "original": 720.7473000016762,
+      "grouped": 577.099599999201,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab9121555429919ba4e238a",
+      "first": "grouped",
+      "grouped": 724.6807999981684,
+      "original": 697.8027000004658,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abf037a5542993fe9a41dbe",
+      "first": "original",
+      "original": 527.9588999983389,
+      "grouped": 427.4462000030326,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab3ed12554299753aec59f3",
+      "first": "grouped",
+      "grouped": 574.2677000016556,
+      "original": 549.2922000048566,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abcfc3b554299114383a1ad",
+      "first": "original",
+      "original": 666.5147999956389,
+      "grouped": 488.47370000294177,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a74f2ff5542993748c89748",
+      "first": "grouped",
+      "grouped": 573.225399995863,
+      "original": 534.8798999984865,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac52b495542994611c8b3de",
+      "first": "original",
+      "original": 549.9685999966459,
+      "grouped": 432.0616999975755,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a72b1c25542992359bc3172",
+      "first": "grouped",
+      "grouped": 643.4532000057516,
+      "original": 619.430700004159,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a72a00d5542991f9a20c53c",
+      "first": "original",
+      "original": 629.7116999994614,
+      "grouped": 521.7878999974346,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8fa73e5542992414482b22",
+      "first": "grouped",
+      "grouped": 564.3511999951443,
+      "original": 546.6645999986213,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8dfbeb5542995085b3736e",
+      "first": "original",
+      "original": 585.7630000027712,
+      "grouped": 508.9894999982789,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab39701554299233954ff5e",
+      "first": "grouped",
+      "grouped": 601.1527000009664,
+      "original": 586.7903999969712,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab6ad2855429953192ad35e",
+      "first": "original",
+      "original": 778.3908000055817,
+      "grouped": 546.2840000036522,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adf8d5b5542995534e8c7e1",
+      "first": "grouped",
+      "grouped": 545.1224999997066,
+      "original": 510.1224000027287,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae5b3df5542992663a4f20b",
+      "first": "original",
+      "original": 622.0934999946621,
+      "grouped": 530.7530999998562,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac2423755429951e9e684ff",
+      "first": "grouped",
+      "grouped": 553.7371000027633,
+      "original": 590.0438999960897,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a822d4655429926c1cdae45",
+      "first": "original",
+      "original": 651.9574000049033,
+      "grouped": 539.12400000263,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab9672655429970cfb8eabd",
+      "first": "grouped",
+      "grouped": 599.4052000023657,
+      "original": 531.218700001773,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abb1f745542996cc5e49fb5",
+      "first": "original",
+      "original": 575.9153999970295,
+      "grouped": 446.0001999977976,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abbbd0f55429931dba144d5",
+      "first": "grouped",
+      "grouped": 551.1781000022893,
+      "original": 513.1239000038477,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac3e8c65542997ea680c993",
+      "first": "original",
+      "original": 588.2533000039984,
+      "grouped": 523.4388999961084,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a87390555429960ec39b769",
+      "first": "grouped",
+      "grouped": 491.1701000019093,
+      "original": 468.5599000004004,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8766cb5542996e4f3087d6",
+      "first": "original",
+      "original": 964.2683999991277,
+      "grouped": 826.353200005542,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7ca54c55429935c91b527f",
+      "first": "grouped",
+      "grouped": 617.376800000784,
+      "original": 562.3449000049732,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a90c2b35542995651fb51df",
+      "first": "original",
+      "original": 715.8460000064224,
+      "grouped": 564.1412999975728,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae0fa8b5542997b2ef7d0c6",
+      "first": "grouped",
+      "grouped": 568.9991000035661,
+      "original": 587.4436000012793,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a74a3bd55429979e28829da",
+      "first": "original",
+      "original": 559.5594000042183,
+      "grouped": 458.740600006422,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8f938a55429918e830d275",
+      "first": "grouped",
+      "grouped": 640.5338999975356,
+      "original": 586.3059999974212,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5add3b665542997545bbbcd2",
+      "first": "original",
+      "original": 568.1734999961918,
+      "grouped": 484.8801999978605,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab728e45542992aa3b8c7b4",
+      "first": "grouped",
+      "grouped": 556.5201000063098,
+      "original": 526.8193999945652,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a74fbe55542996c70cfae63",
+      "first": "original",
+      "original": 683.5333999988507,
+      "grouped": 512.4974000063958,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "first": "grouped",
+      "grouped": 503.0497999978252,
+      "original": 523.8446000003023,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abdbeed5542993062266cdd",
+      "first": "original",
+      "original": 596.4394000038737,
+      "grouped": 434.48699999862583,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab6e84a554299710c8d1fab",
+      "first": "grouped",
+      "grouped": 651.8713000041316,
+      "original": 625.8162000012817,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a90454855429933b8a204bb",
+      "first": "original",
+      "original": 593.7352000037208,
+      "grouped": 452.61369999934686,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abeed7e5542993fe9a41da0",
+      "first": "grouped",
+      "grouped": 552.2358000016538,
+      "original": 616.0644000046887,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab5141a5542991779162d70",
+      "first": "original",
+      "original": 618.2697000040207,
+      "grouped": 537.9714000009699,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a832d225542990548d0b1bc",
+      "first": "grouped",
+      "grouped": 530.5829999997513,
+      "original": 519.0294999993057,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7a0d455542990783324e13",
+      "first": "original",
+      "original": 616.7616000020644,
+      "grouped": 511.5594000017154,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a760f6855429976ec32bcf9",
+      "first": "grouped",
+      "grouped": 720.662200001243,
+      "original": 719.3518000058248,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8a35625542992d82986efd",
+      "first": "original",
+      "original": 674.9653000006219,
+      "grouped": 545.7674999997835,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab42ebd5542992339550047",
+      "first": "grouped",
+      "grouped": 531.2476000035531,
+      "original": 479.35680000227876,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7ccec9554299452d57ba72",
+      "first": "original",
+      "original": 634.8590999987209,
+      "grouped": 517.7447000023676,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a804fc45542992bc0c4a6f0",
+      "first": "grouped",
+      "grouped": 477.75560000445694,
+      "original": 468.42369999649236,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5add85b65542997545bbbd61",
+      "first": "original",
+      "original": 573.3193999985815,
+      "grouped": 463.50380000512814,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac068d25542996f0d89cba2",
+      "first": "grouped",
+      "grouped": 566.9115999990026,
+      "original": 471.1964999951306,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ade8f5e55429975fa854f11",
+      "first": "original",
+      "original": 679.3094000022393,
+      "grouped": 526.9580999956816,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac1b7495542994ab5c67dd9",
+      "first": "grouped",
+      "grouped": 584.1876999984379,
+      "original": 569.9614999975893,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae27edc5542992decbdcd2d",
+      "first": "original",
+      "original": 514.0262999993865,
+      "grouped": 486.5205999958562,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a84918e5542990548d0b2cf",
+      "first": "grouped",
+      "grouped": 722.8232999987085,
+      "original": 665.8729999981006,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac2ee675542990b17b154be",
+      "first": "original",
+      "original": 620.5501000004006,
+      "grouped": 527.2035000016331,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae4b3da55429913cc2044d6",
+      "first": "grouped",
+      "grouped": 561.7627000028733,
+      "original": 523.2394999984535,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab93287554299753720f78f",
+      "first": "original",
+      "original": 667.1402000065427,
+      "grouped": 476.73269999359036,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae64cab5542991bbc9760be",
+      "first": "grouped",
+      "grouped": 647.4746000021696,
+      "original": 547.5962000055006,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae64cbf5542992ae0d162c1",
+      "first": "original",
+      "original": 905.3686999977799,
+      "grouped": 581.4700999981142,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abae52a5542996cc5e49eea",
+      "first": "grouped",
+      "grouped": 593.9005000036559,
+      "original": 554.1713999991771,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "first": "original",
+      "original": 517.3990999974194,
+      "grouped": 438.4090999956243,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae0fcb855429945ae959492",
+      "first": "grouped",
+      "grouped": 544.3225999988499,
+      "original": 591.6481000022031,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae2e27155429928c423952a",
+      "first": "original",
+      "original": 521.411599998828,
+      "grouped": 487.117999997281,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a80d30655429938b61421fe",
+      "first": "grouped",
+      "grouped": 519.6030999941286,
+      "original": 530.4016000009142,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7e567b55429949594199a0",
+      "first": "original",
+      "original": 571.5142999979435,
+      "grouped": 466.4113999970141,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a77bd595542995d83181291",
+      "first": "grouped",
+      "grouped": 483.7157000001753,
+      "original": 506.3039000015124,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "first": "original",
+      "original": 584.3041999978595,
+      "grouped": 535.3166999993846,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab3dad4554299753aec59cb",
+      "first": "grouped",
+      "grouped": 439.59410000388743,
+      "original": 460.36129999993136,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac12fda5542994d76dccdb0",
+      "first": "original",
+      "original": 614.9111999984598,
+      "grouped": 530.8797000034247,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8e171b554299068b959e5a",
+      "first": "grouped",
+      "grouped": 509.42119999672286,
+      "original": 538.6710000020685,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a79c7f95542994bb9457099",
+      "first": "original",
+      "original": 613.4976999965147,
+      "grouped": 532.6583999994909,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a731dee5542992359bc3238",
+      "first": "grouped",
+      "grouped": 528.4924000006868,
+      "original": 532.6930000010179,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae377a35542994393b9e6db",
+      "first": "original",
+      "original": 538.6598999975831,
+      "grouped": 462.90289999888046,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae655c855429908198fa599",
+      "first": "grouped",
+      "grouped": 563.0864999984624,
+      "original": 532.7088000049116,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7906f55542990784727792",
+      "first": "original",
+      "original": 555.50950000179,
+      "grouped": 436.04680000134977,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab74412554299110f219ae8",
+      "first": "grouped",
+      "grouped": 851.6066000011051,
+      "original": 805.5898000020534,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac4bfd05542997ea680caab",
+      "first": "original",
+      "original": 593.030700001691,
+      "grouped": 506.317699997453,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab72adb5542993667793f5d",
+      "first": "grouped",
+      "grouped": 829.9646000014036,
+      "original": 821.9970999998623,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abb06bc554299232ef4a3bb",
+      "first": "original",
+      "original": 524.0669999984675,
+      "grouped": 441.6498999999021,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab51d295542996a3a96a01f",
+      "first": "grouped",
+      "grouped": 485.34749999816995,
+      "original": 500.9301000027335,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae3cf7e5542990afbd1e1e2",
+      "first": "original",
+      "original": 626.5697000053478,
+      "grouped": 544.2333999963012,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adffc93554299025d62a39f",
+      "first": "grouped",
+      "grouped": 476.687900001707,
+      "original": 508.2856000008178,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7315015542994cef4bc448",
+      "first": "original",
+      "original": 671.5987999996287,
+      "grouped": 514.5516999982647,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a75e7215542992db947370a",
+      "first": "grouped",
+      "grouped": 574.4145999997272,
+      "original": 585.885499996948,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab1ce395542997061209579",
+      "first": "original",
+      "original": 593.9657000053558,
+      "grouped": 533.6668000018108,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8afba155429949d91db458",
+      "first": "grouped",
+      "grouped": 516.9316999963485,
+      "original": 531.1271999962628,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae3dde35542992f92d823a4",
+      "first": "original",
+      "original": 536.0378999976092,
+      "grouped": 477.75040000124136,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ade5a245542997c77adee0c",
+      "first": "grouped",
+      "grouped": 775.6395000033081,
+      "original": 714.7844999999506,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae65d055542996d980e7b14",
+      "first": "original",
+      "original": 564.3260999931954,
+      "grouped": 500.4950000002282,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8a698255429930ff3c0dcf",
+      "first": "grouped",
+      "grouped": 555.7006000017282,
+      "original": 573.7052999975276,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adccafb5542992c1e3a2401",
+      "first": "original",
+      "original": 541.4648999940255,
+      "grouped": 515.2053000056185,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac4f4255542996feb3fe99d",
+      "first": "grouped",
+      "grouped": 880.3705000027549,
+      "original": 823.0506999971112,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a85d5ba5542997175ce205a",
+      "first": "original",
+      "original": 550.7456999985152,
+      "grouped": 509.15839999652235,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8a1eb755429970aeb70261",
+      "first": "grouped",
+      "grouped": 526.1107000042102,
+      "original": 503.3618000015849,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac3bb805542993915413909",
+      "first": "original",
+      "original": 553.2905000000028,
+      "grouped": 510.0044999999227,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a81102b554299260e20a22a",
+      "first": "grouped",
+      "grouped": 524.2570000045816,
+      "original": 543.4991000001901,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a77a0205542995d83181225",
+      "first": "original",
+      "original": 527.8630000029807,
+      "grouped": 489.065900001151,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8f7992554299458435d64c",
+      "first": "grouped",
+      "grouped": 502.18959999619983,
+      "original": 533.7241000015638,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab28cfb554299340b525515",
+      "first": "original",
+      "original": 680.1470999998855,
+      "grouped": 619.0220000062254,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a83088a55429966c78a6afc",
+      "first": "grouped",
+      "grouped": 533.3240999971167,
+      "original": 510.06000000052154,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab54b5c5542992aa134a298",
+      "first": "original",
+      "original": 592.8344999992987,
+      "grouped": 491.8050000051153,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac23b6f55429951e9e684b4",
+      "first": "grouped",
+      "grouped": 570.0083000047016,
+      "original": 573.3079999990878,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae4ba9255429913cc2044e6",
+      "first": "original",
+      "original": 528.6886999965645,
+      "grouped": 485.2335000032326,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7d231555429909bec76986",
+      "first": "grouped",
+      "grouped": 582.6327999966452,
+      "original": 590.0991999951657,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a79cc3c5542994bb94570b6",
+      "first": "original",
+      "original": 500.20629999926314,
+      "grouped": 439.5599999988917,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a769ac95542993569682c4f",
+      "first": "grouped",
+      "grouped": 500.17160000425065,
+      "original": 459.8906999963219,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8a45f05542996c9b8d5e89",
+      "first": "original",
+      "original": 707.3244999992312,
+      "grouped": 607.2731000022031,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "first": "grouped",
+      "grouped": 490.2287000004435,
+      "original": 471.9106999982614,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adc1b1a55429944faac2422",
+      "first": "original",
+      "original": 516.2984999988112,
+      "grouped": 432.6553999999305,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5add67b05542995b365fab2a",
+      "first": "grouped",
+      "grouped": 483.97689999546856,
+      "original": 514.1805999955977,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "first": "original",
+      "original": 503.8344999993569,
+      "grouped": 424.8453999971389,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8ef28c5542995b44241f0f",
+      "first": "grouped",
+      "grouped": 503.86150000122143,
+      "original": 491.36449999787146,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adf1bf75542993344016bd9",
+      "first": "original",
+      "original": 607.7292999980273,
+      "grouped": 542.2791999953915,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8235d25542995ce29dccda",
+      "first": "grouped",
+      "grouped": 564.8642000014661,
+      "original": 524.9948999990011,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8edaa955429917b4a5bde3",
+      "first": "original",
+      "original": 746.1465000014869,
+      "grouped": 699.0349000043352,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a82099e55429926c1cdadf9",
+      "first": "grouped",
+      "grouped": 514.5272000008845,
+      "original": 571.8821000045864,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab808755542990e739ec7f2",
+      "first": "original",
+      "original": 591.4239000048838,
+      "grouped": 458.89769999485,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8596c85542992a431d1b53",
+      "first": "grouped",
+      "grouped": 573.9417000004323,
+      "original": 586.5066000042134,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab90af655429916710eb0ec",
+      "first": "original",
+      "original": 587.1177000008174,
+      "grouped": 524.2689000006067,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7d15e35542995ed0d165dd",
+      "first": "grouped",
+      "grouped": 627.4563999977545,
+      "original": 613.9257000031648,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac5247c55429924173fb602",
+      "first": "original",
+      "original": 591.7606000002706,
+      "grouped": 463.2452000005287,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a80b23a5542992bc0c4a7b2",
+      "first": "grouped",
+      "grouped": 552.3367999994662,
+      "original": 555.7444000005489,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8d209555429941ae14df84",
+      "first": "original",
+      "original": 533.3805000045686,
+      "grouped": 420.68960000324296,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adf698f5542993a75d264e2",
+      "first": "grouped",
+      "grouped": 546.777600000496,
+      "original": 553.1336999993073,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8e506d5542990e94052ac8",
+      "first": "original",
+      "original": 733.5490000041318,
+      "grouped": 706.8444000033196,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac3983a554299657fa290f5",
+      "first": "grouped",
+      "grouped": 485.294400001294,
+      "original": 507.0292000018526,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac1bfd85542994ab5c67dfb",
+      "first": "original",
+      "original": 666.3487000041641,
+      "grouped": 650.8329999996931,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae80b50554299540e5a5701",
+      "first": "grouped",
+      "grouped": 579.6836000008625,
+      "original": 597.3069000028772,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae753b75542997b22f6a6db",
+      "first": "original",
+      "original": 619.629699998768,
+      "grouped": 495.0284999940777,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a77251055429966f1a36ca5",
+      "first": "grouped",
+      "grouped": 566.4957999979379,
+      "original": 569.3371000015759,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac0551b5542997d64295a07",
+      "first": "original",
+      "original": 731.1576000065543,
+      "grouped": 591.9400999991922,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7f8a535542994857a76778",
+      "first": "grouped",
+      "grouped": 569.1681999960565,
+      "original": 587.4554000038188,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac36a07554299218029dbd5",
+      "first": "original",
+      "original": 562.872000002244,
+      "grouped": 505.11549999646377,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac3bf5e5542995ef918c20f",
+      "first": "grouped",
+      "grouped": 475.4296000028262,
+      "original": 454.10850000189384,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a81fab9554299676cceb1b1",
+      "first": "original",
+      "original": 600.6176000009873,
+      "grouped": 522.6530999934766,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac141dd5542991316484a9b",
+      "first": "grouped",
+      "grouped": 558.8084000046365,
+      "original": 618.1935999993584,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab6ef2f554299710c8d1fc5",
+      "first": "original",
+      "original": 704.0144999991753,
+      "grouped": 619.8950999969384,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae546be5542990ba0bbb251",
+      "first": "grouped",
+      "grouped": 494.89529999846127,
+      "original": 466.7554999978165,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adc89435542994d58a2f639",
+      "first": "original",
+      "original": 573.74880000134,
+      "grouped": 500.2999999996973,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a73f2265542993a88ae2ea9",
+      "first": "grouped",
+      "grouped": 512.4953999984427,
+      "original": 511.015199997928,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7cbd7c554299452d57b9e6",
+      "first": "original",
+      "original": 567.0380999945337,
+      "grouped": 455.0020000024233,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adf9e7e5542992d7e9f93be",
+      "first": "grouped",
+      "grouped": 511.8901999958325,
+      "original": 468.5438000014983,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7b970c554299294a54aa0b",
+      "first": "original",
+      "original": 576.3316999946255,
+      "grouped": 438.430199996219,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab8f24f55429934fafe6e20",
+      "first": "grouped",
+      "grouped": 726.1604000013904,
+      "original": 708.8183000014396,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab8f5685542991b5579f096",
+      "first": "original",
+      "original": 555.4724999965401,
+      "grouped": 476.2180999969132,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a83cf395542996488c2e4e0",
+      "first": "grouped",
+      "grouped": 580.9731000044849,
+      "original": 514.074000006076,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a817221554299260e20a28d",
+      "first": "original",
+      "original": 577.1084000007249,
+      "grouped": 484.9560000002384,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab265de5542993be8fa9901",
+      "first": "grouped",
+      "grouped": 512.7938000005088,
+      "original": 557.3024000041187,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abc0e30554299700f9d77c5",
+      "first": "original",
+      "original": 572.5122000003466,
+      "grouped": 475.8622000008472,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8d69d6554299441c6b9fd6",
+      "first": "grouped",
+      "grouped": 581.5356000020984,
+      "original": 550.7667999991099,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a78ec67554299148911f9a1",
+      "first": "original",
+      "original": 593.1677999979001,
+      "grouped": 563.195300004736,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5addc8765542997dc7907022",
+      "first": "grouped",
+      "grouped": 528.5014999972191,
+      "original": 553.506299998844,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5adcd95d5542990d50227d45",
+      "first": "original",
+      "original": 603.1844000026467,
+      "grouped": 538.3121999984724,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae3417e5542990afbd1e0f7",
+      "first": "grouped",
+      "grouped": 474.81830000469927,
+      "original": 481.35309999634046,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae334345542991a06ce9951",
+      "first": "original",
+      "original": 647.4080000043614,
+      "grouped": 522.3124000040116,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abeb68d5542994516f453f9",
+      "first": "grouped",
+      "grouped": 712.2676999933901,
+      "original": 708.3487999989302,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab7aaf055429928e1fe388b",
+      "first": "original",
+      "original": 594.0786999999546,
+      "grouped": 532.3583000063081,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae1cab7554299492dc91b8a",
+      "first": "grouped",
+      "grouped": 556.2040000004345,
+      "original": 606.0799999977462,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a76059155429976ec32bce6",
+      "first": "original",
+      "original": 493.55060000380035,
+      "grouped": 458.8898000001791,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae6e5d65542992ae0d163a1",
+      "first": "grouped",
+      "grouped": 570.1517999987118,
+      "original": 548.3661000034772,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abaebab55429939ce03dd66",
+      "first": "original",
+      "original": 518.6896999948658,
+      "grouped": 474.6114999943529,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab9149d5542991b5579f0e6",
+      "first": "grouped",
+      "grouped": 502.8174000035506,
+      "original": 514.1711000032956,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5add57e35542992200553ac2",
+      "first": "original",
+      "original": 576.7800999965402,
+      "grouped": 463.16510000178823,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8fae775542992414482b3b",
+      "first": "grouped",
+      "grouped": 533.7664999970002,
+      "original": 530.4469999973662,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab5e4d0554299494045f0a7",
+      "first": "original",
+      "original": 518.4861000016099,
+      "grouped": 441.9110000017099,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab71f385542993667793f41",
+      "first": "grouped",
+      "grouped": 500.1542999962112,
+      "original": 490.0070000003325,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7d9eb55542990b8f5039cd",
+      "first": "original",
+      "original": 528.0103999975836,
+      "grouped": 487.32010000094306,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ae5e2285542996de7b71a5a",
+      "first": "grouped",
+      "grouped": 537.7898000006098,
+      "original": 553.7775999982841,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a846f395542990548d0b2b8",
+      "first": "original",
+      "original": 568.8444000043091,
+      "grouped": 501.96999999752734,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac13d745542991316484a91",
+      "first": "grouped",
+      "grouped": 513.512699995772,
+      "original": 481.2011000030907,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7d24f1554299452d57bb21",
+      "first": "original",
+      "original": 533.3059999975376,
+      "grouped": 464.5052999985637,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac28a21554299677310256e",
+      "first": "grouped",
+      "grouped": 507.2758000023896,
+      "original": 545.5543999996735,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "first": "original",
+      "original": 569.2495999974199,
+      "grouped": 463.65979999973206,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7fa11e5542995d8a8dded4",
+      "first": "grouped",
+      "grouped": 506.9281999967643,
+      "original": 575.2126000006683,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a8a315355429930ff3c0cee",
+      "first": "original",
+      "original": 615.1314999951865,
+      "grouped": 559.5461999982945,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abef2365542997ec76fd397",
+      "first": "grouped",
+      "grouped": 468.37789999699453,
+      "original": 459.11399999749847,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a78d1bd55429974737f78bd",
+      "first": "original",
+      "original": 512.6435999991372,
+      "grouped": 457.4979999961215,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab5768c554299488d4d9995",
+      "first": "grouped",
+      "grouped": 476.4779000033741,
+      "original": 518.7761999986833,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7b73985542997c3ec9718b",
+      "first": "original",
+      "original": 511.84709999506595,
+      "grouped": 435.10029999742983,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5abdb9125542993f32c2a018",
+      "first": "grouped",
+      "grouped": 483.81009999866365,
+      "original": 562.250100003439,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab7409f55429928e1fe3843",
+      "first": "original",
+      "original": 660.1680999956443,
+      "grouped": 554.2426999963936,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a745eb055429979e2882928",
+      "first": "grouped",
+      "grouped": 476.02309999638237,
+      "original": 469.0524999969057,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a887540554299206df2b27c",
+      "first": "original",
+      "original": 470.3884999980801,
+      "grouped": 390.7485999952769,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab7f030554299366779405a",
+      "first": "grouped",
+      "grouped": 583.0088000002434,
+      "original": 588.1410000001779,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a7a791f55429941d65f2669",
+      "first": "original",
+      "original": 577.809200003685,
+      "grouped": 494.09949999972014,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a90bd6555429933b8a205cf",
+      "first": "grouped",
+      "grouped": 522.2681000013836,
+      "original": 601.4419999992242,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ab433675542991751b4d6e6",
+      "first": "original",
+      "original": 520.5838999972912,
+      "grouped": 434.4543999977759,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5ac47249554299194317399c",
+      "first": "grouped",
+      "grouped": 515.7443999996758,
+      "original": 499.04850000166334,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "first": "original",
+      "original": 606.2523999935365,
+      "grouped": 552.0404999988386,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5aba04fb55429939ce03dc54",
+      "first": "grouped",
+      "grouped": 505.20050000341143,
+      "original": 551.9141999975545,
+      "matches_saved_passages": true
+    },
+    {
+      "id": "5a79f2185542996a35c1703d",
+      "first": "original",
+      "original": 478.28799999842886,
+      "grouped": 441.3598999963142,
+      "matches_saved_passages": true
+    }
+  ]
+}

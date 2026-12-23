@@ -1,0 +1,1817 @@
+{
+  "scope": "Diagnostic on previously reviewed public training examples. No model predictions.",
+  "baseline_sha256": "076e2ea96b442b59c2dddabde30cab9244912c908847f9372a51df43bc733ebf",
+  "question_ids_sha256": "759306f2e9287217f6bb13aa7a52dbe6b7fe04e06f391e5ebcf6f1bef587e794",
+  "summary": {
+    "baseline": {
+      "exact_kept": 194,
+      "inexact_kept": 29,
+      "exact_blocked": 0,
+      "inexact_blocked": 0
+    },
+    "quoted_title": {
+      "exact_kept": 12,
+      "inexact_kept": 1,
+      "exact_blocked": 182,
+      "inexact_blocked": 28
+    },
+    "single_credit": {
+      "exact_kept": 103,
+      "inexact_kept": 16,
+      "exact_blocked": 91,
+      "inexact_blocked": 13
+    },
+    "both": {
+      "exact_kept": 6,
+      "inexact_kept": 1,
+      "exact_blocked": 188,
+      "inexact_blocked": 28
+    }
+  },
+  "cases": [
+    {
+      "id": "5a7d20b055429909bec76973",
+      "work": "Blade Runner",
+      "credit": "Ridley Scott",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abe88e75542993f32c2a15c",
+      "work": "Valentine's Day (2010 film)",
+      "credit": "Garry Marshall",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a90877655429933b8a20533",
+      "work": "To Kill a Mockingbird (film)",
+      "credit": "Robert Mulligan",
+      "quoted_title": true,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5a81ba2c5542995ce29dcc5a",
+      "work": "Furia (film)",
+      "credit": "Alexandre Aja",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a85b86d5542994c784ddb63",
+      "work": "Jumper (2008 film)",
+      "credit": "Steven Gould",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae7415a5542997b22f6a643",
+      "work": "Southpaw (film)",
+      "credit": "Antoine Fuqua",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a84581f5542992ef85e23c5",
+      "work": "The Wave (2015 film)",
+      "credit": "Roar Uthaug",
+      "quoted_title": true,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae7eb925542994a481bbe26",
+      "work": "2046 (film)",
+      "credit": "Wong Kar-wai",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae73192554299572ea5477f",
+      "work": "McFarland, USA",
+      "credit": "Niki Caro",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab733395542992aa3b8c7cf",
+      "work": "The Falling (2014 film)",
+      "credit": "Carol Morley",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a790f9055429970f5fffe41",
+      "work": "Bloodline (TV series)",
+      "credit": "Sony Pictures Television",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7f7b7055429969796c1a6f",
+      "work": "Superstore (TV series)",
+      "credit": "Justin Spitzer",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab7ba9355429928e1fe38b6",
+      "work": "Revelation (2001 film)",
+      "credit": "Stuart Urban",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ae4c66d5542996836b02d21",
+      "work": "The Lion King (musical)",
+      "credit": "Julie Taymor",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5adff19b55429925eb1afb5c",
+      "work": "Tron",
+      "credit": "Steven Lisberger",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae5368c55429960a22e0262",
+      "work": "The World's End (film)",
+      "credit": "Edgar Wright",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a83049355429966c78a6aeb",
+      "work": "Tinker Bell (film)",
+      "credit": "DisneyToon Studios",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab94fed55429970cfb8ea45",
+      "work": "The Front Line (2011 film)",
+      "credit": "Jang Hoon",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae07e8855429945ae959382",
+      "work": "About a Boy (film)",
+      "credit": "Peter Hedges",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5adce2435542994d58a2f70c",
+      "work": "Glee (TV series)",
+      "credit": "Ryan Murphy",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ab757a35542993667793fc1",
+      "work": "World War Z (film)",
+      "credit": "Marc Forster",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab5b0735542992aa134a38b",
+      "work": "Child's Play 3",
+      "credit": "Jack Bender",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a804cbe5542995d8a8ddf5f",
+      "work": "Desperate Housewives",
+      "credit": "Marc Cherry",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac1b90e5542994ab5c67ddf",
+      "work": "The Fugitive (1993 film)",
+      "credit": "Roy Huggins",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae7941e5542997b22f6a7b8",
+      "work": "Frozen (2010 American film)",
+      "credit": "Adam Green",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5a7fff005542994857a76887",
+      "work": "Calvary (film)",
+      "credit": "John Michael McDonagh",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7eccd355429934daa2fc6e",
+      "work": "Trolls (film)",
+      "credit": "Thomas Dam",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a82ef4155429954d2e2ebc7",
+      "work": "Taken (film)",
+      "credit": "Pierre Morel",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5a8876b9554299206df2b28c",
+      "work": "Night on Earth",
+      "credit": "Jim Jarmusch",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae3237d55429928c423962b",
+      "work": "Becoming Jane",
+      "credit": "Julian Jarrold",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8c5164554299653c1aa03b",
+      "work": "The Week (Indian magazine)",
+      "credit": "The Malayala Manorama Co",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ae0032255429942ec259bde",
+      "work": "Matewan",
+      "credit": "John Sayles",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8fb6ab5542997ba9cb32fc",
+      "work": "The Faculty",
+      "credit": "Robert Rodriguez",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8747085542994846c1cd46",
+      "work": "Gangnam Blues",
+      "credit": "Yoo Ha",
+      "quoted_title": true,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a88ffd95542995153361245",
+      "work": "Green Zone (film)",
+      "credit": "Brian Helgeland",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae14cd555429920d52343bd",
+      "work": "I Saw the Devil",
+      "credit": "Kim Jee-woon",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae2a4c7554299495565db04",
+      "work": "The Matrix (franchise)",
+      "credit": "The Wachowskis",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab841a755429934fafe6d3e",
+      "work": "Fargo (season 2)",
+      "credit": "Noah Hawley",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac3a54d5542993915413877",
+      "work": "Tap Tap Revenge",
+      "credit": "Nate True",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a82041d554299676cceb1e1",
+      "work": "Tess (film)",
+      "credit": "Roman Polanski",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5adeb8405542992fa25da81f",
+      "work": "Alex Cross (film)",
+      "credit": "Rob Cohen",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abdafe45542992ac4f382eb",
+      "work": "8 Mile (film)",
+      "credit": "Curtis Hanson",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a7cec6e55429909bec7688d",
+      "work": "Qayamat Se Qayamat Tak",
+      "credit": "Mansoor Khan",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abac8f955429901930fa8b6",
+      "work": "The Tomorrow People (U.S. TV series)",
+      "credit": "Roger Price",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a864cf25542994775f60738",
+      "work": "Love Jones (film)",
+      "credit": "Theodore Witcher",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abad3e455429901930fa8c3",
+      "work": "Interstellar (film)",
+      "credit": "Christopher Nolan",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac06210554299294b218faf",
+      "work": "Old School (film)",
+      "credit": "Todd Phillips",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ac3afc75542995ef918c1f2",
+      "work": "Pride and Prejudice and Zombies (film)",
+      "credit": "Burr Steers",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5aba7a42554299232ef4a2e9",
+      "work": "Black Sabbath (film)",
+      "credit": "Mario Bava",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a82782f55429940e5e1a8c2",
+      "work": "In the Name of the Father (film)",
+      "credit": "Jim Sheridan",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abd08c8554299700f9d7982",
+      "work": "Room (2015 film)",
+      "credit": "Emma Donoghue",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae71b7e554299572ea546e6",
+      "work": "Purple Rain (film)",
+      "credit": "Albert Magnoli",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a89e25f5542992e4fca843b",
+      "work": "Passengers (2016 film)",
+      "credit": "Jon Spaihts",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a85e9855542996432c5711b",
+      "work": "Ænima",
+      "credit": "David Bottrill",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abd0ed25542996e802b46d6",
+      "work": "The Blues Brothers (film)",
+      "credit": "John Landis",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8af17d55429951533613b3",
+      "work": "Eugene Onegin (opera)",
+      "credit": "Pyotr Ilyich Tchaikovsky",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8b7c9c5542997f31a41d48",
+      "work": "Hell's Angels (film)",
+      "credit": "Howard Hughes",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a835c3b554299123d8c2103",
+      "work": "Adventures in Babysitting (2016 film)",
+      "credit": "John Schultz",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ae12b895542997b2ef7d118",
+      "work": "The Mask (film)",
+      "credit": "Bob Engelman",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab5415e554299637185c540",
+      "work": "Ferris Bueller's Day Off",
+      "credit": "John Hughes",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a7f1a1755429934daa2fcdc",
+      "work": "The Dam Busters (film)",
+      "credit": "Michael Anderson",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a90661d55429916514e74a9",
+      "work": "Child's Play 3",
+      "credit": "Don Mancini",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab80ca75542991d3222381b",
+      "work": "The Conjuring 2",
+      "credit": "James Wan",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abe392a5542993f32c2a09c",
+      "work": "Dishonored",
+      "credit": "Bethesda Softworks",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae14b2055429920d52343a7",
+      "work": "Geppetto (film)",
+      "credit": "Stephen Schwartz",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae5df5f5542996de7b71a3c",
+      "work": "Willow (film)",
+      "credit": "Ron Howard",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8525d95542994c784ddb0e",
+      "work": "Following",
+      "credit": "Christopher Nolan",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5adcf2a65542994ed6169c31",
+      "work": "The Hangover",
+      "credit": "Todd Phillips",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abd0244554299700f9d7958",
+      "work": "All About Anna",
+      "credit": "Jessica Nilsson",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8f071f554299458435d524",
+      "work": "A Hard Day's Night (film)",
+      "credit": "Richard Lester",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8b955b55429950cd6afd1f",
+      "work": "Slap Shot (film)",
+      "credit": "George Roy Hill",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae8019d5542994a481bbe7b",
+      "work": "40 Days and 40 Nights",
+      "credit": "Michael Lehmann",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8b53eb55429950cd6afcac",
+      "work": "What Ever Happened to Baby Jane? (1962 film)",
+      "credit": "Robert Aldrich",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7cb5285542996dd594b9a4",
+      "work": "Fidaa",
+      "credit": "Sekhar Kammula",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abdb36a55429965af743de1",
+      "work": "School of Rock",
+      "credit": "Richard Linklater",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8766bf5542996e4f3087d5",
+      "work": "Jumpin' at the Boneyard",
+      "credit": "Jeff Stanzler",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ac51bd255429924173fb5b3",
+      "work": "Point Break",
+      "credit": "Kathryn Bigelow",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae6081055429929b0807a7d",
+      "work": "Megamind",
+      "credit": "Tom McGrath",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab44e7555429942dd415f13",
+      "work": "Bachelorette (film)",
+      "credit": "Leslye Headland",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5a7dfa405542995f4f402366",
+      "work": "The Prestige (film)",
+      "credit": "Christopher Nolan",
+      "quoted_title": true,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac2ea67554299218029db92",
+      "work": "Seven (1995 film)",
+      "credit": "David Fincher",
+      "quoted_title": true,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7ba4d45542995eb53be977",
+      "work": "Just Married",
+      "credit": "Robert Simonds",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5addf6055542990dbb2f7f22",
+      "work": "Valentine's Day (2010 film)",
+      "credit": "Garry Marshall",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae60e8e554299546bf8304d",
+      "work": "Phantom Detective",
+      "credit": "Jo Sung-hee",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab489a85542990594ba9c5d",
+      "work": "Man Facing Southeast",
+      "credit": "Eliseo Subiela",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae535e45542992663a4f168",
+      "work": "Legend (2015 film)",
+      "credit": "Brian Helgeland",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a79ceea5542994f819ef0b3",
+      "work": "The Danish Girl (film)",
+      "credit": "Tom Hooper",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae0aa6655429945ae9593fb",
+      "work": "Fear X",
+      "credit": "Nicolas Winding Refn",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5addeaf25542992200553bad",
+      "work": "King Kong (2005 film)",
+      "credit": "Peter Jackson",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ac4fab255429924173fb537",
+      "work": "Enter the Void",
+      "credit": "Gaspar Noé",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a803dbf554299485f598598",
+      "work": "Good Kids",
+      "credit": "Chris McCoy",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ae76ccf5542991e8301cc99",
+      "work": "Captain America (William Burnside)",
+      "credit": "Marvel Comics",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab237295542993be8fa98cb",
+      "work": "Scrooge (1951 film)",
+      "credit": "Brian Desmond Hurst",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abcf1fe55429959677d6b5e",
+      "work": "The Truman Show",
+      "credit": "Peter Weir",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a88948f5542993e715ac04e",
+      "work": "Fury (2014 film)",
+      "credit": "David Ayer",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae643c355429929b0807b16",
+      "work": "The Maze Runner (film)",
+      "credit": "Wes Ball",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae617725542996de7b71b4f",
+      "work": "Cool Runnings",
+      "credit": "Jon Turteltaub",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a83013155429954d2e2ebf7",
+      "work": "Wicker Park (film)",
+      "credit": "Paul McGuigan",
+      "quoted_title": true,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8087d55542992bc0c4a757",
+      "work": "Next of Kin (1989 film)",
+      "credit": "Michael Jenning",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae7939f5542997b22f6a7b5",
+      "work": "Tropic Thunder",
+      "credit": "Ben Stiller",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a80f2d355429938b6142268",
+      "work": "Jacob's Ladder (film)",
+      "credit": "Alan Marshall",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a87999c5542996e4f308875",
+      "work": "Mr. Deeds",
+      "credit": "Steven Brill",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abc1264554299658360041d",
+      "work": "Flight (2012 film)",
+      "credit": "Robert Zemeckis",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7e34515542994959419927",
+      "work": "The Count of Monte Cristo (2002 film)",
+      "credit": "Kevin Reynolds",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab961b5554299743d22eb2b",
+      "work": "Love (TV series)",
+      "credit": "Judd Apatow",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5a8974c25542995153361308",
+      "work": "Total Recall (1990 film)",
+      "credit": "Paul Verhoeven",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8a713555429970aeb702e5",
+      "work": "The Incredible Hulk (film)",
+      "credit": "Louis Leterrier",
+      "quoted_title": true,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae1f8455542997f29b3c1d2",
+      "work": "Rush (2013 film)",
+      "credit": "Peter Morgan",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abef2505542993fe9a41db2",
+      "work": "Downfall (2004 film)",
+      "credit": "Oliver Hirschbiegel",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac06291554299294b218fb3",
+      "work": "My Mighty Princess",
+      "credit": "Kwak Jae-yong",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae2154c5542994d89d5b336",
+      "work": "The Sopranos",
+      "credit": "David Chase",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5adeaf2055429939a52fe953",
+      "work": "Lovers (1991 film)",
+      "credit": "Vicente Aranda",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5abdc04655429933744ab81a",
+      "work": "Cat People (1942 film)",
+      "credit": "Jacques Tourneur",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7e71355542991319bc94b7",
+      "work": "RoboCop (2014 film)",
+      "credit": "Joshua Zetumer",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8113e155429903bc27b91a",
+      "work": "Hated in the Nation (Black Mirror)",
+      "credit": "James Hawes",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac4113e5542997ea680c9d6",
+      "work": "A Little Princess (1995 film)",
+      "credit": "Alfonso Cuarón",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ab8688a5542990e739ec8ee",
+      "work": "Psycho-Pass",
+      "credit": "Gen Urobuchi",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a86228c55429960ec39b622",
+      "work": "The Deal (2015 film)",
+      "credit": "Son Yong-ho",
+      "quoted_title": true,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abdcaa155429965af743e4c",
+      "work": "Ghost (1990 film)",
+      "credit": "Jerry Zucker",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a809f295542996402f6a5b5",
+      "work": "A Dirty Carnival",
+      "credit": "Yoo Ha",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae26cdd5542994d89d5b422",
+      "work": "Slasher (TV series)",
+      "credit": "Aaron Martin",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ac0d817554299294b219037",
+      "work": "Colombiana",
+      "credit": "Olivier Megaton",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5adc18f7554299438c868d55",
+      "work": "Legend (1985 film)",
+      "credit": "Ridley Scott",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5adc267d5542994650320c92",
+      "work": "Grandma Got Run Over by a Reindeer (film)",
+      "credit": "Phil Roman",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a84829b5542997175ce1ed9",
+      "work": "My Wife Is a Gangster",
+      "credit": "Jo Jin-kyu",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae140225542997b2ef7d176",
+      "work": "My Cousin Rachel (2017 film)",
+      "credit": "Roger Michell",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a9042a05542990a984935d8",
+      "work": "Trainspotting (film)",
+      "credit": "Danny Boyle",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5adf65935542995ec70e8feb",
+      "work": "The Thomas Crown Affair (1999 film)",
+      "credit": "John McTiernan",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab911b055429919ba4e2389",
+      "work": "The Inbetweeners Movie",
+      "credit": "Ben Palmer",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5aba779955429901930fa7e5",
+      "work": "The Dark Knight (film)",
+      "credit": "Christopher Nolan",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8f9131554299458435d677",
+      "work": "The Prince and Me",
+      "credit": "Martha Coolidge",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8a63ff55429930ff3c0dc0",
+      "work": "The Brand New Testament",
+      "credit": "Jaco Van Dormael",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abaeee45542996cc5e49f19",
+      "work": "Adventure Time (season 1)",
+      "credit": "Pendleton Ward",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a7e77c955429949594199ca",
+      "work": "Always (2011 film)",
+      "credit": "Song Il-gon",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5aba72755542994dbf019910",
+      "work": "On the Waterfront",
+      "credit": "Budd Schulberg",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae69bfe5542996d980e7c59",
+      "work": "Alligator (film)",
+      "credit": "John Sayles",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ac51dee55429924173fb5c6",
+      "work": "It (2017 film)",
+      "credit": "Andy Muschietti",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac2c522554299657fa29040",
+      "work": "Earth Girls Are Easy",
+      "credit": "Julien Temple",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5adf52585542995ec70e8fc2",
+      "work": "Slap Shot (film)",
+      "credit": "George Roy Hill",
+      "quoted_title": true,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5adea51855429975fa854f33",
+      "work": "Woman of Fire",
+      "credit": "Kim Ki-young",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a90aa7a55429916514e7517",
+      "work": "Clueless (film)",
+      "credit": "Amy Heckerling",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7f1a3d55429934daa2fcdd",
+      "work": "The Wedding Planner",
+      "credit": "Adam Shankman",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abd0d065542996e802b46c4",
+      "work": "Suspiria (upcoming film)",
+      "credit": "David Kajganich",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ae1b48d554299492dc91b76",
+      "work": "Ghost Notes",
+      "credit": "Brad Wood",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ac00c435542997d642959b1",
+      "work": "Gift of the Night Fury",
+      "credit": "Tom Owens",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5adc6970554299438c868dab",
+      "work": "Summertime (2001 film)",
+      "credit": "Park Jae-ho",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab8737055429934fafe6dc6",
+      "work": "Caché (film)",
+      "credit": "Michael Haneke",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abf0aa65542997719eab633",
+      "work": "The Emperor's New Groove",
+      "credit": "Mark Dindal",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abb7d4e5542996cc5e4a004",
+      "work": "Tommy Boy",
+      "credit": "Lorne Michaels",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a86e9e75542991e7718168c",
+      "work": "LazyTown",
+      "credit": "Magnús Scheving",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8a59e65542996c9b8d5ec2",
+      "work": "Love Actually",
+      "credit": "Richard Curtis",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abda71555429965af743d9d",
+      "work": "Star Wars",
+      "credit": "George Lucas",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a844e2d554299123d8c21f3",
+      "work": "Land of Mine",
+      "credit": "Martin Zandvliet",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a88fea45542995153361237",
+      "work": "A Fever You Can't Sweat Out",
+      "credit": "Matt Squire",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ade05b65542995b365fabc8",
+      "work": "Match Point",
+      "credit": "Woody Allen",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ac0644b554299294b218fc0",
+      "work": "8 Mile (film)",
+      "credit": "Scott Silver",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abe4ba15542991f6610612a",
+      "work": "The Princess Bride (film)",
+      "credit": "Rob Reiner",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a851a005542997175ce1f79",
+      "work": "The Backyardigans",
+      "credit": "Janice Burgess",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8326c45542990548d0b197",
+      "work": "Boy (album)",
+      "credit": "Steve Lillywhite",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab40df755429976abd1bd48",
+      "work": "The Rocky Horror Picture Show",
+      "credit": "Jim Sharman",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a87b1b15542994775f607ea",
+      "work": "Obsessed (2014 film)",
+      "credit": "Kim Dae-woo",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5aba516e5542994dbf0198d7",
+      "work": "The Muppets' Wizard of Oz",
+      "credit": "Kirk Thatcher",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae012d155429925eb1afbff",
+      "work": "Two Brothers (2004 film)",
+      "credit": "Jean-Jacques Annaud",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae79d065542997ec27276bc",
+      "work": "The Wolf of Wall Street (2013 film)",
+      "credit": "Terence Winter",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae5c9bf55429929b080798f",
+      "work": "Valerian and the City of a Thousand Planets",
+      "credit": "Luc Besson",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab6fc445542991d32223710",
+      "work": "The Faculty",
+      "credit": "Kevin Williamson",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8008b65542992bc0c4a689",
+      "work": "Salt (2010 film)",
+      "credit": "Phillip Noyce",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae6906855429908198fa620",
+      "work": "Back to the Future (franchise)",
+      "credit": "Robert Zemeckis",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab25f665542993be8fa98ee",
+      "work": "It's Complicated (film)",
+      "credit": "Nancy Meyers",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ae65cb15542996d980e7b11",
+      "work": "Arthur (1981 film)",
+      "credit": "Steve Gordon",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5abb173e5542996cc5e49f9f",
+      "work": "Weekend at Bernie's",
+      "credit": "Ted Kotcheff",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae1fbc35542997283cd2306",
+      "work": "Apollo 18 (film)",
+      "credit": "Gonzalo López-Gallego",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5adbf4cd554299438c868ce6",
+      "work": "Moonlight (2016 film)",
+      "credit": "Barry Jenkins",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8afb5d55429949d91db454",
+      "work": "Oasis (2002 film)",
+      "credit": "Lee Chang-dong",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8a20145542996c9b8d5e01",
+      "work": "Veteran (2015 film)",
+      "credit": "Ryoo Seung-wan",
+      "quoted_title": true,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ac05f585542992a796ded05",
+      "work": "300 (film)",
+      "credit": "Zack Snyder",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab83cfc5542990e739ec884",
+      "work": "A Little Princess (1995 film)",
+      "credit": "Alfonso Cuarón",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5a7c2fce5542996dd594b8b6",
+      "work": "Chloe (film)",
+      "credit": "Atom Egoyan",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac1bd325542991316484bba",
+      "work": "2046 (film)",
+      "credit": "Wong Kar-wai",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7f99f055429969796c1ade",
+      "work": "Official U.S. PlayStation Magazine",
+      "credit": "Ziff Davis Media",
+      "quoted_title": true,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a7ff7ab55429969796c1b8d",
+      "work": "The Main Event (1979 film)",
+      "credit": "Howard Zieff",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abe89255542993f32c2a15e",
+      "work": "Swept Away (2002 film)",
+      "credit": "Guy Ritchie",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae378f95542992e3233c414",
+      "work": "Unfriended",
+      "credit": "Levan Gabriadze",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ab275df554299722f9b4d38",
+      "work": "Playing for Keeps (2012 film)",
+      "credit": "Gabriele Muccino",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ade1c5955429975fa854e5a",
+      "work": "Bend It Like Beckham",
+      "credit": "Gurinder Chadha",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8b519b55429950cd6afc9d",
+      "work": "Ae Dil Hai Mushkil",
+      "credit": "Karan Johar",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8533525542997b5ce3ffc1",
+      "work": "Puppy Dog Pals",
+      "credit": "Harland Williams",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a82646355429940e5e1a8a2",
+      "work": "Moonlight (2016 film)",
+      "credit": "Barry Jenkins",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab7befe5542991d322237a7",
+      "work": "Fury (2014 film)",
+      "credit": "David Ayer",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a861fcc5542994775f60707",
+      "work": "Atomic Blonde",
+      "credit": "David Leitch",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac23b5655429951e9e684b3",
+      "work": "Do the Right Thing",
+      "credit": "Spike Lee",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ac1c52055429964131be283",
+      "work": "Bad Education (film)",
+      "credit": "Pedro Almodóvar",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ac42b11554299076e296d7d",
+      "work": "Face/Off",
+      "credit": "John Woo",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae7518f5542997b22f6a6c6",
+      "work": "The Mighty Ducks",
+      "credit": "Stephen Herek",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae745115542997b22f6a66b",
+      "work": "Merry Christmas, Mr. Lawrence",
+      "credit": "Jeremy Thomas",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8c6481554299240d9c2152",
+      "work": "Once (musical)",
+      "credit": "Enda Walsh",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5a7d95705542990b8f5039be",
+      "work": "Who Framed Roger Rabbit",
+      "credit": "Robert Zemeckis",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ac3907f554299741d48a296",
+      "work": "The Tenant",
+      "credit": "Roman Polanski",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8af88d55429950cd6afc32",
+      "work": "Serendipity (film)",
+      "credit": "Peter Chelsom",
+      "quoted_title": true,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8f0aa7554299458435d53f",
+      "work": "Legend (2015 film)",
+      "credit": "Brian Helgeland",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae73f795542991e8301cc3c",
+      "work": "Drop Dead Gorgeous (film)",
+      "credit": "Michael Patrick Jann",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ade7f9655429975fa854edf",
+      "work": "Closer (2004 film)",
+      "credit": "Patrick Marber",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5adddbd45542992200553b66",
+      "work": "Code Geass",
+      "credit": "Gorō Taniguchi",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ab4c48c55429942dd415f8b",
+      "work": "Kindergarten Cop",
+      "credit": "Ivan Reitman",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a82fbbc55429954d2e2ebe4",
+      "work": "The Magdalene Sisters",
+      "credit": "Peter Mullan",
+      "quoted_title": true,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a7d29625542995ed0d16613",
+      "work": "Young Adult (film)",
+      "credit": "Jason Reitman",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ae72bf45542991e8301cb89",
+      "work": "After the Wedding",
+      "credit": "Susanne Bier",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5abb22645542992ccd8e7f20",
+      "work": "Oedipus Rex (1967 film)",
+      "credit": "Pier Paolo Pasolini",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": false
+    },
+    {
+      "id": "5ab7c5155542991d322237bb",
+      "work": "Gorillas in the Mist",
+      "credit": "Michael Apted",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae4a2595542995ad6573ddd",
+      "work": "Insidious (film)",
+      "credit": "Leigh Whannell",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5ae48dd15542995ad6573d7c",
+      "work": "Vincent (1982 film)",
+      "credit": "Tim Burton",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ab673df5542995eadeeffeb",
+      "work": "Coal Miner's Daughter (film)",
+      "credit": "Michael Apted",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae819745542997ec2727706",
+      "work": "Youth (2015 film)",
+      "credit": "Paolo Sorrentino",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ae14d2055429920d52343c0",
+      "work": "Battle Royale (film)",
+      "credit": "Kinji Fukasaku",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8db28c5542994ba4e3dd08",
+      "work": "Love Story (1970 film)",
+      "credit": "Erich Segal",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a7d1f5d55429909bec76967",
+      "work": "The Constant Gardener (film)",
+      "credit": "Fernando Meirelles",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a871e7c5542991e771816d2",
+      "work": "The Poseidon Adventure (1972 film)",
+      "credit": "Irwin Allen",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a8dea075542995085b37358",
+      "work": "Love, Lies (2016 film)",
+      "credit": "Park Heung-sik",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5a8e8df65542990e94052b50",
+      "work": "The Sorcerer's Apprentice (2010 film)",
+      "credit": "Jon Turteltaub",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": true
+    },
+    {
+      "id": "5a7b1ad655429927d897bf3d",
+      "work": "Coraline (film)",
+      "credit": "Henry Selick",
+      "quoted_title": false,
+      "single_credit": false,
+      "exact": false
+    },
+    {
+      "id": "5ade1f5d55429975fa854e77",
+      "work": "Black Swan (film)",
+      "credit": "Darren Aronofsky",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5ab41123554299753aec5a31",
+      "work": "My Girlfriend Is an Agent",
+      "credit": "Shin Tae-ra",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    },
+    {
+      "id": "5a8f0bbb5542997ba9cb318c",
+      "work": "The Lovely Bones (film)",
+      "credit": "Peter Jackson",
+      "quoted_title": false,
+      "single_credit": true,
+      "exact": true
+    }
+  ]
+}

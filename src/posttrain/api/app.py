@@ -12,7 +12,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from starlette.concurrency import run_in_threadpool
 from starlette.staticfiles import StaticFiles
 
-from posttrain.api.schemas import AnswerRequest, AnswerResponse, RetrieveRequest, RetrieveResponse, SourceResponse
+from posttrain.api.schemas import AnswerRequest, AnswerWithRelatedArticle, RetrieveRequest, RetrieveResponse, SourceResponse
 from posttrain.generate.service import GenerationUnavailable, load_generation_service
 from posttrain.retrieve.service import (
     RetrievalBusy, RetrievalService, RetrievalUnavailable, SourceNotFound, load_retrieval_service,
@@ -65,7 +65,15 @@ class BodyLimitMiddleware:
 
 
 def create_app(config_path: Path | None = None, *, service_factory: Callable[[], RetrievalService] | None = None,
-               generation_config_path: Path | None = None, generation_factory=None) -> FastAPI:
+               generation_config_path: Path | None = None, generation_factory=None, kaggle=False) -> FastAPI:
+    if kaggle:
+        from posttrain.generate.live import LiveGeneration
+        from starlette.middleware.trustedhost import TrustedHostMiddleware
+
+        if generation_config_path or generation_factory:
+            raise ValueError("Select a single generation runtime")
+        generation_factory = lambda retrieval: LiveGeneration(retrieval, ROOT)
+
     def default_factory():
         return load_retrieval_service(config_path or ROOT / "configs/qdrant.hotpot.yaml", project_root=ROOT)
 
@@ -91,6 +99,24 @@ def create_app(config_path: Path | None = None, *, service_factory: Callable[[],
     app.state.retrieval = None
     app.state.generation = None
     app.add_middleware(BodyLimitMiddleware)
+    if kaggle:
+        app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
+
+        @app.post("/v1/generation/session", include_in_schema=False)
+        async def session(request: Request):
+            if (request.headers.get("origin") != "http://" + request.headers["host"]
+                    or request.headers.get("content-type") != "application/json"):
+                return JSONResponse(status_code=403, content={"detail": "Use the local search page."})
+            try:
+                data = await request.json()
+            except (ValueError, UnicodeError):
+                data = None
+            generation = request.app.state.generation
+            if data == {"disconnect": True}:
+                return await run_in_threadpool(generation.disconnect)
+            if isinstance(data, dict) and isinstance(data.get("url"), str):
+                return await run_in_threadpool(generation.connect, data["url"])
+            return JSONResponse(status_code=400, content={"detail": "Invalid session request."})
     app.mount("/assets", RevalidatedStaticFiles(directory=STATIC), name="assets")
 
     @app.get("/", include_in_schema=False)
@@ -145,14 +171,16 @@ def create_app(config_path: Path | None = None, *, service_factory: Callable[[],
             return {"ready": False, "blockers": [{"code": "not_started", "message": "Generation has not started."}]}
         return generation.status()
 
-    @app.post("/v1/answer", response_model=AnswerResponse, tags=["generation"], responses={
+    @app.post("/v1/answer", response_model=AnswerWithRelatedArticle, response_model_exclude_none=True,
+              tags=["generation"], responses={
         429: {"description": "Retrieval or generation is busy"},
         503: {"description": "Original generation assets or runtime are unavailable"}})
     def answer(body: AnswerRequest, request: Request):
         generation = request.app.state.generation
         if generation is None:
             raise GenerationUnavailable("Original answer generation is unavailable.")
-        return generation.answer(body.question)
+        response = generation.answer(body.question)
+        return {**response, "related_article": service(request).related_article(response)}
 
     @app.post("/v1/retrieve", response_model=RetrieveResponse, tags=["retrieval"], responses={
         413: {"description": "Request body exceeds 32 KiB"},

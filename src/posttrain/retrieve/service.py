@@ -66,10 +66,31 @@ class RetrievalService:
         self.env.rerank_cache.clear()
 
     @staticmethod
+    def _source_link(title: str) -> dict:
+        source_id = point_id(title)
+        return {"source_id": source_id, "title": title, "source_url": f"/v1/sources/{source_id}"}
+
+    @staticmethod
     def _source(doc: dict) -> dict:
-        source_id = point_id(doc["title"])
-        return {"source_id": source_id, "title": doc["title"], "text": doc["text"],
-                "source_url": f"/v1/sources/{source_id}"}
+        return {**RetrievalService._source_link(doc["title"]), "text": doc["text"]}
+
+    def _has_title(self, title: str) -> bool:
+        return point_id(title) in self.dense.index.by_id
+
+    def related_article(self, response: dict) -> dict | None:
+        """Offer a separate reading link without changing what the generator saw."""
+        title = response["answer"].strip()
+        if (self._closed or response["index_fingerprint"] != self._info["index_fingerprint"]
+                or response["abstained"] or len(title) < 2 or title.casefold() in {"yes", "no"}
+                or not any(c.isalpha() for c in title) or not self._has_title(title)):
+            return None
+        passages = response["passages"]
+        if any(doc["title"] == title for doc in passages):
+            return None
+        mention = re.compile(r"(?<!\w)" + re.escape(title) + r"(?!\w)")
+        if any(mention.search(doc["text"]) for doc in passages):
+            return self._source_link(title)
+        return None
 
     def source(self, source_id: str) -> dict:
         if self._closed:

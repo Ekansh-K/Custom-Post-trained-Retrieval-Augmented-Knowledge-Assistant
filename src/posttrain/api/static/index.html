@@ -35,7 +35,7 @@
   </aside>
 
   <main class="main">
-    <header class="topbar"><span>Workspace <span class="slash">/</span> Search</span><span class="mode">Source retrieval</span></header>
+    <header class="topbar"><span>Workspace <span class="slash">/</span> Search</span><span id="mode" class="mode">Source retrieval</span><button id="runtime" class="secondary-button" type="button" hidden>Connect Kaggle</button></header>
     <div class="content">
       <section class="search-section" aria-labelledby="page-title">
         <div class="eyebrow">Knowledge workspace</div>
@@ -60,7 +60,15 @@
 
       <section id="results-section" hidden aria-labelledby="results-heading">
         <div class="results-header"><div><h2 id="results-heading">Retrieved sources</h2><p id="results-meta"></p></div><div class="result-actions"><span id="search-type" class="search-type"></span><button id="answer-button" class="secondary-button" type="button" hidden>Generate answer</button></div></div>
-        <section id="answer-section" class="source-card" aria-labelledby="answer-heading" hidden><h2 id="answer-heading">Answer</h2><p id="generated-answer"></p></section>
+        <section id="answer-section" class="source-card" aria-labelledby="answer-heading" hidden>
+          <h2 id="answer-heading">Answer</h2>
+          <p id="generated-answer"></p>
+          <p id="search-history" hidden></p>
+          <div id="related-article" hidden>
+            <button id="read-related" type="button" class="open-source" aria-describedby="related-note">Read related article</button>
+            <span id="related-note">This title matches the answer. Qwen did not use the article.</span>
+          </div>
+        </section>
         <div id="results" class="results"></div>
         <form id="followup-form" class="followup-panel">
           <div class="followup-heading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v8a4 4 0 0 0 4 4h10M14 11l5 5-5 5"/></svg><label for="followup-query">Search for a missing fact</label></div>
@@ -68,12 +76,23 @@
           <div class="followup-controls"><input id="followup-query" name="query" maxlength="2000" required placeholder="An entity, name, or topic"><button id="followup-button" class="secondary-button" type="submit">Follow up</button></div>
         </form>
       </section>
-      <footer id="page-note" class="page-note">This workspace searches a reconstructed HotpotQA collection. Generated answers are unavailable on this runtime.</footer>
+      <footer id="page-note" class="page-note"></footer>
     </div>
   </main>
 
+  <dialog id="session-dialog" aria-labelledby="session-heading">
+    <form id="session-form" autocomplete="off">
+      <h2 id="session-heading">Connect Kaggle</h2>
+      <p>Start the private notebook with two T4 GPUs. In Run → Kaggle Jupyter Server, copy the VS Code compatible URL.</p>
+      <label for="session-url">Private session URL</label>
+      <input id="session-url" type="password" autocomplete="off" required maxlength="8192">
+      <p>Generating an answer sends the question and retrieved passages to this session. The URL stays in memory until you disconnect.</p>
+      <div id="session-status" role="status"></div>
+      <div class="result-actions"><button type="button" id="cancel-session" class="secondary-button">Close</button><button class="primary-button" id="start-session">Connect</button></div>
+    </form>
+  </dialog>
   <dialog id="source-dialog" class="source-dialog" aria-labelledby="source-title">
-    <div class="source-toolbar"><span>Retrieved passage</span><button id="close-source" class="icon-button" aria-label="Close source" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+    <div class="source-toolbar"><span id="source-kind">Retrieved passage</span><button id="close-source" class="icon-button" aria-label="Close source" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
     <h2 id="source-title"></h2>
     <p id="source-status" role="status" aria-live="polite"></p>
     <p id="source-text" class="source-text"></p>

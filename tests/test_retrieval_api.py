@@ -51,6 +51,18 @@ def retrieval(tmp_path):
     service.close()
 
 
+def test_related_article_requires_a_distinct_mentioned_title(retrieval):
+    service, dense_calls, rerank_calls = retrieval
+    response = {"index_fingerprint": service.ready()["index_fingerprint"], "abstained": False,
+                "answer": "Ada", "passages": [{"title": "Film", "text": "Directed by Ada."}]}
+    assert service.related_article(response)["source_id"] == point_id("Ada")
+    for change in ({"abstained": True}, {"index_fingerprint": "other"},
+                   {"passages": [{"title": "Film", "text": "Adams, xAda and ada."}]},
+                   {"answer": "Missing", "passages": [{"title": "Film", "text": "Missing."}]}):
+        assert service.related_article({**response, **change}) is None
+    assert not dense_calls and not rerank_calls
+
+
 def test_lifespan_search_source_and_followup(retrieval):
     service, dense_calls, rerank_calls = retrieval
     loads = []

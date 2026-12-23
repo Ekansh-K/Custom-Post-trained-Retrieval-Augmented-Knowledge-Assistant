@@ -1,0 +1,44 @@
+{
+  "scope": "Paired CPU timing of local evidence verification only. No retrieval, reranking or model generation.",
+  "method": "Verify each saved initial top three with both readers. Alternate which goes first. Compare complete documents, vector arrays and fingerprints outside the timed calls.",
+  "python": "3.12.10",
+  "orjson": "3.12.0",
+  "numpy": "2.2.6",
+  "initial_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655",
+  "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+  "original_reader_sha256": "bd8ac1810925d15089e2a484ea01a3f8a81b0c42e21ac14ea2293f8c18bf9376",
+  "new_reader_sha256": "398f8108b12fb39d52a35cb7024e71616b68624adc2c693e218d3a0f5758a724",
+  "queries": 256,
+  "passages": 768,
+  "unique_shards": 480,
+  "identical_shard_pairs": 750,
+  "before": {
+    "median_ms": 80.933,
+    "p95_ms": 100.536
+  },
+  "after": {
+    "median_ms": 66.495,
+    "p95_ms": 81.055
+  },
+  "after_faster": 247,
+  "even_before_first": {
+    "before": {
+      "median_ms": 81.562,
+      "p95_ms": 99.63
+    },
+    "after": {
+      "median_ms": 65.784,
+      "p95_ms": 80.121
+    }
+  },
+  "odd_after_first": {
+    "before": {
+      "median_ms": 80.245,
+      "p95_ms": 102.089
+    },
+    "after": {
+      "median_ms": 66.729,
+      "p95_ms": 81.515
+    }
+  }
+}

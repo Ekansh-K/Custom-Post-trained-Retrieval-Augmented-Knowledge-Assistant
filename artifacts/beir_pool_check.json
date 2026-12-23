@@ -1,0 +1,93 @@
+{
+  "scope": "Initial retrieval on the reconstructed development set. No generation or final test.",
+  "reference_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655",
+  "queries": 256,
+  "verified_baseline_top3": 256,
+  "unique_candidates": 27769,
+  "trials": {
+    "rrf20": {
+      "mean_candidates": 20.0,
+      "pool": {
+        "mean_support_title_recall": 0.80859375,
+        "all_support_titles_found": 0.640625
+      },
+      "top3": {
+        "mean_support_title_recall": 0.76953125,
+        "all_support_titles_found": 0.57421875,
+        "complete_evidence": 147,
+        "gained": 0,
+        "lost": 0
+      },
+      "top5": {
+        "mean_support_title_recall": 0.802734375,
+        "all_support_titles_found": 0.62890625,
+        "complete_evidence": 161,
+        "gained": 14,
+        "lost": 0
+      }
+    },
+    "dense20": {
+      "mean_candidates": 20.0,
+      "pool": {
+        "mean_support_title_recall": 0.798828125,
+        "all_support_titles_found": 0.640625
+      },
+      "top3": {
+        "mean_support_title_recall": 0.759765625,
+        "all_support_titles_found": 0.56640625,
+        "complete_evidence": 145,
+        "gained": 9,
+        "lost": 11
+      },
+      "top5": {
+        "mean_support_title_recall": 0.791015625,
+        "all_support_titles_found": 0.625,
+        "complete_evidence": 160,
+        "gained": 22,
+        "lost": 9
+      }
+    },
+    "rrf40": {
+      "mean_candidates": 40.0,
+      "pool": {
+        "mean_support_title_recall": 0.841796875,
+        "all_support_titles_found": 0.703125
+      },
+      "top3": {
+        "mean_support_title_recall": 0.78515625,
+        "all_support_titles_found": 0.59765625,
+        "complete_evidence": 153,
+        "gained": 9,
+        "lost": 3
+      },
+      "top5": {
+        "mean_support_title_recall": 0.822265625,
+        "all_support_titles_found": 0.6640625,
+        "complete_evidence": 170,
+        "gained": 23,
+        "lost": 0
+      }
+    },
+    "rrf20_plus_dense20": {
+      "mean_candidates": 28.828125,
+      "pool": {
+        "mean_support_title_recall": 0.833984375,
+        "all_support_titles_found": 0.6875
+      },
+      "top3": {
+        "mean_support_title_recall": 0.783203125,
+        "all_support_titles_found": 0.59375,
+        "complete_evidence": 152,
+        "gained": 7,
+        "lost": 2
+      },
+      "top5": {
+        "mean_support_title_recall": 0.818359375,
+        "all_support_titles_found": 0.65625,
+        "complete_evidence": 168,
+        "gained": 21,
+        "lost": 0
+      }
+    }
+  }
+}

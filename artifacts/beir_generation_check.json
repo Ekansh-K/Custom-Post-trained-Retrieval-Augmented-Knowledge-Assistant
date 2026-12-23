@@ -1,0 +1,152 @@
+{
+  "scope": "Reconstructed development comparison. The reserved final test was not run.",
+  "report_sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e",
+  "runs": [
+    {
+      "version": 6,
+      "url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime?scriptVersionId=383414665",
+      "finished": 137,
+      "pending": 119
+    },
+    {
+      "version": 7,
+      "url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime?scriptVersionId=383426418",
+      "finished": 94,
+      "pending": 25
+    },
+    {
+      "version": 8,
+      "url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime?scriptVersionId=383434996",
+      "finished": 25,
+      "pending": 0
+    }
+  ],
+  "metrics": {
+    "exact_matches": 189,
+    "em": 0.73828125,
+    "mean_f1": 0.8010726686507936,
+    "followup_searches": 144,
+    "questions_with_followups": 119,
+    "verified_sources": 1081,
+    "abstentions": 0
+  },
+  "support_sentence_coverage": {
+    "initial_support": 147,
+    "final_support": 205,
+    "exact_with_full_support": 169,
+    "exact_with_partial_support": 20
+  },
+  "exact_match_changes": {
+    "retained": 188,
+    "missed_both": 49,
+    "lost": 18,
+    "gained": 1
+  },
+  "lost_matches_with_new_evidence_gaps": 13,
+  "lost_matches": [
+    {
+      "id": "5ae3b4d05542992f92d82349",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5a74248855429929fddd83e5",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5abd04f15542996e802b467e",
+      "small_complete_support": false,
+      "full_complete_support": false
+    },
+    {
+      "id": "5a74bdbf5542996c70cfadc7",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5a904e725542995651fb5118",
+      "small_complete_support": true,
+      "full_complete_support": true
+    },
+    {
+      "id": "5a822d4655429926c1cdae45",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5a74a3bd55429979e28829da",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5add3b665542997545bbbcd2",
+      "small_complete_support": true,
+      "full_complete_support": true
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5add85b65542997545bbbd61",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5adffc93554299025d62a39f",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5adccafb5542992c1e3a2401",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5ab90af655429916710eb0ec",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5ac36a07554299218029dbd5",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5a73f2265542993a88ae2ea9",
+      "small_complete_support": true,
+      "full_complete_support": false
+    },
+    {
+      "id": "5ab265de5542993be8fa9901",
+      "small_complete_support": true,
+      "full_complete_support": true
+    },
+    {
+      "id": "5a79f2185542996a35c1703d",
+      "small_complete_support": true,
+      "full_complete_support": true
+    }
+  ],
+  "unique_sources_verified_against_qdrant": 1078,
+  "small_collection_count": 20855,
+  "full_collection_count": 5233235,
+  "verified_identities": [
+    "ordered development questions and references",
+    "original Qwen model and gated policy",
+    "adapter and configuration",
+    "all three packages and retrieved passages",
+    "reserved ID files"
+  ],
+  "failed_before_inference": {
+    "version": 5,
+    "cause": "The first entry point passed a dictionary where the loader expected a YAML path. The corrected entry point ran in version 6."
+  }
+}

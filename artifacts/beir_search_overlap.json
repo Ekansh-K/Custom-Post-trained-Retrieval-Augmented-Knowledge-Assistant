@@ -1,0 +1,24 @@
+{
+  "scope": "Full BEIR initial development searches. Local BM25, fusion and shard verification with saved exact dense results and reranker order.",
+  "initial_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655",
+  "bm25_fingerprint": "f9d3d550950305ed1ed3f615d513d7157e708591ff7efcf4113aeb76ceca4233",
+  "document_count": 5233235,
+  "queries": 256,
+  "identical_ordered_bm25_top60": 256,
+  "identical_ordered_fused_top20": 256,
+  "identical_ordered_top3_with_saved_ranking": 256,
+  "passages_verified_against_shards": 768,
+  "worker_bm25_search": {
+    "median_ms": 92.938,
+    "p95_ms": 182.087
+  },
+  "prior_exact_qdrant_lookup": {
+    "median_ms": 192.96,
+    "p95_ms": 219.924
+  },
+  "bm25_shorter_than_prior_dense_lookup": 246,
+  "timing_scope": "BM25 search only, excluding worker creation and sorting. The Qdrant timings came from the earlier serial run. These are separate measurements and cannot establish an API speedup.",
+  "live_qdrant": false,
+  "reranker_executed": false,
+  "reserved_final_test_executed": false
+}

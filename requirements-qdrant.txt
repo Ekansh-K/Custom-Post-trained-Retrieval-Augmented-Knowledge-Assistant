@@ -5,6 +5,8 @@ numpy==2.2.6
 bm25s==0.3.17
 qdrant-client==1.20.0
 huggingface-hub==1.14.0
-pyarrow==24.0.0
+pyarrow==26.0.1; sys_platform == "win32"
+pyarrow==24.0.0; sys_platform != "win32"
 PyYAML==6.0.2
 threadpoolctl==3.5.0
+orjson==3.12.0

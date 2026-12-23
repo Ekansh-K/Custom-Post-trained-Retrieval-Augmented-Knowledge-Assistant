@@ -653,3 +653,14 @@
 .results-header{flex-wrap:wrap;gap:12px}
 .result-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px}
 #answer-section{margin-bottom:16px}
+#session-dialog{width:min(440px,92vw);margin:auto;border:1px solid var(--border);border-radius:16px;color:var(--ink);padding:24px}
+#session-dialog::backdrop{background:#121d3566}
+#session-form{display:grid;gap:14px}
+#session-form p,#search-history,#session-status{font-size:.9rem;line-height:1.55;color:var(--muted);overflow-wrap:anywhere}
+#session-status:empty{display:none}
+#session-url{min-width:0;border:1px solid #ccd8ee;border-radius:7px;padding:12px}
+#generated-answer{overflow-wrap:anywhere}
+#related-article{margin-top:12px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
+#related-note{font-size:.875rem;color:var(--muted);line-height:1.5}
+#runtime{font-size:.8125rem;padding:8px 12px}
+@media(max-width:440px){.topbar:has(#runtime:not([hidden]))>span:first-child{display:none}.topbar:has(#runtime:not([hidden])){justify-content:flex-end}}

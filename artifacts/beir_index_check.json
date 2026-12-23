@@ -1,0 +1,45 @@
+{
+  "source_fingerprint": "be5c119c4d339df00b2ab0b4905f7c84456f4747774ea91b0b50609b5bb2725c",
+  "dense": {
+    "verified": 5233235,
+    "reused": 8192,
+    "total": 5233235,
+    "complete": true,
+    "verified_shards_sha256": "d6604634850d73075dfc7dce68e403725beecb96b928f9b6a7332cbf1aa3fad2",
+    "seconds_after_source_check": 8655.383694299962,
+    "peak_cuda_allocated_bytes": 233069568
+  },
+  "shard_count": 1278,
+  "bm25": {
+    "schema_version": 1,
+    "source": "be5c119c4d339df00b2ab0b4905f7c84456f4747774ea91b0b50609b5bb2725c",
+    "count": 5233235,
+    "bm25s": "0.3.17",
+    "method": "lucene",
+    "k1": 1.5,
+    "b": 0.75,
+    "terms": 2220584,
+    "postings": 177139505,
+    "mean_length": 47.592668588358826,
+    "files": {
+      "data.csc.index.npy": "a23f5429c906c75532540dcb045a949c851914b4e1daaecb5e1819332d31c4b1",
+      "indices.csc.index.npy": "9a2bcc0f2dd46204fbcac99332331aa38f45eb8dab1924d840fa9a31c65d4678",
+      "indptr.csc.index.npy": "5a2b88da21f27b2831cab782142eded3cf69c5b0823e36a376ca152e3b14b744",
+      "params.index.json": "c06d769576dadbe561cd6c351023d5492e8c6299d563a16a71913e34f77e03e2",
+      "titles.jsonl": "f0eb16eeebd74631ebcd34c0c97f1b4ad6e89bb4c340b12c398deafcff92b81f",
+      "vocab.index.json": "517ed8a7955a5ac7b74f05917cc262c7ec5717a1291ec55f3cb5b7cae43df63e"
+    },
+    "fingerprint": "f9d3d550950305ed1ed3f615d513d7157e708591ff7efcf4113aeb76ceca4233"
+  },
+  "qdrant": {
+    "run": "70a022dfb8d037651b95fcdd0e3e682657fcf399f6968cb5501fd20c6d55c156",
+    "ready": true,
+    "catalog": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "collection": "beir_hotpot_v1_70a022dfb8d03765",
+    "verified": 5233235,
+    "written": 5233235,
+    "verified_existing": 0,
+    "qdrant_version": "1.20.3"
+  },
+  "reserved_id_hashes_matched": true
+}

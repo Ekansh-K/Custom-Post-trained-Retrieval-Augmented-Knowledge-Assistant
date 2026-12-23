@@ -1,0 +1,22 @@
+{
+  "scope": "Portable scripted recovery across three isolated local directories. No Qwen predictions or upload.",
+  "packet_sha256": "2e01d432ed3bc55371a2713d0ab081a1453c0623375ac1581b26611ecfa489df",
+  "package_sha256": "dd13cb4725da84218aa7a5f3bd7d23ff9b7e2e59b43b6c221030f45965b41114",
+  "prompts": 300,
+  "notebook_sha256": "3f25270c3d905e1678b165c1a6c6f11d7babdc81e8299219bf4ca487e6a367fe",
+  "script_sha256": "cc3ff019bb36edb36097cf59e7a710db975ec94edf51a737dc70f8246ba2c932",
+  "members": 32,
+  "imported_per_invocation": [
+    0,
+    73,
+    0,
+    300
+  ],
+  "processed_per_invocation": [
+    73,
+    227,
+    0,
+    0
+  ],
+  "identical_to_local_scripted_run": true
+}

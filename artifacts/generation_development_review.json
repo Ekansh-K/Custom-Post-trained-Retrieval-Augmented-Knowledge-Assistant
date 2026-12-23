@@ -1,0 +1,705 @@
+{
+  "scope": "Reconstructed development split. Manual review of exact-match misses. No rescoring.",
+  "report_sha256": "f04520f67c09ca46ec035928fbc518efc070b012cddb5f2d6d71bedcefd7fe6a",
+  "run_fingerprint": "82f5a88abda6630c28d6cf6629723393f466c341e9c5ec861f05ebf5018b744b",
+  "dev_sha256": "846b8e6e5726902938a6a11c045201cb9ce285ec33eb128b35603bab7d8a3685",
+  "method": "Compare annotated sentences under their original titles after collapsing whitespace. The first three passages are the initial results. The remaining passages come from follow-up searches. Evidence coverage alone does not establish the cause of a miss.",
+  "coverage": {
+    "complete_initially": {
+      "questions": 197,
+      "exact_matches": 165
+    },
+    "completed_by_followup": {
+      "questions": 38,
+      "exact_matches": 32
+    },
+    "incomplete": {
+      "questions": 21,
+      "exact_matches": 9
+    }
+  },
+  "review_counts": {
+    "ambiguous_or_annotation_issue": {
+      "total": 11,
+      "missing_evidence": 6
+    },
+    "likely_wording_or_alias": {
+      "total": 28,
+      "missing_evidence": 1
+    },
+    "substantive_mismatch": {
+      "total": 11,
+      "missing_evidence": 5
+    }
+  },
+  "misses": [
+    {
+      "id": "5a8d7341554299441c6b9fe5",
+      "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?",
+      "reference": "President Richard Nixon",
+      "answer": "President Richard Nixon's middle name",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response gives Nixon's middle name as the basis for the character's name and names Nixon."
+    },
+    {
+      "id": "5a82171f5542990a1d231f4a",
+      "question": " What nationality was James Henry Miller's wife?",
+      "reference": "American",
+      "answer": "English",
+      "support": "incomplete",
+      "missing_titles": [
+        "Peggy Seeger"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Peggy Seeger",
+          "sent_id": 0
+        },
+        {
+          "title": "Peggy Seeger",
+          "sent_id": 1
+        }
+      ],
+      "review": "substantive_mismatch",
+      "reason": "The follow-up searches for June Miller. The annotated spouse is Peggy Seeger."
+    },
+    {
+      "id": "5adf44985542993a75d2646d",
+      "question": "Which genus of moth in the world's seventh-largest country contains only one species?",
+      "reference": "Crambidae",
+      "answer": "Nepita",
+      "support": "incomplete",
+      "missing_titles": [
+        "India",
+        "Indogrammodes"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Indogrammodes",
+          "sent_id": 0
+        },
+        {
+          "title": "Indogrammodes",
+          "sent_id": 1
+        },
+        {
+          "title": "India",
+          "sent_id": 0
+        },
+        {
+          "title": "India",
+          "sent_id": 1
+        }
+      ],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The question asks for a genus. The reference gives a family, and the annotated genus is Indogrammodes."
+    },
+    {
+      "id": "5a89372855429951533612e6",
+      "question": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?",
+      "reference": "6.213 km long",
+      "answer": "6.213 km",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The distance is identical. The reference adds 'long'."
+    },
+    {
+      "id": "5abd90545542996e802b47d7",
+      "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+      "reference": "Jaime Meline",
+      "answer": "El-P",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The passage identifies El-P as Jaime Meline's stage name."
+    },
+    {
+      "id": "5aba66c855429939ce03dcdb",
+      "question": "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+      "reference": "Walter Darwin Coy",
+      "answer": "Walter Coy",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response omits the middle name Darwin."
+    },
+    {
+      "id": "5ab381b155429969a97a816b",
+      "question": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?",
+      "reference": "US 60",
+      "answer": "U.S. Highway 60",
+      "support": "incomplete",
+      "missing_titles": [
+        "Morehead, Kentucky"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Morehead, Kentucky",
+          "sent_id": 0
+        }
+      ],
+      "review": "likely_wording_or_alias",
+      "reason": "The road number agrees. The response expands US to U.S. Highway."
+    },
+    {
+      "id": "5ac2a5d455429921a00ab01b",
+      "question": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical? ",
+      "reference": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.",
+      "answer": "James Hetfield, Lars Ulrich, Kirk Hammett, and Robert Trujillo",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "Both list the same four members. The response gives first names and omits roles."
+    },
+    {
+      "id": "5a7272eb5542997f827839d7",
+      "question": "How old is the female main protagonist of Catching Fire?",
+      "reference": "16-year-old",
+      "answer": "16",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The number matches the stated age."
+    },
+    {
+      "id": "5a76a401554299373536012b",
+      "question": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?",
+      "reference": "Carol Lawrence",
+      "answer": "Eartha Kitt",
+      "support": "incomplete",
+      "missing_titles": [
+        "Carol Lawrence"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Carol Lawrence",
+          "sent_id": 0
+        }
+      ],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The first passage names both performers. The second annotated biography is absent."
+    },
+    {
+      "id": "5ab5a2f85542997d4ad1f197",
+      "question": "What profession does Nicholas Ray and Elia Kazan have in common?",
+      "reference": "director",
+      "answer": "film director",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The answer adds a field to the shared profession."
+    },
+    {
+      "id": "5abee5e25542994516f45473",
+      "question": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+      "reference": "The Joshua Tree",
+      "answer": "The Chimes",
+      "support": "incomplete",
+      "missing_titles": [
+        "I Still Haven't Found What I'm Looking For"
+      ],
+      "missing_sentences": [
+        {
+          "title": "I Still Haven't Found What I'm Looking For",
+          "sent_id": 0
+        },
+        {
+          "title": "I Still Haven't Found What I'm Looking For",
+          "sent_id": 1
+        }
+      ],
+      "review": "substantive_mismatch",
+      "reason": "The response names the cover band's album. The original song passage is missing."
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "question": "Who was born first, Francis Nethersole or Elizabeth Stuart?",
+      "reference": "Sir Francis Nethersole",
+      "answer": "Francis Nethersole",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response omits the honorific Sir."
+    },
+    {
+      "id": "5addfe6c5542997dc790710e",
+      "question": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?",
+      "reference": "March 28, 1941",
+      "answer": "1941",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The question asks for the year. The reference supplies the entire date."
+    },
+    {
+      "id": "5a73332b5542992359bc3287",
+      "question": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".",
+      "reference": "Victor John Mature",
+      "answer": "Victor Mature",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response omits the middle name John."
+    },
+    {
+      "id": "5ac52b495542994611c8b3de",
+      "question": "what is the connection between Peter O'Meara and Norman Dike?",
+      "reference": "Band of Brothers",
+      "answer": "Peter O'Meara portrayed Norman Dike in the HBO miniseries \"Band of Brothers\"",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The full explanation includes the expected series title."
+    },
+    {
+      "id": "5a72a00d5542991f9a20c53c",
+      "question": "Who developed the prototype pacemaker used by the 34th President of the USA?",
+      "reference": "R Adams Cowley",
+      "answer": "unknown",
+      "support": "incomplete",
+      "missing_titles": [
+        "R Adams Cowley"
+      ],
+      "missing_sentences": [
+        {
+          "title": "R Adams Cowley",
+          "sent_id": 0
+        },
+        {
+          "title": "R Adams Cowley",
+          "sent_id": 7
+        }
+      ],
+      "review": "substantive_mismatch",
+      "reason": "The searches do not reach the inventor's biography and the answer is unknown."
+    },
+    {
+      "id": "5ab9672655429970cfb8eabd",
+      "question": "Which industry do Richard Hawley and Chicago's Catherine belong to? ",
+      "reference": "rock band",
+      "answer": "Film industry",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "substantive_mismatch",
+      "reason": "The evidence identifies musicians. The answer switches to film."
+    },
+    {
+      "id": "5abbbd0f55429931dba144d5",
+      "question": "Maurice Hines and his brother were famous for what?",
+      "reference": "dancer Gregory Hines",
+      "answer": "dance",
+      "support": "incomplete",
+      "missing_titles": [
+        "Hot Feet"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Hot Feet",
+          "sent_id": 0
+        }
+      ],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The question asks about an activity. The reference includes a person's name."
+    },
+    {
+      "id": "5ac3e8c65542997ea680c993",
+      "question": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?",
+      "reference": "yes",
+      "answer": "no",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "One passage measures the canal and the other measures adjacent levees and floodwalls."
+    },
+    {
+      "id": "5a832d225542990548d0b1bc",
+      "question": "Where is the base of one of the three main British intelligence agencies?",
+      "reference": "Cheltenham",
+      "answer": "The Doughnut in the suburbs of Cheltenham",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The answer includes the building and the requested location."
+    },
+    {
+      "id": "5a7a0d455542990783324e13",
+      "question": "When a Man Falls in Love, is a 2013 South Korean television series, starring Song Seung-heon, Shin Se-kyung, Chae Jung-an, and which South Korean actor, born on ? ",
+      "reference": "July 5, 1984",
+      "answer": "Yeon Woo-jin, July 5, 1984",
+      "support": "completed_by_followup",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response includes both the actor and the reference birth date."
+    },
+    {
+      "id": "5ac1b7495542994ab5c67dd9",
+      "question": "What genre of music is the solo artist that contributed to Real Damage a variant of?",
+      "reference": "synth-pop",
+      "answer": "electropop",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "substantive_mismatch",
+      "reason": "The response names the subgenre instead of its parent genre."
+    },
+    {
+      "id": "5ae27edc5542992decbdcd2d",
+      "question": "Jake David Shapiro was best know for being the screenwriter of a film directed by who?",
+      "reference": "Roger Christian",
+      "answer": "David Fincher",
+      "support": "incomplete",
+      "missing_titles": [
+        "Battlefield Earth (film)"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Battlefield Earth (film)",
+          "sent_id": 0
+        },
+        {
+          "title": "Battlefield Earth (film)",
+          "sent_id": 1
+        }
+      ],
+      "review": "substantive_mismatch",
+      "reason": "The second film passage and its director are missing."
+    },
+    {
+      "id": "5a84918e5542990548d0b2cf",
+      "question": "What book contains a poem which, along with \"Beowulf\" and the \"Anglo-Saxon Chronicle\", preserves a legendary list of the kings of the Angles?",
+      "reference": "Exeter Book",
+      "answer": "Widsith",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "substantive_mismatch",
+      "reason": "The response names the poem instead of the book containing it."
+    },
+    {
+      "id": "5ab93287554299753720f78f",
+      "question": "What type of vegetation does Kniphofia and Baptisia have in common?",
+      "reference": "plant",
+      "answer": "flowering herbaceous",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "Both passages mention flowering plants. Only one explicitly says herbaceous."
+    },
+    {
+      "id": "5ae2e27155429928c423952a",
+      "question": "What is the length of the River which has Wild Horse Creek as a tributary ?",
+      "reference": "375 mi long",
+      "answer": "40 mi",
+      "support": "incomplete",
+      "missing_titles": [
+        "Powder River (Wyoming and Montana)"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Powder River (Wyoming and Montana)",
+          "sent_id": 0
+        }
+      ],
+      "review": "substantive_mismatch",
+      "reason": "The follow-up targets the wrong river. The Powder River passage is missing."
+    },
+    {
+      "id": "5ae3cf7e5542990afbd1e1e2",
+      "question": "what is the 3112 acre Pennsylvania state park that took over 11,000 to make due to the wave action of lake Erie called?",
+      "reference": "Presque Isle",
+      "answer": "Presque Isle State Park",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response gives the full park name."
+    },
+    {
+      "id": "5ac3bb805542993915413909",
+      "question": "The Developing Communities Project's first executive director was which former President?",
+      "reference": "Barack Hussein Obama II",
+      "answer": "Barack Obama",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response gives the common shorter name."
+    },
+    {
+      "id": "5a77a0205542995d83181225",
+      "question": "Throne of Glass is a young adult high fantasy novel series, by which bestselling American fantasy author?",
+      "reference": "Sarah Janet Maas",
+      "answer": "Sarah J. Maas",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response uses the author's middle initial."
+    },
+    {
+      "id": "5a8a45f05542996c9b8d5e89",
+      "question": " \"Let Me Out\" is a song released as the fifth single from what band's fifth studio album \"Humanz\" which was recorded in London, Paris, New York City, Chicago, and Jamaica ?",
+      "reference": "alternative rock virtual band Gorillaz",
+      "answer": "Gorillaz",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The answer names the band and omits the description."
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "question": "Up to how far off can the Deal Timeball be from Coordinated Universal Time?",
+      "reference": "0.9 s.",
+      "answer": "0.9 seconds",
+      "support": "completed_by_followup",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The quantity matches and the response spells out seconds."
+    },
+    {
+      "id": "5add67b05542995b365fab2a",
+      "question": "What nationality was a  historical drama film directed by?",
+      "reference": "Argentine",
+      "answer": "Mexican-American",
+      "support": "incomplete",
+      "missing_titles": [
+        "Jauja (film)",
+        "Lisandro Alonso"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Lisandro Alonso",
+          "sent_id": 0
+        },
+        {
+          "title": "Jauja (film)",
+          "sent_id": 0
+        }
+      ],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The question does not identify the historical drama."
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "question": "Who has more scope of profession, Richard Ford or Robert E. Howard?",
+      "reference": "Richard Ford",
+      "answer": "Robert E. Howard",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The question supplies no rule for comparing the scope of the two occupations."
+    },
+    {
+      "id": "5adf1bf75542993344016bd9",
+      "question": "Canton Road Station was a planned railway station on the Kowloon Southern Link of West Rail Line, that was to run beneath a large shopping mall located where?",
+      "reference": "Tsim Sha Tsui, Hong Kong",
+      "answer": "Tsim Sha Tsui",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The neighborhood matches. The response omits Hong Kong."
+    },
+    {
+      "id": "5adf698f5542993a75d264e2",
+      "question": "Who directed a film that included Sarah Manninen?",
+      "reference": "Martha Coolidge",
+      "answer": "Greg White",
+      "support": "incomplete",
+      "missing_titles": [
+        "The Prince and Me"
+      ],
+      "missing_sentences": [
+        {
+          "title": "The Prince and Me",
+          "sent_id": 0
+        }
+      ],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The question leaves the film unspecified. The annotated film is missing."
+    },
+    {
+      "id": "5ae753b75542997b22f6a6db",
+      "question": "Jayantabhai Ki Luv Story includes a lead role for the film actress and model who is a native of what city?",
+      "reference": "Bihar",
+      "answer": "Bhagalpur",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The question requests a city. The passage states Bihar as the origin and Bhagalpur as the school location."
+    },
+    {
+      "id": "5a77251055429966f1a36ca5",
+      "question": "Which is currently more valuable, Temagami-Lorrain Mine or Meadowbank Gold Mine?",
+      "reference": "Meadowbank Gold Mine",
+      "answer": "unknown",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The evidence describes operating status without comparable valuations."
+    },
+    {
+      "id": "5ac141dd5542991316484a9b",
+      "question": "The End of the Innocence was a single by which former member of the Eagles?",
+      "reference": "Donald Hugh Henley",
+      "answer": "Don Henley",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The song passage uses the short form Don Henley."
+    },
+    {
+      "id": "5a7cbd7c554299452d57b9e6",
+      "question": "Who was born first Neil LaBute or H. Bruce Humberstone?",
+      "reference": "H. Bruce \"Lucky\" Humberstone",
+      "answer": "H. Bruce Humberstone",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response omits the nickname Lucky."
+    },
+    {
+      "id": "5a78ec67554299148911f9a1",
+      "question": "Which of the following is best known for publicly championing a terminal patient's right to die via physician-assisted suicide: Christy Canyon or Jack Kevorkian?",
+      "reference": "Jacob \"Jack\" Kevorkian",
+      "answer": "Jack Kevorkian",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response uses the nickname and surname."
+    },
+    {
+      "id": "5ae1cab7554299492dc91b8a",
+      "question": "What nationality is the actress who played the role of Sam Sloan's wife Trudy in the sitcom The Single Guy ?",
+      "reference": "American",
+      "answer": "English",
+      "support": "completed_by_followup",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "substantive_mismatch",
+      "reason": "The actress's biography explicitly states American."
+    },
+    {
+      "id": "5ae6e5d65542992ae0d163a1",
+      "question": "Who is the mother of the prince that had allegations made against him related to the lawsuit \"Two Jane Does v US\"?",
+      "reference": "Queen Elizabeth II",
+      "answer": "Grace Kelly",
+      "support": "completed_by_followup",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "substantive_mismatch",
+      "reason": "The prince's biography names Queen Elizabeth II as his mother."
+    },
+    {
+      "id": "5ab9149d5542991b5579f0e6",
+      "question": "Which airport is closer to Cleaveland, Ohio, Luis Muñoz Marín International Airport or Rickenbacker International Airport?",
+      "reference": "Rickenbacker International Airport",
+      "answer": "neither",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "substantive_mismatch",
+      "reason": "Neither does not answer the requested comparison of two airports."
+    },
+    {
+      "id": "5ab5e4d0554299494045f0a7",
+      "question": "Jinchang and Liling, are located in which country?",
+      "reference": "China",
+      "answer": "People's Republic of China",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The two passages use the short and full country names."
+    },
+    {
+      "id": "5ab71f385542993667793f41",
+      "question": "What type of vegetation does Fothergilla and Clerodendrum have in common?",
+      "reference": "plants",
+      "answer": "flowering plants",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "Both passages explicitly describe flowering plants."
+    },
+    {
+      "id": "5a846f395542990548d0b2b8",
+      "question": "What actor portrayed a character in a television series about a fictional race of superhumans appearing in American comic books published by Marvel Comics?",
+      "reference": "Kenneth \"Ken\" Leung",
+      "answer": "Ken Leung",
+      "support": "completed_by_followup",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The response uses the actor's short name."
+    },
+    {
+      "id": "5ac13d745542991316484a91",
+      "question": "What comic book published the female superhero created by J. H. Williams III?",
+      "reference": "DC Comics",
+      "answer": "America's Best Comics/WildStorm",
+      "support": "incomplete",
+      "missing_titles": [
+        "Batwoman"
+      ],
+      "missing_sentences": [
+        {
+          "title": "Batwoman",
+          "sent_id": 0
+        }
+      ],
+      "review": "ambiguous_or_annotation_issue",
+      "reason": "The question leaves the character unnamed. The annotated Batwoman passage is missing."
+    },
+    {
+      "id": "5a7d24f1554299452d57bb21",
+      "question": "What country of origin does Nick Kroll and Get Him to the Greek have in common?",
+      "reference": "American",
+      "answer": "United States",
+      "support": "complete_initially",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "The answer gives the country corresponding to the reference nationality."
+    },
+    {
+      "id": "5aba04fb55429939ce03dc54",
+      "question": "Toronto's Insight Sports is partially owned by what Canadian businessman?",
+      "reference": "Lawrence M. Tanenbaum",
+      "answer": "Larry Tanenbaum",
+      "support": "completed_by_followup",
+      "missing_titles": [],
+      "missing_sentences": [],
+      "review": "likely_wording_or_alias",
+      "reason": "Larry is a likely short form of Lawrence. The returned title uses Larry Tanenbaum."
+    }
+  ]
+}

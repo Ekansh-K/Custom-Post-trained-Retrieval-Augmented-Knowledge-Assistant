@@ -1,0 +1,11 @@
+{
+  "scope": "Scripted interruption immediately before replacing the checkpoint for prompt 74. No model predictions.",
+  "packet_sha256": "2e01d432ed3bc55371a2713d0ab081a1453c0623375ac1581b26611ecfa489df",
+  "saved_before_interruption": 73,
+  "resumed": 227,
+  "completed": 300,
+  "distinct_keys": 300,
+  "processed_after_completion": 0,
+  "identical_to_planned_restart": true,
+  "scripted_results_sha256": "a19d725135358d55f19423e7b979858dd841cfead06056546a230e67f43192bc"
+}

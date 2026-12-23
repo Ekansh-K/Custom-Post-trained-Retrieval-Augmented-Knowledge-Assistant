@@ -14,11 +14,14 @@ class RetrieveRequest(BaseModel):
     question: QueryText | None = None
 
 
-class Source(BaseModel):
+class SourceLink(BaseModel):
     source_id: UUID
     title: str
-    text: str
     source_url: str
+
+
+class Source(SourceLink):
+    text: str
 
 
 class RankedPassage(Source):
@@ -64,3 +67,7 @@ class AnswerResponse(BaseModel):
     pipeline_fingerprint: str
     elapsed_ms: float = Field(ge=0)
     passages: list[EvidencePassage] = Field(min_length=1, max_length=9)
+
+
+class AnswerWithRelatedArticle(AnswerResponse):
+    related_article: SourceLink | None = Field(default=None, description="Title match found after generation. Excluded from model evidence.")

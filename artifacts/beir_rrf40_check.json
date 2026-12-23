@@ -1,0 +1,13 @@
+{
+  "scope": "Paired initial retrieval on 256 development questions. No generation or reserved final test.",
+  "baseline_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655",
+  "variant_sha256": "10852f0e406c4efbe660f0a9757bb9cb09009cf532c96ad16ea76681771d4b69",
+  "verified_passages": 768,
+  "before": 147,
+  "after": 153,
+  "same_dense": 254,
+  "same_passages": 170,
+  "same_as_replay": 256,
+  "gained": 9,
+  "lost": 3
+}
