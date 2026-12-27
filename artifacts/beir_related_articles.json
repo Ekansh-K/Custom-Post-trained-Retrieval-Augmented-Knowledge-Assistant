@@ -1,0 +1,612 @@
+{
+  "scope": "Supplemental reading after generation on reconstructed development answers.",
+  "report_sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e",
+  "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+  "unique_articles": 70,
+  "totals": {
+    "questions": 256,
+    "exact_matches": 189,
+    "complete_in_model_context": 205,
+    "exact_with_complete_context": 169,
+    "complete_with_related_reading": 211,
+    "exact_with_complete_reading": 175,
+    "questions_with_more_support": 8,
+    "additional_supporting_sentences": 9,
+    "links": 74,
+    "links_for_non_exact_answers": 12
+  },
+  "links": [
+    {
+      "id": "5a879ab05542996e4f30887e",
+      "source_id": "75dac509-f996-5859-939c-7deb166fca5d",
+      "title": "Delhi",
+      "source_url": "/v1/sources/75dac509-f996-5859-939c-7deb166fca5d",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a7722d655429966f1a36c99",
+      "source_id": "66f4af5b-a909-5aca-8312-cae1b93ed7ec",
+      "title": "United States",
+      "source_url": "/v1/sources/66f4af5b-a909-5aca-8312-cae1b93ed7ec",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ade025e5542997dc790711e",
+      "source_id": "0914b5be-e86c-5feb-be35-3371cd456958",
+      "title": "Super Bowl XLVIII",
+      "source_url": "/v1/sources/0914b5be-e86c-5feb-be35-3371cd456958",
+      "missing_before": 1,
+      "missing_after": 0
+    },
+    {
+      "id": "5adc1309554299438c868d3b",
+      "source_id": "8fdfc469-69a8-5841-bed6-47eaeb755918",
+      "title": "Fox",
+      "source_url": "/v1/sources/8fdfc469-69a8-5841-bed6-47eaeb755918",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab698885542995eadef002a",
+      "source_id": "92f0a22e-d1b9-53d7-b567-4a1f5115224c",
+      "title": "Nevada",
+      "source_url": "/v1/sources/92f0a22e-d1b9-53d7-b567-4a1f5115224c",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab345db55429969a97a8122",
+      "source_id": "6b5023a3-4910-5888-8931-b4daece79854",
+      "title": "Hawaii",
+      "source_url": "/v1/sources/6b5023a3-4910-5888-8931-b4daece79854",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5adf732a5542993a75d264e9",
+      "source_id": "6c9a9725-22df-554d-af0a-a551d341dc5d",
+      "title": "Kelli Ward",
+      "source_url": "/v1/sources/6c9a9725-22df-554d-af0a-a551d341dc5d",
+      "missing_before": 1,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac2c3545542990b17b1548b",
+      "source_id": "fc96bfc8-6cb2-500a-9a4c-f140282df1dd",
+      "title": "World War II",
+      "source_url": "/v1/sources/fc96bfc8-6cb2-500a-9a4c-f140282df1dd",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae3b4d05542992f92d82349",
+      "source_id": "e5407b0f-7ce9-5f12-988e-44295dbaf036",
+      "title": "Steven Spielberg",
+      "source_url": "/v1/sources/e5407b0f-7ce9-5f12-988e-44295dbaf036",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5a76a401554299373536012b",
+      "source_id": "bf6f7029-0d42-578a-a7b0-5feec45b43de",
+      "title": "Eartha Kitt",
+      "source_url": "/v1/sources/bf6f7029-0d42-578a-a7b0-5feec45b43de",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5a8b63755542997f31a41cfe",
+      "source_id": "3208db46-8299-5abe-8516-a458f7354eea",
+      "title": "New York City",
+      "source_url": "/v1/sources/3208db46-8299-5abe-8516-a458f7354eea",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac15df95542994d76dccded",
+      "source_id": "2fe31a4e-664d-5502-9e38-9b87afcdb645",
+      "title": "Amy Jo Johnson",
+      "source_url": "/v1/sources/2fe31a4e-664d-5502-9e38-9b87afcdb645",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae732685542991e8301cbc3",
+      "source_id": "d2e3dea4-aaaf-55e3-8b38-e7ee547530b9",
+      "title": "Nassau County",
+      "source_url": "/v1/sources/d2e3dea4-aaaf-55e3-8b38-e7ee547530b9",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8a2ebc5542996c9b8d5e33",
+      "source_id": "f380cb1f-3c7e-57bc-8ef5-0db41712b45c",
+      "title": "Australia",
+      "source_url": "/v1/sources/f380cb1f-3c7e-57bc-8ef5-0db41712b45c",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5add28c85542992ae4cec4be",
+      "source_id": "b2896aab-e23f-5a4c-83cd-933a65775e1f",
+      "title": "California",
+      "source_url": "/v1/sources/b2896aab-e23f-5a4c-83cd-933a65775e1f",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a7d90195542991319bc93cf",
+      "source_id": "e4e4d845-dc3f-5896-8d64-ad40a3eb0c67",
+      "title": "Dessau",
+      "source_url": "/v1/sources/e4e4d845-dc3f-5896-8d64-ad40a3eb0c67",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5abee5e25542994516f45473",
+      "source_id": "033f3a18-72d8-5f3b-8053-1cad76d31689",
+      "title": "The Chimes",
+      "source_url": "/v1/sources/033f3a18-72d8-5f3b-8053-1cad76d31689",
+      "missing_before": 2,
+      "missing_after": 2
+    },
+    {
+      "id": "5ab99943554299131ca42391",
+      "source_id": "db410b94-a347-5aa9-a031-c54262d1f409",
+      "title": "England",
+      "source_url": "/v1/sources/db410b94-a347-5aa9-a031-c54262d1f409",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab70446554299110f219a94",
+      "source_id": "b1c0714a-3b97-5384-8a22-ac904111d91f",
+      "title": "Robert Zemeckis",
+      "source_url": "/v1/sources/b1c0714a-3b97-5384-8a22-ac904111d91f",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae6038155429929b0807a55",
+      "source_id": "0b57ce29-35c1-59c3-94db-e1ae28cda113",
+      "title": "South Park",
+      "source_url": "/v1/sources/0b57ce29-35c1-59c3-94db-e1ae28cda113",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5ae500fd55429908b63264d8",
+      "source_id": "151cfdf8-6a5f-5147-be2d-7ee342ddcfac",
+      "title": "Canada",
+      "source_url": "/v1/sources/151cfdf8-6a5f-5147-be2d-7ee342ddcfac",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac1b48f55429963665198f3",
+      "source_id": "8bfe2b28-1385-560b-8aab-1a057021e322",
+      "title": "Zooey Deschanel",
+      "source_url": "/v1/sources/8bfe2b28-1385-560b-8aab-1a057021e322",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5abcfc3b554299114383a1ad",
+      "source_id": "a6afc17e-7f94-5636-ab47-f95d3ee7f3e4",
+      "title": "Mr. Burns",
+      "source_url": "/v1/sources/a6afc17e-7f94-5636-ab47-f95d3ee7f3e4",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a74f2ff5542993748c89748",
+      "source_id": "782b8a28-6255-5815-947e-d26c3f1bc011",
+      "title": "Washington, D.C.",
+      "source_url": "/v1/sources/782b8a28-6255-5815-947e-d26c3f1bc011",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8fa73e5542992414482b22",
+      "source_id": "478b62e3-f0fa-52e6-9b5c-fff79aab4dea",
+      "title": "Dennis Publishing",
+      "source_url": "/v1/sources/478b62e3-f0fa-52e6-9b5c-fff79aab4dea",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8dfbeb5542995085b3736e",
+      "source_id": "1c977af0-811b-5917-96d2-4ffa2ea1fbf4",
+      "title": "Garth Brooks",
+      "source_url": "/v1/sources/1c977af0-811b-5917-96d2-4ffa2ea1fbf4",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab39701554299233954ff5e",
+      "source_id": "62d64659-15ad-5d13-a5eb-3f8060f2c2c5",
+      "title": "Dirt",
+      "source_url": "/v1/sources/62d64659-15ad-5d13-a5eb-3f8060f2c2c5",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a822d4655429926c1cdae45",
+      "source_id": "7fb4afb8-434d-591d-86ab-f60acd454399",
+      "title": "Jim Moody",
+      "source_url": "/v1/sources/7fb4afb8-434d-591d-86ab-f60acd454399",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5a87390555429960ec39b769",
+      "source_id": "edd76eb8-c920-5df5-9e8e-c656adf01e77",
+      "title": "Gillette Stadium",
+      "source_url": "/v1/sources/edd76eb8-c920-5df5-9e8e-c656adf01e77",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8766cb5542996e4f3087d6",
+      "source_id": "cccce718-4cee-55e7-a1a9-517d687aa365",
+      "title": "Fu Manchu",
+      "source_url": "/v1/sources/cccce718-4cee-55e7-a1a9-517d687aa365",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab728e45542992aa3b8c7b4",
+      "source_id": "28c6bfe3-a502-566e-9f68-c88880896062",
+      "title": "Lawrence County",
+      "source_url": "/v1/sources/28c6bfe3-a502-566e-9f68-c88880896062",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "source_id": "db410b94-a347-5aa9-a031-c54262d1f409",
+      "title": "England",
+      "source_url": "/v1/sources/db410b94-a347-5aa9-a031-c54262d1f409",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5ab6e84a554299710c8d1fab",
+      "source_id": "6b5023a3-4910-5888-8931-b4daece79854",
+      "title": "Hawaii",
+      "source_url": "/v1/sources/6b5023a3-4910-5888-8931-b4daece79854",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab5141a5542991779162d70",
+      "source_id": "f4536a53-c21e-557a-b13c-18eb4d2be6bd",
+      "title": "Academy of Motion Picture Arts and Sciences",
+      "source_url": "/v1/sources/f4536a53-c21e-557a-b13c-18eb4d2be6bd",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5ab42ebd5542992339550047",
+      "source_id": "3faf9b90-9645-5fd0-875a-18376cc2122d",
+      "title": "Bob Barker",
+      "source_url": "/v1/sources/3faf9b90-9645-5fd0-875a-18376cc2122d",
+      "missing_before": 1,
+      "missing_after": 0
+    },
+    {
+      "id": "5a7ccec9554299452d57ba72",
+      "source_id": "a3c81205-c525-5628-b90d-20fa7c9c1092",
+      "title": "F.E.A.R.",
+      "source_url": "/v1/sources/a3c81205-c525-5628-b90d-20fa7c9c1092",
+      "missing_before": 1,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac068d25542996f0d89cba2",
+      "source_id": "bb9006c1-7d2f-59fb-9a2d-900659a8d8f0",
+      "title": "Turkey",
+      "source_url": "/v1/sources/bb9006c1-7d2f-59fb-9a2d-900659a8d8f0",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ade8f5e55429975fa854f11",
+      "source_id": "f8755e63-d607-5a09-b67b-68717dbf38f5",
+      "title": "10 Rillington Place",
+      "source_url": "/v1/sources/f8755e63-d607-5a09-b67b-68717dbf38f5",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae27edc5542992decbdcd2d",
+      "source_id": "c3968643-5519-553e-8a03-6dc54c371b71",
+      "title": "Frank Oz",
+      "source_url": "/v1/sources/c3968643-5519-553e-8a03-6dc54c371b71",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae4b3da55429913cc2044d6",
+      "source_id": "97fff192-7002-579d-8cb6-74e41da7ad4b",
+      "title": "New Jersey",
+      "source_url": "/v1/sources/97fff192-7002-579d-8cb6-74e41da7ad4b",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "source_id": "7a6103b6-ed69-53ed-bc8e-f3b7b3518bc8",
+      "title": "3000 metres steeplechase",
+      "source_url": "/v1/sources/7a6103b6-ed69-53ed-bc8e-f3b7b3518bc8",
+      "missing_before": 4,
+      "missing_after": 2
+    },
+    {
+      "id": "5ae0fcb855429945ae959492",
+      "source_id": "23273577-9ce7-5fed-901f-56f26175c192",
+      "title": "Anna Kournikova",
+      "source_url": "/v1/sources/23273577-9ce7-5fed-901f-56f26175c192",
+      "missing_before": 1,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac12fda5542994d76dccdb0",
+      "source_id": "d995c2b2-b422-5166-a3f2-29327d79ab55",
+      "title": "Pan American Games",
+      "source_url": "/v1/sources/d995c2b2-b422-5166-a3f2-29327d79ab55",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5abb06bc554299232ef4a3bb",
+      "source_id": "d0e81416-6b6f-5b89-bcdc-bc4d2cad17ec",
+      "title": "Berlin",
+      "source_url": "/v1/sources/d0e81416-6b6f-5b89-bcdc-bc4d2cad17ec",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5adffc93554299025d62a39f",
+      "source_id": "2141b800-17f5-5517-ae0a-2b76c7672c89",
+      "title": "World Scientific",
+      "source_url": "/v1/sources/2141b800-17f5-5517-ae0a-2b76c7672c89",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5ade5a245542997c77adee0c",
+      "source_id": "98be838e-b51b-5f66-ba73-7236c7348a2f",
+      "title": "Danny Manning",
+      "source_url": "/v1/sources/98be838e-b51b-5f66-ba73-7236c7348a2f",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5adccafb5542992c1e3a2401",
+      "source_id": "56347436-d3e9-55d5-86a5-ce390ceca8f0",
+      "title": "Claude Brasseur",
+      "source_url": "/v1/sources/56347436-d3e9-55d5-86a5-ce390ceca8f0",
+      "missing_before": 2,
+      "missing_after": 2
+    },
+    {
+      "id": "5a85d5ba5542997175ce205a",
+      "source_id": "035d0fab-416a-501f-a077-9d235ce39b21",
+      "title": "Carmina Burana",
+      "source_url": "/v1/sources/035d0fab-416a-501f-a077-9d235ce39b21",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8a1eb755429970aeb70261",
+      "source_id": "f4082e21-130d-558b-afd4-db660ec8212b",
+      "title": "Michael Dowse",
+      "source_url": "/v1/sources/f4082e21-130d-558b-afd4-db660ec8212b",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab28cfb554299340b525515",
+      "source_id": "4f14ff51-55d5-5b64-8398-22ee615f2b23",
+      "title": "Chicago",
+      "source_url": "/v1/sources/4f14ff51-55d5-5b64-8398-22ee615f2b23",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac23b6f55429951e9e684b4",
+      "source_id": "c0be1ad7-06d5-51fe-9e86-8883e352967b",
+      "title": "Peter Chelsom",
+      "source_url": "/v1/sources/c0be1ad7-06d5-51fe-9e86-8883e352967b",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a7d231555429909bec76986",
+      "source_id": "70bdeeca-0cdf-54bd-aa9b-6bba83e7b41a",
+      "title": "Sinaloa",
+      "source_url": "/v1/sources/70bdeeca-0cdf-54bd-aa9b-6bba83e7b41a",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8a45f05542996c9b8d5e89",
+      "source_id": "12a10615-d2ff-5e13-89ed-e10a516a312b",
+      "title": "Gorillaz",
+      "source_url": "/v1/sources/12a10615-d2ff-5e13-89ed-e10a516a312b",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8ef28c5542995b44241f0f",
+      "source_id": "66f4af5b-a909-5aca-8312-cae1b93ed7ec",
+      "title": "United States",
+      "source_url": "/v1/sources/66f4af5b-a909-5aca-8312-cae1b93ed7ec",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5adf1bf75542993344016bd9",
+      "source_id": "b1b1a125-169e-544d-8cc4-edd7277cdd54",
+      "title": "Tsim Sha Tsui",
+      "source_url": "/v1/sources/b1b1a125-169e-544d-8cc4-edd7277cdd54",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8edaa955429917b4a5bde3",
+      "source_id": "5c11b4be-0d0d-5041-974a-229e7daf52de",
+      "title": "Saturday Night Live",
+      "source_url": "/v1/sources/5c11b4be-0d0d-5041-974a-229e7daf52de",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8596c85542992a431d1b53",
+      "source_id": "9870ffe3-d0cd-51ca-8e3b-304ae6fccbd1",
+      "title": "Chile",
+      "source_url": "/v1/sources/9870ffe3-d0cd-51ca-8e3b-304ae6fccbd1",
+      "missing_before": 2,
+      "missing_after": 2
+    },
+    {
+      "id": "5a7d15e35542995ed0d165dd",
+      "source_id": "21653def-00a5-59e1-b6d7-229907ca272c",
+      "title": "Massachusetts",
+      "source_url": "/v1/sources/21653def-00a5-59e1-b6d7-229907ca272c",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8e506d5542990e94052ac8",
+      "source_id": "c0db40c1-5c11-5b2a-83a3-e69521cfcff5",
+      "title": "Panzer",
+      "source_url": "/v1/sources/c0db40c1-5c11-5b2a-83a3-e69521cfcff5",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae753b75542997b22f6a6db",
+      "source_id": "bb504aaa-1755-5674-ac76-d16352b5b802",
+      "title": "Bhagalpur",
+      "source_url": "/v1/sources/bb504aaa-1755-5674-ac76-d16352b5b802",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac0551b5542997d64295a07",
+      "source_id": "d9629c32-82a7-5e1d-b0e7-de4e1128d395",
+      "title": "Stuart period",
+      "source_url": "/v1/sources/d9629c32-82a7-5e1d-b0e7-de4e1128d395",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac36a07554299218029dbd5",
+      "source_id": "116778d7-14ff-546f-8395-c6d1ac2b8e1c",
+      "title": "Brooklyn",
+      "source_url": "/v1/sources/116778d7-14ff-546f-8395-c6d1ac2b8e1c",
+      "missing_before": 3,
+      "missing_after": 3
+    },
+    {
+      "id": "5adc89435542994d58a2f639",
+      "source_id": "757ca319-d808-5c80-baaa-216ef075b2ae",
+      "title": "Rockstar Games",
+      "source_url": "/v1/sources/757ca319-d808-5c80-baaa-216ef075b2ae",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5a817221554299260e20a28d",
+      "source_id": "a3bb026c-5506-56de-aea6-52e877eebeb1",
+      "title": "Rihanna",
+      "source_url": "/v1/sources/a3bb026c-5506-56de-aea6-52e877eebeb1",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5a8d69d6554299441c6b9fd6",
+      "source_id": "edeef340-cda9-5623-9e5b-ab831d0e4373",
+      "title": "PBS NewsHour",
+      "source_url": "/v1/sources/edeef340-cda9-5623-9e5b-ab831d0e4373",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5abeb68d5542994516f453f9",
+      "source_id": "e1e55c4b-deda-586f-a11a-0b99355c5baf",
+      "title": "Cataloochee",
+      "source_url": "/v1/sources/e1e55c4b-deda-586f-a11a-0b99355c5baf",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab7aaf055429928e1fe388b",
+      "source_id": "cbd68592-8b3b-5dad-97ea-90b40d1578e2",
+      "title": "NBC 10",
+      "source_url": "/v1/sources/cbd68592-8b3b-5dad-97ea-90b40d1578e2",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a8fae775542992414482b3b",
+      "source_id": "fcc6fc8a-88ba-5a3b-a34a-e6c3dced7ca2",
+      "title": "Notre Dame High School",
+      "source_url": "/v1/sources/fcc6fc8a-88ba-5a3b-a34a-e6c3dced7ca2",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ae5e2285542996de7b71a5a",
+      "source_id": "044f141b-0dc4-533c-8692-e1fcae0c7df9",
+      "title": "Alan Menken",
+      "source_url": "/v1/sources/044f141b-0dc4-533c-8692-e1fcae0c7df9",
+      "missing_before": 1,
+      "missing_after": 1
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "source_id": "ab315627-57a1-540f-aec9-8ccda766ec75",
+      "title": "Hannibal Lecter",
+      "source_url": "/v1/sources/ab315627-57a1-540f-aec9-8ccda766ec75",
+      "missing_before": 2,
+      "missing_after": 1
+    },
+    {
+      "id": "5a7fa11e5542995d8a8dded4",
+      "source_id": "a502d1ee-3f4e-5e57-8eb3-d95821d22e4d",
+      "title": "William of Wykeham",
+      "source_url": "/v1/sources/a502d1ee-3f4e-5e57-8eb3-d95821d22e4d",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ab7f030554299366779405a",
+      "source_id": "60252d49-d99f-5248-bdb6-427d164af221",
+      "title": "Radiohead",
+      "source_url": "/v1/sources/60252d49-d99f-5248-bdb6-427d164af221",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5ac47249554299194317399c",
+      "source_id": "db410b94-a347-5aa9-a031-c54262d1f409",
+      "title": "England",
+      "source_url": "/v1/sources/db410b94-a347-5aa9-a031-c54262d1f409",
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "source_id": "6a35e351-999f-5d45-b61d-edb06cd177d5",
+      "title": "Henry Bacon",
+      "source_url": "/v1/sources/6a35e351-999f-5d45-b61d-edb06cd177d5",
+      "missing_before": 1,
+      "missing_after": 0
+    }
+  ]
+}

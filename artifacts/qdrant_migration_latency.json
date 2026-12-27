@@ -1,0 +1,97 @@
+{
+  "baseline_kind": "reconstructed_public_train_v1",
+  "historical_baseline_reproduced": false,
+  "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+  "corpus_sha256": "091ce833f4da67dee81204934a2e84f8cd0eb61817208e505a0b6fd4ec7c232d",
+  "dev_ids_sha256": "97d641f3c3a59906ec13fd142b5077c95cb0916345f798b8158f0986bdce8511",
+  "corpus_count": 20855,
+  "query_count": 256,
+  "top_k": 60,
+  "qdrant_version": "1.20.3",
+  "python_packages": {
+    "qdrant-client": "1.20.0",
+    "torch": "2.5.1+cu124",
+    "transformers": "5.3.0",
+    "numpy": "2.2.6",
+    "bm25s": "0.3.17"
+  },
+  "embedding_recipe": {
+    "model_id": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "crop_model_id": "Qwen/Qwen3.5-9B",
+    "crop_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "passage_tokens": 256,
+    "document_max_length": 256,
+    "query_max_length": 128,
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "pooling": "cls",
+    "normalize": true,
+    "output_dtype": "float16",
+    "inference_dtype": "float16"
+  },
+  "query_encoding": {
+    "identity": "87902fe8e90f07bdfc07bbb8d1b0937d9d8e37b37272e1073030196f29f54e3c",
+    "count": 256,
+    "seconds": 2.781000000075437,
+    "sha256": "e7edf74d578f0cef76fcba8008755ce2019c655a7b82058a896d54fae984de66"
+  },
+  "collection": "hotpot_v1_12d221f5ac38a5fa",
+  "indexed_vectors_count": 20480,
+  "hnsw_ef": 128,
+  "exact_score_atol": 2e-05,
+  "exact_all_queries_pass": true,
+  "exact_identical_order_fraction": 1.0,
+  "exact_max_score_error": 1.7915801997503422e-07,
+  "ann_mean_recall_at_k": 0.9990885416666667,
+  "exact_order_differences": [],
+  "ann_min_query_recall_at_k": 0.95,
+  "support_metrics": {
+    "reference": {
+      "mean_support_title_recall": 0.958984375,
+      "all_support_titles_found": 0.91796875
+    },
+    "exact": {
+      "mean_support_title_recall": 0.958984375,
+      "all_support_titles_found": 0.91796875
+    },
+    "ann": {
+      "mean_support_title_recall": 0.958984375,
+      "all_support_titles_found": 0.91796875
+    },
+    "hybrid_reference_top20": {
+      "mean_support_title_recall": 0.93359375,
+      "all_support_titles_found": 0.87109375
+    },
+    "hybrid_ann_top20": {
+      "mean_support_title_recall": 0.93359375,
+      "all_support_titles_found": 0.87109375
+    }
+  },
+  "reranker": {
+    "executed": false
+  },
+  "warm_latency_excluding_encoding": {
+    "reference": {
+      "median_ms": 1.9808000070042908,
+      "p95_ms": 3.020174946868792
+    },
+    "exact": {
+      "median_ms": 24.36265000142157,
+      "p95_ms": 30.4538749915082
+    },
+    "ann": {
+      "median_ms": 16.457349993288517,
+      "p95_ms": 31.877625064225867
+    }
+  },
+  "source_lookup_verified_titles": 7911,
+  "reserved_split_hashes_unchanged": true,
+  "generation_evaluation_executed": false,
+  "limitations": [
+    "New reconstructed training-split development snapshot; historical answer scores are not comparable.",
+    "Reference uses FP32 dot products over the same FP16-rounded exports. It does not reproduce GPU FP16 matmul bit for bit.",
+    "Latency compares local NumPy with serial HTTP Qdrant requests, excludes encoding and reranking, and includes source checks.",
+    "Qdrant can use exact scans on small segments even when exact=false; indexed count is reported.",
+    "Qwen3.5-9B weights, adapters, and the original two-GPU environment were not restored."
+  ]
+}

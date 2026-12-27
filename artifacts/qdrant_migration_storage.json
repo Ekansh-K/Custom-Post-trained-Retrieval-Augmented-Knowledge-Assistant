@@ -1,0 +1,12 @@
+{
+  "collection": "hotpot_v1_12d221f5ac38a5fa",
+  "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+  "snapshot_path": "data\\indexes\\hotpot_qdrant_v1\\backups\\hotpot_v1_12d221f5ac38a5fa-4707940369879607-2026-12-11-07-38-46-0.snapshot",
+  "snapshot_bytes": 94941184,
+  "snapshot_sha256": "96f0ff061ed9d136e6d784090e01f79002e8da7d1034cbadfa3e057c87b89a9b",
+  "restored_collection": "hotpot_v1_12d221f5ac38a5fa_restore_96f0ff061ed9",
+  "all_payloads_and_vectors_verified": 20855,
+  "exact_search_probes_identical": true,
+  "restart_verified": true,
+  "retained_restore_collection": true
+}

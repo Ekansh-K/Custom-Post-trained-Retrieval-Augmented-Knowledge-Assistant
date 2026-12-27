@@ -1,0 +1,81 @@
+{
+  "checked_at_utc": "2026-12-12T17:57:03Z",
+  "scope": "locked reconstructed development evaluation",
+  "browser": "ChatGPT inbuilt browser",
+  "published_branch": "akshita",
+  "published_commit": "669b9eba886d8ba312920b8a93326ccfb10af4fa",
+  "published_commit_message": "Search imprpvement",
+  "new_evaluation_changes_committed": false,
+  "kaggle": {
+    "url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime?scriptVersionId=381865752",
+    "version": 4,
+    "status": "successful",
+    "elapsed_seconds": 3199.2,
+    "private": true,
+    "accelerator": "GPU T4 x2",
+    "active_events_after_completion": 0,
+    "dataset_version": 5
+  },
+  "inputs": {
+    "model": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "policy": "g2_gated_v2",
+    "adapter_sha256": "67dab8bb7174a516324159f53e2678c1490dc7a1fa8087aaf5e1be7a5af791d6",
+    "adapter_config_sha256": "c0807042a5f88b3d88e31279d4e1382e031923b17af97421bcf70414bbbc0fff",
+    "package_sha256": "f1579ef03fbcdf6807b377de9bfc6bfbb10f1cf63a8b008da7c0ccab37fbce1a",
+    "dev_sha256": "846b8e6e5726902938a6a11c045201cb9ce285ec33eb128b35603bab7d8a3685",
+    "dev_ids_sha256": "97d641f3c3a59906ec13fd142b5077c95cb0916345f798b8158f0986bdce8511",
+    "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+    "retrieval_backend": "file-backed Qdrant exact",
+    "document_count": 20855,
+    "generation_settings_changed": false,
+    "training_or_adapter_gating_implementation_changed": false
+  },
+  "results": {
+    "completed_questions": 256,
+    "exact_matches": 206,
+    "em": 0.8046875,
+    "mean_token_f1": 0.8677827380952381,
+    "abstentions": 0,
+    "followup_searches": 94,
+    "questions_with_followups": 84,
+    "verified_passages": 894,
+    "median_request_seconds": 8.934491534500012,
+    "stop_reasons": {"answer": 245, "answer_after_limit": 11}
+  },
+  "local_verification": {
+    "report": "artifacts/generation_kaggle_development.json",
+    "report_sha256": "f04520f67c09ca46ec035928fbc518efc070b012cddb5f2d6d71bedcefd7fe6a",
+    "all_question_ids_and_gold_answers_match_frozen_dev": true,
+    "api_whitespace_normalization_preserves_original_question_records": true,
+    "all_passage_text_and_source_ids_match_local_index": true,
+    "all_em_and_token_f1_scores_recomputed": true,
+    "model_adapter_package_and_pipeline_identities_verified": true,
+    "local_api": "ready",
+    "local_docker_qdrant": "running",
+    "local_ui_connected_to_kaggle": false,
+    "temporary_report_save_server": "stopped"
+  },
+  "regression": {
+    "passed": 261,
+    "warnings": 13,
+    "elapsed_seconds": 27.89,
+    "new_evaluator_tests": 8,
+    "checks": [
+      "Interrupted runs reuse verified answers without regenerating them.",
+      "Changed development inputs, selected questions, adapter configuration, or package cannot reuse a different run.",
+      "Changed available GPU memory does not invalidate an otherwise identical resume.",
+      "Mismatched evidence is not recorded as completed.",
+      "The CLI works in a fresh process against a real loopback HTTP fixture.",
+      "API whitespace normalization retains original frozen questions and their hashes.",
+      "All 256 actual development inputs passed the evaluator contract with synthetic responses before the final GPU run."
+    ]
+  },
+  "limitations": [
+    "The historical custom development bundle and training-exclusion list are unavailable; these are reconstructed development results.",
+    "The reserved final test and training were not run.",
+    "Returned passages are verified retrieved evidence, not a claim that each passage entails the answer.",
+    "Kaggle exact search does not evaluate Docker server HNSW behavior.",
+    "The laptop UI has no live connection to the Kaggle GPU runtime."
+  ]
+}

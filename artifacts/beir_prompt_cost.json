@@ -1,0 +1,721 @@
+{
+  "scope": "Saved development rankings with default follow-ups. Final prompts only. No answer generation.",
+  "model": {
+    "model_id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "settings": {
+    "max_context": 4096,
+    "planner_tokens": 256,
+    "extractor_tokens": 128,
+    "max_observation_tokens": 768,
+    "max_searches": 2,
+    "max_passages": 9
+  },
+  "pool_rankings_sha256": "47f80043848331ad2ab1bb4263f63090a08ed1f037866bf55493e83fdd84ae75",
+  "runs": [
+    {
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 3,
+      "sha256": "8f93c99ca63422fd27e1e9feed5ffb94c063fd65ef459ef260521394184a7b9a"
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_returned": 5,
+      "sha256": "13b9b47880a4fa38a942a49aebcba867b2c663ec7664780f3f4619929141c8a1"
+    }
+  ],
+  "totals": {
+    "initial": 5,
+    "same_query": 0,
+    "new_query": 5,
+    "incomplete": 21,
+    "questions": 256,
+    "incomplete_misses": 31,
+    "complete_before_any_cap": 10,
+    "complete_in_any_run": 10,
+    "exact_in_any_run": 6,
+    "exact_and_complete_in_same_run": 6
+  },
+  "fixed_followups": {
+    "default": {
+      "complete": 205,
+      "gains": 0,
+      "gains_on_misses": 0,
+      "losses": 0,
+      "sentences_gained": 0,
+      "sentences_lost": 0,
+      "passages": 1081,
+      "questions_truncated": 0,
+      "passages_dropped": 0,
+      "sentences_lost_to_limit": 0
+    },
+    "initial_40_3": {
+      "complete": 208,
+      "gains": 4,
+      "gains_on_misses": 2,
+      "losses": 1,
+      "sentences_gained": 4,
+      "sentences_lost": 1,
+      "passages": 1078,
+      "questions_truncated": 0,
+      "passages_dropped": 0,
+      "sentences_lost_to_limit": 0
+    },
+    "initial_40_5": {
+      "complete": 217,
+      "gains": 12,
+      "gains_on_misses": 5,
+      "losses": 0,
+      "sentences_gained": 15,
+      "sentences_lost": 0,
+      "passages": 1550,
+      "questions_truncated": 13,
+      "passages_dropped": 16,
+      "sentences_lost_to_limit": 0
+    },
+    "append_40_5": {
+      "complete": 214,
+      "gains": 9,
+      "gains_on_misses": 4,
+      "losses": 0,
+      "sentences_gained": 12,
+      "sentences_lost": 0,
+      "passages": 1566,
+      "questions_truncated": 14,
+      "passages_dropped": 19,
+      "sentences_lost_to_limit": 3
+    },
+    "initial_20_4": {
+      "complete": 209,
+      "gains": 4,
+      "gains_on_misses": 2,
+      "losses": 0,
+      "sentences_gained": 7,
+      "sentences_lost": 0,
+      "passages": 1313,
+      "questions_truncated": 5,
+      "passages_dropped": 5,
+      "sentences_lost_to_limit": 0
+    },
+    "initial_20_5": {
+      "complete": 212,
+      "gains": 7,
+      "gains_on_misses": 3,
+      "losses": 0,
+      "sentences_gained": 10,
+      "sentences_lost": 0,
+      "passages": 1554,
+      "questions_truncated": 12,
+      "passages_dropped": 17,
+      "sentences_lost_to_limit": 0
+    }
+  },
+  "changes": [
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Elizabeth Stuart, Queen of Bohemia",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Elizabeth Stuart, Queen of Bohemia",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "trial": "initial_20_4",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Elizabeth Stuart, Queen of Bohemia",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "trial": "initial_20_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Elizabeth Stuart, Queen of Bohemia",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a822d4655429926c1cdae45",
+      "trial": "initial_20_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Max Gail",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Prince William, Duke of Gloucester",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Prince William, Duke of Gloucester",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "trial": "initial_20_4",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Prince William, Duke of Gloucester",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "trial": "initial_20_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Prince William, Duke of Gloucester",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab42ebd5542992339550047",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bob Barker",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab42ebd5542992339550047",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bob Barker",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "2001 Asian Junior Athletics Championships",
+          0
+        ],
+        [
+          "2001 Asian Junior Athletics Championships",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "2001 Asian Junior Athletics Championships",
+          0
+        ],
+        [
+          "2001 Asian Junior Athletics Championships",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "trial": "initial_20_4",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "2001 Asian Junior Athletics Championships",
+          0
+        ],
+        [
+          "2001 Asian Junior Athletics Championships",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae7a9c8554299540e5a5631",
+      "trial": "initial_20_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "2001 Asian Junior Athletics Championships",
+          0
+        ],
+        [
+          "2001 Asian Junior Athletics Championships",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae0fcb855429945ae959492",
+      "trial": "initial_40_3",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Anna Kournikova",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae0fcb855429945ae959492",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Anna Kournikova",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "trial": "initial_40_3",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "St. Olaf College",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "St. Olaf College",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abb06bc554299232ef4a3bb",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bundestag (Berlin U-Bahn)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abb06bc554299232ef4a3bb",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bundestag (Berlin U-Bahn)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5abb06bc554299232ef4a3bb",
+      "trial": "initial_20_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Bundestag (Berlin U-Bahn)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Greenwich Mean Time",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Greenwich Mean Time",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "trial": "initial_40_3",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Richard Ford",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "trial": "initial_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Richard Ford",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "trial": "append_40_5",
+      "baseline_exact": false,
+      "gained": [
+        [
+          "Richard Ford",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab808755542990e739ec7f2",
+      "trial": "initial_40_3",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "The Hunchback of Notre Dame (1996 film)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab808755542990e739ec7f2",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "The Hunchback of Notre Dame (1996 film)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ab808755542990e739ec7f2",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "The Hunchback of Notre Dame (1996 film)",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a817221554299260e20a28d",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Word of Mouth (The Wanted album)",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a817221554299260e20a28d",
+      "trial": "initial_20_4",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Word of Mouth (The Wanted album)",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a817221554299260e20a28d",
+      "trial": "initial_20_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Word of Mouth (The Wanted album)",
+          2
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5addc8765542997dc7907022",
+      "trial": "initial_40_3",
+      "baseline_exact": true,
+      "gained": [],
+      "lost": [
+        [
+          "Peter F. Paul",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "5ae5e2285542996de7b71a5a",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Howard Sings Ashman",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae5e2285542996de7b71a5a",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Howard Sings Ashman",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5ae5e2285542996de7b71a5a",
+      "trial": "initial_20_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Howard Sings Ashman",
+          1
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Hannibal Lecter",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Hannibal Lecter",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "trial": "initial_20_4",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Hannibal Lecter",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a8f11fd554299458435d544",
+      "trial": "initial_20_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Hannibal Lecter",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "trial": "initial_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Henry Bacon",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "trial": "append_40_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Henry Bacon",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "trial": "initial_20_4",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Henry Bacon",
+          0
+        ]
+      ],
+      "lost": []
+    },
+    {
+      "id": "5a88dbe95542993b751ca88f",
+      "trial": "initial_20_5",
+      "baseline_exact": true,
+      "gained": [
+        [
+          "Henry Bacon",
+          0
+        ]
+      ],
+      "lost": []
+    }
+  ],
+  "final_prompt_tokens": {
+    "default": {
+      "total": 136675,
+      "median": 510.0,
+      "maximum": 1312,
+      "truncated": 0,
+      "over_answer_budget": 0
+    },
+    "initial_40_3": {
+      "total": 137249,
+      "median": 514.5,
+      "maximum": 1312,
+      "truncated": 0,
+      "over_answer_budget": 0
+    },
+    "initial_40_5": {
+      "total": 186800,
+      "median": 706.0,
+      "maximum": 1466,
+      "truncated": 0,
+      "over_answer_budget": 0
+    },
+    "append_40_5": {
+      "total": 187696,
+      "median": 712.0,
+      "maximum": 1450,
+      "truncated": 0,
+      "over_answer_budget": 0
+    },
+    "initial_20_4": {
+      "total": 161066,
+      "median": 600.5,
+      "maximum": 1404,
+      "truncated": 0,
+      "over_answer_budget": 0
+    },
+    "initial_20_5": {
+      "total": 185262,
+      "median": 689.5,
+      "maximum": 1450,
+      "truncated": 0,
+      "over_answer_budget": 0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "Local scripted check of final prompts only. No model predictions.",
+  "input": "scratch/full-beir/extraction/2e01d432ed3bc553/input.json",
+  "packet_sha256": "2e01d432ed3bc55371a2713d0ab081a1453c0623375ac1581b26611ecfa489df",
+  "inventory_sha256": "a5aa92a08bd058f9fec73972ee0dc75258527eaab700001391e1ad412eaa7469",
+  "pending_by_trial": {
+    "initial_20_5": 206,
+    "initial_40_5": 126
+  },
+  "shared": 32,
+  "checked": 300,
+  "total_tokens": 234046,
+  "longest_prompt": 1466
+}

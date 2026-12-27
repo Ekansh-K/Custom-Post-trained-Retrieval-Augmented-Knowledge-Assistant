@@ -1,0 +1,197 @@
+{
+  "scope": "Offline postprocessing on the same reconstructed development questions in three saved runs. Rules were developed after reviewing this split. No new generation or reserved test.",
+  "runs": [
+    {
+      "rerank_candidates": 20,
+      "passages_per_search": 3,
+      "report_sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e",
+      "questions": 256,
+      "complete_support": 205,
+      "exact_before": 189,
+      "exact_after": 192,
+      "mean_f1_before": 0.8010726686507937,
+      "mean_f1_after": 0.8101872519841271,
+      "paired": {
+        "n": 256,
+        "a_only": 0,
+        "b_only": 3,
+        "both": 189,
+        "neither": 64,
+        "delta_count": 3
+      },
+      "changes": [
+        {
+          "id": "5abd90545542996e802b47d7",
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "model_answer": "El-P",
+          "candidate": {
+            "kind": "name_expansion",
+            "answer": "Jaime Meline",
+            "sources": [
+              "El-P"
+            ]
+          },
+          "reference": "Jaime Meline",
+          "complete_support": true,
+          "exact_before": 0,
+          "exact_after": 1
+        },
+        {
+          "id": "5ae27edc5542992decbdcd2d",
+          "question": "Jake David Shapiro was best know for being the screenwriter of a film directed by who?",
+          "model_answer": "Frank Oz",
+          "candidate": {
+            "kind": "linked_credit",
+            "answer": "Roger Christian",
+            "sources": [
+              "J. David Shapiro",
+              "Battlefield Earth (film)"
+            ]
+          },
+          "reference": "Roger Christian",
+          "complete_support": true,
+          "exact_before": 0,
+          "exact_after": 1
+        },
+        {
+          "id": "5a77a0205542995d83181225",
+          "question": "Throne of Glass is a young adult high fantasy novel series, by which bestselling American fantasy author?",
+          "model_answer": "Sarah J. Maas",
+          "candidate": {
+            "kind": "name_expansion",
+            "answer": "Sarah Janet Maas",
+            "sources": [
+              "Sarah J. Maas"
+            ]
+          },
+          "reference": "Sarah Janet Maas",
+          "complete_support": true,
+          "exact_before": 0,
+          "exact_after": 1
+        },
+        {
+          "id": "5a846f395542990548d0b2b8",
+          "question": "What actor portrayed a character in a television series about a fictional race of superhumans appearing in American comic books published by Marvel Comics?",
+          "model_answer": "Clark Gregg",
+          "candidate": {
+            "kind": "name_expansion",
+            "answer": "Robert Clark Gregg",
+            "sources": [
+              "Clark Gregg"
+            ]
+          },
+          "reference": "Kenneth \"Ken\" Leung",
+          "complete_support": false,
+          "exact_before": 0,
+          "exact_after": 0
+        }
+      ]
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_per_search": 3,
+      "report_sha256": "8f93c99ca63422fd27e1e9feed5ffb94c063fd65ef459ef260521394184a7b9a",
+      "questions": 256,
+      "complete_support": 209,
+      "exact_before": 191,
+      "exact_after": 193,
+      "mean_f1_before": 0.8154234871031748,
+      "mean_f1_after": 0.8206318204365082,
+      "paired": {
+        "n": 256,
+        "a_only": 0,
+        "b_only": 2,
+        "both": 191,
+        "neither": 63,
+        "delta_count": 2
+      },
+      "changes": [
+        {
+          "id": "5abd90545542996e802b47d7",
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "model_answer": "El-P",
+          "candidate": {
+            "kind": "name_expansion",
+            "answer": "Jaime Meline",
+            "sources": [
+              "El-P"
+            ]
+          },
+          "reference": "Jaime Meline",
+          "complete_support": true,
+          "exact_before": 0,
+          "exact_after": 1
+        },
+        {
+          "id": "5a77a0205542995d83181225",
+          "question": "Throne of Glass is a young adult high fantasy novel series, by which bestselling American fantasy author?",
+          "model_answer": "Sarah J. Maas",
+          "candidate": {
+            "kind": "name_expansion",
+            "answer": "Sarah Janet Maas",
+            "sources": [
+              "Sarah J. Maas"
+            ]
+          },
+          "reference": "Sarah Janet Maas",
+          "complete_support": true,
+          "exact_before": 0,
+          "exact_after": 1
+        }
+      ]
+    },
+    {
+      "rerank_candidates": 40,
+      "passages_per_search": 5,
+      "report_sha256": "13b9b47880a4fa38a942a49aebcba867b2c663ec7664780f3f4619929141c8a1",
+      "questions": 256,
+      "complete_support": 214,
+      "exact_before": 186,
+      "exact_after": 188,
+      "mean_f1_before": 0.7884207589285717,
+      "mean_f1_after": 0.7936290922619049,
+      "paired": {
+        "n": 256,
+        "a_only": 0,
+        "b_only": 2,
+        "both": 186,
+        "neither": 68,
+        "delta_count": 2
+      },
+      "changes": [
+        {
+          "id": "5abd90545542996e802b47d7",
+          "question": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?",
+          "model_answer": "El-P",
+          "candidate": {
+            "kind": "name_expansion",
+            "answer": "Jaime Meline",
+            "sources": [
+              "El-P"
+            ]
+          },
+          "reference": "Jaime Meline",
+          "complete_support": true,
+          "exact_before": 0,
+          "exact_after": 1
+        },
+        {
+          "id": "5a77a0205542995d83181225",
+          "question": "Throne of Glass is a young adult high fantasy novel series, by which bestselling American fantasy author?",
+          "model_answer": "Sarah J. Maas",
+          "candidate": {
+            "kind": "name_expansion",
+            "answer": "Sarah Janet Maas",
+            "sources": [
+              "Sarah J. Maas"
+            ]
+          },
+          "reference": "Sarah Janet Maas",
+          "complete_support": true,
+          "exact_before": 0,
+          "exact_after": 1
+        }
+      ]
+    }
+  ]
+}

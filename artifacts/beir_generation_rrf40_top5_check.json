@@ -1,0 +1,122 @@
+{
+  "scope": "Three versus five passages per search on the same reconstructed development questions, reranking 40 candidates. Metrics cover the five-passage run. The reserved final test was not run.",
+  "report_sha256": "13b9b47880a4fa38a942a49aebcba867b2c663ec7664780f3f4619929141c8a1",
+  "runs": [
+    {
+      "version": 12,
+      "url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime?scriptVersionId=383504549",
+      "finished": 142,
+      "pending": 114
+    },
+    {
+      "version": 13,
+      "url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime?scriptVersionId=383554469",
+      "finished": 94,
+      "pending": 20
+    },
+    {
+      "version": 14,
+      "url": "https://www.kaggle.com/code/akshitad23/hotpot-qdrant-original-qwen-runtime?scriptVersionId=383577005",
+      "finished": 20,
+      "pending": 0
+    }
+  ],
+  "metrics": {
+    "exact_matches": 186,
+    "em": 0.7265625,
+    "mean_f1": 0.7884207589285714,
+    "followup_searches": 135,
+    "questions_with_followups": 114,
+    "verified_sources": 1694,
+    "abstentions": 0
+  },
+  "support_sentence_coverage": {
+    "questions_with_more_than_nine_sources": 45,
+    "support_before_nine_source_limit": 215,
+    "initial_support": 170,
+    "final_support": 214,
+    "exact_with_full_support": 173,
+    "exact_with_partial_support": 13
+  },
+  "exact_match_changes": {
+    "retained": 183,
+    "missed_both": 62,
+    "lost": 8,
+    "gained": 3
+  },
+  "baseline_report_sha256": "8f93c99ca63422fd27e1e9feed5ffb94c063fd65ef459ef260521394184a7b9a",
+  "final_evidence_changes": {
+    "retained": 201,
+    "missed_both": 34,
+    "gained": 13,
+    "lost": 8
+  },
+  "lost_matches": [
+    {
+      "id": "5a84dd955542997b5ce3ff79",
+      "support_top3": false,
+      "support_top5": true
+    },
+    {
+      "id": "5a832d225542990548d0b1bc",
+      "support_top3": true,
+      "support_top5": false
+    },
+    {
+      "id": "5a760f6855429976ec32bcf9",
+      "support_top3": true,
+      "support_top5": true
+    },
+    {
+      "id": "5a8235d25542995ce29dccda",
+      "support_top3": true,
+      "support_top5": false
+    },
+    {
+      "id": "5ae80b50554299540e5a5701",
+      "support_top3": true,
+      "support_top5": true
+    },
+    {
+      "id": "5ac3bf5e5542995ef918c20f",
+      "support_top3": true,
+      "support_top5": true
+    },
+    {
+      "id": "5a81fab9554299676cceb1b1",
+      "support_top3": true,
+      "support_top5": false
+    },
+    {
+      "id": "5ae6e5d65542992ae0d163a1",
+      "support_top3": true,
+      "support_top5": false
+    }
+  ],
+  "gained_matches": [
+    {
+      "id": "5a904e725542995651fb5118",
+      "support_top3": true,
+      "support_top5": true
+    },
+    {
+      "id": "5a72b1c25542992359bc3172",
+      "support_top3": false,
+      "support_top5": true
+    },
+    {
+      "id": "5ac12fda5542994d76dccdb0",
+      "support_top3": false,
+      "support_top5": false
+    }
+  ],
+  "unique_sources_verified_against_qdrant": 1685,
+  "full_collection_count": 5233235,
+  "verified_identities": [
+    "ordered development questions and references",
+    "original Qwen model and gated policy",
+    "adapter and configuration",
+    "all three packages and retrieved passages",
+    "reserved ID files"
+  ]
+}

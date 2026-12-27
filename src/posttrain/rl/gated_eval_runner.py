@@ -26,7 +26,7 @@ from posttrain.rl.search_format import parse_model_turn
 from posttrain.rl.trajectory import Trajectory, observation, sample_turn, search_prompt
 from posttrain.rl.upgraded_eval_runner import (
     CrossEncoderReranker,
-    DenseRetriever,
+    build_dense_retriever,
     load_qwen35_policy,
     summarize_arm,
     write_json,
@@ -127,7 +127,7 @@ def run_gated_experiment(cfg: dict, data: dict, output_dir: str, *, model=None, 
         cropped = crop_corpus_passages(data["corpus"], tok, passage_tokens)
         cropped_list = [cropped[d["title"]] for d in data["corpus"]]
         print(json.dumps({"stage": "encoding_dense", "docs": len(cropped_list), "seconds": 0.0}), flush=True)
-        dense = DenseRetriever(cfg["dense_model_id"], cropped_list, device="cuda:0", batch_size=128, max_length=passage_tokens)
+        dense = build_dense_retriever(cfg, cropped_list, corpus=data["corpus"])
         reranker = CrossEncoderReranker(cfg["reranker"]["model_id"], cfg["reranker"].get("revision"), device="cuda:0", batch_size=cfg.get("reranker_batch_size", 16), max_length=512)
         env_k3 = HybridRerankEnvironment(
             data["corpus"], cropped, k=3, pool_k=20, bm25_pool_k=60, dense_pool_k=60, dense_search_fn=dense.search, rerank_score_fn=reranker.score

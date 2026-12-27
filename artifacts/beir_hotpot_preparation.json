@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "corpus_source": "beir_hotpotqa",
+  "dataset": "BeIR/hotpotqa",
+  "revision": "a7e8bab212f5a89f9be1bc9b654aa6dfa317f32b",
+  "source_file": "corpus/corpus-00000-of-00001.parquet",
+  "source_sha256": "23975eb1ce371778a38b49a4cc0ca23998b4e1979ee31d02b3032a3e0cd5d62e",
+  "source_count": 5233329,
+  "dev_sha256": "846b8e6e5726902938a6a11c045201cb9ce285ec33eb128b35603bab7d8a3685",
+  "n_documents": 5233235,
+  "dev_questions": 256,
+  "support_titles": 510,
+  "support_sentences": 626,
+  "corpus_bytes": 1837450234,
+  "corpus_sha256": "f4a25d5efe50b32c4af5d842dc84fd7c6f98258cbd744ca7e991441cfa663fde",
+  "excluded_blank_count": 94,
+  "snapshot_fingerprint": "be5c119c4d339df00b2ab0b4905f7c84456f4747774ea91b0b50609b5bb2725c",
+  "excluded_rows_manifest": "data/processed/beir_hotpot_v1/corpus.meta.json",
+  "verified_jsonl_rows": 5233235,
+  "support_after_crop": {
+    "compared_titles": 510,
+    "sentences_retained": 625,
+    "questions_with_complete_support": 255,
+    "missing": [
+      {
+        "id": "5a72a00d5542991f9a20c53c",
+        "title": "R Adams Cowley",
+        "sent_id": 7
+      }
+    ],
+    "same_missing_sentence_in_small_index": true
+  },
+  "pilot": {
+    "schema_version": 1,
+    "source": "be5c119c4d339df00b2ab0b4905f7c84456f4747774ea91b0b50609b5bb2725c",
+    "count": 5233235,
+    "embedding_recipe": {
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "crop_model_id": "Qwen/Qwen3.5-9B",
+      "crop_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "passage_tokens": 256,
+      "document_max_length": 256,
+      "query_max_length": 128,
+      "query_prefix": "Represent this sentence for searching relevant passages: ",
+      "pooling": "cls",
+      "normalize": true,
+      "output_dtype": "float16",
+      "inference_dtype": "float16"
+    },
+    "shard_size": 4096,
+    "dimension": 384,
+    "distance": "Dot",
+    "complete": false,
+    "verified": 8192,
+    "reused_on_second_run": 8192,
+    "seconds_after_source_check": 24.631446100014728,
+    "peak_cuda_allocated_bytes": 233302016,
+    "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "verified_shards_sha256": "229bf85534e39689d020925029321a955114a79a561cb740723fe71099b31221",
+    "source_order_checked": true,
+    "finite_fp16_rounded_fp32_vectors": true,
+    "max_allowed_norm_error": 0.001,
+    "projected_raw_vector_bytes": 8038248960
+  },
+  "full_corpus_qdrant_imported": false,
+  "full_corpus_evaluation_run": false,
+  "reserved_id_file_checksums_match": true
+}

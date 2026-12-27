@@ -1,0 +1,42 @@
+{
+  "python": "3.12.10",
+  "encoding": {
+    "seconds": 94.70300000009593,
+    "device": "cuda:0",
+    "batch_size": 64
+  },
+  "initial_import": {
+    "collection": "hotpot_v1_12d221f5ac38a5fa",
+    "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+    "count": 20855,
+    "written": 20855,
+    "verified_existing": 0,
+    "seconds": 11.827999999979511,
+    "ready": true
+  },
+  "vector_file_bytes": 32033408,
+  "collection_storage_kib": 93360,
+  "qdrant_process_memory_with_primary_and_restore_collections": "545.6MiB / 11.37GiB",
+  "measurement_kind": "point-in-time, not peak",
+  "test_environment": "venv with existing CUDA PyTorch inherited through system-site-packages",
+  "inherited_pip_check_gaps": [
+    "pyspark missing py4j",
+    "aisuite requires httpx below 0.28",
+    "numba 0.60.0 requires numpy below 2.1"
+  ],
+  "verification": {
+    "full_cpu_suite_passed": 223,
+    "targeted_retrieval_tests_with_cuda_available_passed": 23,
+    "pytest_disable_plugin_autoload": true,
+    "repeat_import": {
+      "collection": "hotpot_v1_12d221f5ac38a5fa",
+      "index_fingerprint": "722dd4e2227950c19b0a47218c761a4e577d6dd7e8f95a27f03695a481e1c96c",
+      "count": 20855,
+      "written": 0,
+      "verified_existing": 20855,
+      "seconds": 15.647704200004227,
+      "ready": true
+    },
+    "live_followup_query_verified": true
+  }
+}

@@ -46,7 +46,9 @@ def test_build_rft_schedule_filters_and_upweights_search_traces():
     assert [r["id"] for r in sched2].count("b") == 2
 
 
-def test_train_rft_sft_updates_weights_on_action_tokens_only():
+def test_train_rft_sft_updates_weights_on_action_tokens_only(monkeypatch):
+    # This CPU fixture does not implement the dispatched model's GPU scoring interface.
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
     torch.manual_seed(0)
     model = TinyCausalLM()
     before = model.head.weight.detach().clone()

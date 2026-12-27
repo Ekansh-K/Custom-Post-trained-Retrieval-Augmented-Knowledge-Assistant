@@ -1,0 +1,80 @@
+{
+  "identity": {
+    "retrieval": {
+      "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+      "document_count": 5233235,
+      "collection": "beir_hotpot_v1_70a022dfb8d03765",
+      "bm25": "f9d3d550950305ed1ed3f615d513d7157e708591ff7efcf4113aeb76ceca4233",
+      "reranker": {
+        "model_id": "BAAI/bge-reranker-v2-m3",
+        "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+        "batch_size": 8
+      },
+      "bm25_candidates": 60,
+      "dense_candidates": 60,
+      "rrf_constant": 60,
+      "rerank_candidates": 40,
+      "passages_returned": 5,
+      "dense_mode": "exact"
+    },
+    "dev_sha256": "846b8e6e5726902938a6a11c045201cb9ce285ec33eb128b35603bab7d8a3685",
+    "hnsw_ef": 128,
+    "question_normalization": "strip",
+    "schema_version": 1
+  },
+  "fingerprint": "2b11f344feedc2531431514a1446dacf4cbf65e03b51d2ab29e329eb3f2432d1",
+  "query_count": 256,
+  "scope": "reconstructed development, full BEIR, initial retrieval",
+  "reserved_final_test_executed": false,
+  "historical_experiment_reproduced": false,
+  "indexed_vectors_at_start": 5173248,
+  "max_exact_rank_score_error": 4.744635009323872e-07,
+  "exact_score_tolerance": 2e-05,
+  "exact_identical_order_fraction": 0.99609375,
+  "ann_mean_recall_at_k": 0.95390625,
+  "ann_min_recall_at_k": 0.6,
+  "ann_threshold": 0.98,
+  "ann_passed": false,
+  "support_metrics": {
+    "bm25": {
+      "mean_support_title_recall": 0.748046875,
+      "all_support_titles_found": 0.5390625
+    },
+    "reference": {
+      "mean_support_title_recall": 0.83984375,
+      "all_support_titles_found": 0.7109375
+    },
+    "exact": {
+      "mean_support_title_recall": 0.83984375,
+      "all_support_titles_found": 0.7109375
+    },
+    "ann": {
+      "mean_support_title_recall": 0.8203125,
+      "all_support_titles_found": 0.68359375
+    },
+    "pool": {
+      "mean_support_title_recall": 0.841796875,
+      "all_support_titles_found": 0.703125
+    },
+    "reranked_exact_top5": {
+      "mean_support_title_recall": 0.822265625,
+      "all_support_titles_found": 0.6640625
+    }
+  },
+  "timing_excluding_encoding": {
+    "exact_seconds": {
+      "median_ms": 175.74795000837184,
+      "p95_ms": 216.10395002062432
+    },
+    "ann_seconds": {
+      "median_ms": 19.549100019503385,
+      "p95_ms": 44.366649992298335
+    },
+    "fusion_and_rerank_seconds": {
+      "median_ms": 549.8241999885067,
+      "p95_ms": 759.1969000204699
+    }
+  },
+  "verified_returned_passages": 1280,
+  "rows_sha256": "be0f648e091a66bd5df35190adf5ada810cb9481f2a0312ab5324aae9440af79"
+}

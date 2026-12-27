@@ -1,0 +1,124 @@
+{
+  "checked_at_utc": "2026-12-16T07:17:38.176889+00:00",
+  "base_url": "http://127.0.0.1:8014",
+  "corpus": {
+    "baseline_kind": "beir_hotpot_v1",
+    "document_count": 5233235,
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "e4ddc9d7627e2cd82b806894472352c54cfecba99919cbca5ff3938217b05e5d",
+    "embedding": {
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "reranker": {
+      "model_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "retrieval": {
+      "bm25_candidates": 60,
+      "dense_candidates": 60,
+      "rrf_constant": 60,
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "dense_mode": "exact",
+      "reranker_max_length": 512
+    },
+    "answer_generation": false
+  },
+  "ready": {
+    "status": "ready",
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24"
+  },
+  "source_lookups_verified": 4,
+  "initial_search": {
+    "request_id": "643fbae9-eaae-4855-9018-1491ebf18662",
+    "query": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "search_type": "initial",
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "e4ddc9d7627e2cd82b806894472352c54cfecba99919cbca5ff3938217b05e5d",
+    "elapsed_ms": 6719.7970999986865,
+    "passages": [
+      {
+        "source_id": "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "title": "The Oberoi Group",
+        "text": "The Oberoi Group is a hotel company with its head office in Delhi. Founded in 1934, the company owns and/or operates 30+ luxury hotels and two river cruise ships in six countries, primarily under its Oberoi Hotels & Resorts and Trident Hotels brands.",
+        "source_url": "/v1/sources/0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "rank": 1
+      },
+      {
+        "source_id": "d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "title": "Oberoi family",
+        "text": "The Oberoi family is an Indian family that is famous for its involvement in hotels, namely through The Oberoi Group.",
+        "source_url": "/v1/sources/d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "rank": 2
+      },
+      {
+        "source_id": "b41e992d-2cbb-5333-8d27-5f13b96e7de2",
+        "title": "Trident, Chennai",
+        "text": "Trident, Chennai is a five-star hotel located on GST Road at Meenambakkam, Chennai, India, directly across GST Road from the Chennai International Airport, about 20 minutes from the Chennai city centre. Managed by the Oberoi Group of Hotels, the hotel is built on 5 acre of land and is the first airport hotel of the city. It is also the registered office of the EIH Associated Hotels Limited.",
+        "source_url": "/v1/sources/b41e992d-2cbb-5333-8d27-5f13b96e7de2",
+        "rank": 3
+      }
+    ]
+  },
+  "followup_search": {
+    "request_id": "8be456e2-4a20-4e40-9169-87aef5a19639",
+    "query": "The Oberoi Group",
+    "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+    "search_type": "followup",
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "e4ddc9d7627e2cd82b806894472352c54cfecba99919cbca5ff3938217b05e5d",
+    "elapsed_ms": 1918.3820000034757,
+    "passages": [
+      {
+        "source_id": "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "title": "The Oberoi Group",
+        "text": "The Oberoi Group is a hotel company with its head office in Delhi. Founded in 1934, the company owns and/or operates 30+ luxury hotels and two river cruise ships in six countries, primarily under its Oberoi Hotels & Resorts and Trident Hotels brands.",
+        "source_url": "/v1/sources/0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+        "rank": 1
+      },
+      {
+        "source_id": "d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "title": "Oberoi family",
+        "text": "The Oberoi family is an Indian family that is famous for its involvement in hotels, namely through The Oberoi Group.",
+        "source_url": "/v1/sources/d50c8d47-d6b8-5cd5-9d95-50807a1f2fd0",
+        "rank": 2
+      },
+      {
+        "source_id": "72769ec3-c8a8-5ce0-86ce-200f33a5a29c",
+        "title": "Prithvi Raj Singh Oberoi",
+        "text": "Prithviraj Singh \"Biki\" Oberoi (born 1929) is the Executive Chairman of the () EIH Limited (formerly East India Hotels), , the flagship company of India’s The Oberoi Group, which runs a chain of luxury hotels, The Trident hotels and Oberoi Hotels & Resorts., the third largest hospitality chain in India.",
+        "source_url": "/v1/sources/72769ec3-c8a8-5ce0-86ce-200f33a5a29c",
+        "rank": 3
+      }
+    ]
+  },
+  "invalid_request_status": 422,
+  "oversized_request_status": 413,
+  "unknown_source_status": 404,
+  "openapi_verified": true,
+  "search_interface_assets_verified": true,
+  "generation_executed": false,
+  "generation_status": {
+    "ready": false,
+    "policy": "g2_gated_v2",
+    "model": {
+      "model_id": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "blockers": [
+      {
+        "code": "not_configured",
+        "message": "Answer generation is not configured."
+      }
+    ]
+  },
+  "answer_unavailable_status": 503,
+  "packages": {
+    "fastapi": "0.136.1",
+    "starlette": "1.0.0",
+    "uvicorn": "0.47.0",
+    "pydantic": "2.13.2"
+  }
+}

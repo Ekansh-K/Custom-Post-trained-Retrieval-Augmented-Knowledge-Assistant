@@ -1,0 +1,117 @@
+{
+  "checked_at_utc": "2026-12-11T12:44:46Z",
+  "base_url": "http://127.0.0.1:8000/",
+  "browser": "ChatGPT inbuilt browser",
+  "branch": "akshita",
+  "head_commit": "483fcaa3b93bd74f33d17728c282e4c85afdd786",
+  "tested_working_tree": "Existing uncommitted UI changes",
+  "checks": [
+    {
+      "name": "Initial page and readiness",
+      "status": "passed",
+      "observations": [
+        "Desktop sidebar showed HotpotQA, 20,855 passages, Reconstructed collection, and Ready to search.",
+        "The empty state showed Start with a question.",
+        "The page stated that generated answers are not enabled."
+      ]
+    },
+    {
+      "name": "Initial search",
+      "status": "passed",
+      "question": "The Oberoi family is part of a hotel company that has a head office in what city?",
+      "ranked_titles": ["The Oberoi Group", "Oberoi family", "The Venetian Las Vegas"]
+    },
+    {
+      "name": "Read source",
+      "status": "passed",
+      "title": "The Oberoi Group",
+      "source_id": "0d5d4289-aee3-5fbb-ac0d-542d2a76b268",
+      "observations": [
+        "The dialog reported Source verified and displayed the passage stating that the head office is in Delhi.",
+        "Dialog text matched the result preview after normalizing whitespace."
+      ]
+    },
+    {
+      "name": "Dialog keyboard and clipboard controls",
+      "status": "passed_for_observed_actions",
+      "observations": [
+        "Opening the dialog focused Close source.",
+        "Tab from Close source focused Copy passage.",
+        "Close source and Escape each closed the dialog and returned focus to the initiating Read source button.",
+        "Copy passage changed to Copied. Browser clipboard text contained the matching title, passage, and source ID."
+      ],
+      "limitation": "A complete forward and reverse focus cycle through the browser chrome was not verified. At the dialog boundary, document.activeElement became body, and a subsequent body locator key action timed out because the background was inert."
+    },
+    {
+      "name": "Follow-up search",
+      "status": "passed",
+      "query": "The Oberoi Group",
+      "ranked_titles": ["The Oberoi Group", "Oberoi family", "Mohan Singh Oberoi"],
+      "observations": [
+        "The result label changed to Follow-up search.",
+        "The original question remained in the question field and follow-up context.",
+        "The follow-up input cleared after success."
+      ]
+    },
+    {
+      "name": "Loading, duplicate clicks, and validation",
+      "status": "passed_for_observed_actions",
+      "observations": [
+        "Search displayed Searching the collection and disabled submission, question, example, and reset controls while busy.",
+        "Double-clicking Search sources left the form aria-busy=true and the submit button disabled, then completed successfully without a visible duplicate-request error.",
+        "Empty initial and follow-up submissions focused the required field with the browser validation message.",
+        "Whitespace-only initial and follow-up queries showed the 1-to-2,000-character error.",
+        "A 2,001-character value supplied by the browser automation fill operation was rejected by the UI submit handler.",
+        "Typing one further character after a 2,000-character value left the value at the maxlength limit."
+      ],
+      "limitation": "Duplicate prevention was observed through UI control state and a double-click. Network request counts were not instrumented."
+    },
+    {
+      "name": "Storage outage, reconnect, and retry",
+      "status": "passed",
+      "setup": "Stopped and restarted only this repository's Compose qdrant service. The API process stayed running.",
+      "observations": [
+        "A search during the outage showed Search did not complete, Service unavailable, and the reconnect instruction.",
+        "Search and retry controls were disabled while storage was unavailable.",
+        "Reconnect showed Connecting, then returned to Service unavailable while Qdrant remained stopped.",
+        "After Qdrant restarted, Reconnect restored Ready to search and enabled Try again.",
+        "Try again successfully repeated the failed Oberoi search and removed the error."
+      ]
+    },
+    {
+      "name": "Desktop and mobile layouts",
+      "status": "passed",
+      "viewports": [{"width": 1440, "height": 900}, {"width": 390, "height": 844}],
+      "observations": [
+        "Inspected desktop results and mobile initial page, results, and source dialog.",
+        "Mobile document scrollWidth did not exceed innerWidth.",
+        "The mobile source dialog had no internal horizontal overflow and its close and copy controls worked.",
+        "The mobile home link cleared the current search.",
+        "Temporary viewport overrides were reset after testing."
+      ]
+    },
+    {
+      "name": "Keyboard submission and reset",
+      "status": "passed",
+      "observations": [
+        "Ctrl+Enter in Your question submitted the initial search.",
+        "Desktop sidebar Search sources cleared both fields, removed results and errors, restored examples and the empty state, and focused Your question."
+      ]
+    }
+  ],
+  "application_changes_required": false,
+  "regression": {"passed": 241, "warnings": 12, "elapsed_seconds": 25.79, "cuda_visible_devices": "-1"},
+  "not_verified": [
+    "Complete forward and reverse dialog focus cycling through browser chrome.",
+    "Browser rendering of HTTP 429 Retry-After responses, source 404 or fingerprint mismatch responses, clipboard-denied fallback, or complete API process/network loss.",
+    "Original Qwen3.5-9B generation, LoRA RFT, multi-turn Dr. GRPO RL, and dynamic adapter-gating execution. Required adapters and runtime remain unavailable."
+  ],
+  "final_state": {
+    "qdrant": "running",
+    "api": "running; final browser reload reported Ready to search",
+    "ui": "empty state",
+    "committed": false,
+    "pushed": false,
+    "generation_executed": false
+  }
+}

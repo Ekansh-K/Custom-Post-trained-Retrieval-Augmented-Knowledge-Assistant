@@ -1,0 +1,790 @@
+{
+  "scope": "Development misses with incomplete evidence. Follow-up rankings are reconstructed.",
+  "method": "One rank per query in order, starting with the original question. Ranks start at 1. Null means outside the list.",
+  "report_sha256": "1a09f9177dc678bbe6b6154170b3cacf2f651085fe6009f1d0bab3d99537836e",
+  "identity": {
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "1b0c9e33fa04f2958aaf812d986a85ec952207d4a82b6361ff390555bed0e310",
+    "initial_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655"
+  },
+  "totals": {
+    "questions": 31,
+    "with_followups": 24,
+    "verified_searches": 38,
+    "verified_passages": 114,
+    "first_found_on_followup": 0
+  },
+  "best_stage_all_searches": {
+    "outside_fusion_pool": 10,
+    "absent_from_both_searches": 20,
+    "outside_top_three": 5
+  },
+  "best_stage_followups_only": {
+    "outside_fusion_pool": 3,
+    "absent_from_both_searches": 23,
+    "outside_top_three": 2
+  },
+  "questions": [
+    {
+      "id": "5a82171f5542990a1d231f4a",
+      "queries": [
+        "What nationality was James Henry Miller's wife?",
+        "James Henry Miller wife",
+        "James Henry Miller family"
+      ],
+      "missing_title_ranks": {
+        "Ewan MacColl": [
+          {
+            "bm25": 48,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": 41,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": 36,
+            "exact": null,
+            "pool": null
+          }
+        ],
+        "Peggy Seeger": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5adf44985542993a75d2646d",
+      "queries": [
+        "Which genus of moth in the world's seventh-largest country contains only one species?",
+        "world's seventh largest country by area"
+      ],
+      "missing_title_ranks": {
+        "Indogrammodes": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5aba66c855429939ce03dcdb",
+      "queries": [
+        "Gunmen from Laredo starred which narrator of \"Frontier\"?",
+        "Gunmen from Laredo narrator",
+        "Gunmen from Laredo cast"
+      ],
+      "missing_title_ranks": {
+        "Walter Coy": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ab381b155429969a97a816b",
+      "queries": [
+        "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?"
+      ],
+      "missing_title_ranks": {
+        "Morehead, Kentucky": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ae3b4d05542992f92d82349",
+      "queries": [
+        "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?",
+        "Catch Me If You Can director release year"
+      ],
+      "missing_title_ranks": {
+        "Old School (film)": [
+          {
+            "bm25": null,
+            "exact": 59,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a76a401554299373536012b",
+      "queries": [
+        "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?"
+      ],
+      "missing_title_ranks": {
+        "Carol Lawrence": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5abee5e25542994516f45473",
+      "queries": [
+        "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?",
+        "The Chimes album tracklist"
+      ],
+      "missing_title_ranks": {
+        "I Still Haven't Found What I'm Looking For": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a7a52745542996c55b2dd4f",
+      "queries": [
+        "Who was born first, Francis Nethersole or Elizabeth Stuart?"
+      ],
+      "missing_title_ranks": {
+        "Elizabeth Stuart, Queen of Bohemia": [
+          {
+            "bm25": 29,
+            "exact": 18,
+            "pool": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a74248855429929fddd83e5",
+      "queries": [
+        "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?",
+        "Welsh members of Psychedelic Shamanistic Institute died 10 April 2016",
+        "John Entwistle death date"
+      ],
+      "missing_title_ranks": {
+        "Howard Marks": [
+          {
+            "bm25": null,
+            "exact": 25,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5abd04f15542996e802b467e",
+      "queries": [
+        "What male actor starred in The Messenger?",
+        "actors in The Messenger 2009 film gender"
+      ],
+      "missing_title_ranks": {
+        "Robert Sheehan": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a74bdbf5542996c70cfadc7",
+      "queries": [
+        "Lee Jun-fan played what character in \"The Green Hornet\" television series?",
+        "Lee Jun-fan The Green Hornet"
+      ],
+      "missing_title_ranks": {
+        "Bruce Lee": [
+          {
+            "bm25": null,
+            "exact": 26,
+            "pool": null
+          },
+          {
+            "bm25": 35,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a72a00d5542991f9a20c53c",
+      "queries": [
+        "Who developed the prototype pacemaker used by the 34th President of the USA?",
+        "Leon Abrams Dwight Eisenhower pacemaker"
+      ],
+      "missing_title_ranks": {
+        "R Adams Cowley": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a822d4655429926c1cdae45",
+      "queries": [
+        "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?",
+        "Ron Glass D.C. Cab",
+        "Jim Moody D.C. Cab"
+      ],
+      "missing_title_ranks": {
+        "Max Gail": [
+          {
+            "bm25": 15,
+            "exact": 19,
+            "pool": 6
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5abbbd0f55429931dba144d5",
+      "queries": [
+        "Maurice Hines and his brother were famous for what?"
+      ],
+      "missing_title_ranks": {
+        "Hot Feet": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a74a3bd55429979e28829da",
+      "queries": [
+        "Who invented the type of script used in autographs?",
+        "invention of handwriting or cursive script",
+        "history of handwriting invention"
+      ],
+      "missing_title_ranks": {
+        "Autograph (Assyriology)": [
+          {
+            "bm25": null,
+            "exact": 28,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ],
+        "Cuneiform script": [
+          {
+            "bm25": 46,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": 8,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": 14,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ab30bbb55429976abd1bc39",
+      "queries": [
+        "Prince William, Duke of Gloucester and Prince George of Denmark, were eventually monarchs of which Kingdom?",
+        "Prince George of Denmark monarch",
+        "Prince William of Gloucester monarch"
+      ],
+      "missing_title_ranks": {
+        "Prince William, Duke of Gloucester": [
+          {
+            "bm25": 6,
+            "exact": 2,
+            "pool": 1
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": 12,
+            "exact": 2,
+            "pool": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a832d225542990548d0b1bc",
+      "queries": [
+        "Where is the base of one of the three main British intelligence agencies?",
+        "location of MI6 base",
+        "location of MI5 base"
+      ],
+      "missing_title_ranks": {
+        "Government Communications Headquarters": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5add85b65542997545bbbd61",
+      "queries": [
+        "The Bass Rock Lighthouse was next to what Castle?"
+      ],
+      "missing_title_ranks": {
+        "Canty Bay": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ac1b7495542994ab5c67dd9",
+      "queries": [
+        "What genre of music is the solo artist that contributed to Real Damage a variant of?",
+        "Tracy + the Plastics genre"
+      ],
+      "missing_title_ranks": {
+        "Electropop": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ae2e27155429928c423952a",
+      "queries": [
+        "What is the length of the River which has Wild Horse Creek as a tributary ?",
+        "Kootenay River length"
+      ],
+      "missing_title_ranks": {
+        "Powder River (Wyoming and Montana)": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5abffc58554299012d1db552",
+      "queries": [
+        "Which American college that has sent students to Centre for Medieval and Renaissance Studies was founded in 1874?",
+        "Macalester College founded year",
+        "University of Georgia founded year"
+      ],
+      "missing_title_ranks": {
+        "St. Olaf College": [
+          {
+            "bm25": null,
+            "exact": 15,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5adffc93554299025d62a39f",
+      "queries": [
+        "Teri W. Odom is a member of a scientific journal first published in 2007 by who?",
+        "Teri W. Odom Journal of Earthquake and Tsunami"
+      ],
+      "missing_title_ranks": {
+        "ACS Nano": [
+          {
+            "bm25": 37,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5adccafb5542992c1e3a2401",
+      "queries": [
+        "Who chaired the ceremony in which the film written by Canet and Philippe Lefebvre won the award for Best Film?",
+        "2007 César Awards chair"
+      ],
+      "missing_title_ranks": {
+        "12th Lumières Awards": [
+          {
+            "bm25": 6,
+            "exact": null,
+            "pool": 16
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5adf01425542995ec70e8f53",
+      "queries": [
+        "Up to how far off can the Deal Timeball be from Coordinated Universal Time?",
+        "Deal Timeball time difference UTC",
+        "Deal Timeball GMT offset"
+      ],
+      "missing_title_ranks": {
+        "Greenwich Mean Time": [
+          {
+            "bm25": 19,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": 22,
+            "exact": 27,
+            "pool": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "5add67b05542995b365fab2a",
+      "queries": [
+        "What nationality was a  historical drama film directed by?",
+        "nationality of Roman Polanski",
+        "nationality of Steven Spielberg"
+      ],
+      "missing_title_ranks": {
+        "Jauja (film)": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ],
+        "Lisandro Alonso": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ac25c9055429951e9e68580",
+      "queries": [
+        "Who has more scope of profession, Richard Ford or Robert E. Howard?"
+      ],
+      "missing_title_ranks": {
+        "Richard Ford": [
+          {
+            "bm25": null,
+            "exact": 9,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ab90af655429916710eb0ec",
+      "queries": [
+        "The mother of the vice chair of Hillary Clinton's 2016 campaign for President is the director of what institue?",
+        "Dorothy Howell Rodham director",
+        "Dorothy Howell Rodham director of institute"
+      ],
+      "missing_title_ranks": {
+        "Institute of Muslim Minority Affairs": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5adf698f5542993a75d264e2",
+      "queries": [
+        "Who directed a film that included Sarah Manninen?"
+      ],
+      "missing_title_ranks": {
+        "The Prince and Me": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ac36a07554299218029dbd5",
+      "queries": [
+        "Which city is the American rock band, that released their album on March 19, 2012, from?",
+        "album released March 19 2012 rock band",
+        "album released March 19 2012"
+      ],
+      "missing_title_ranks": {
+        "Port of Morrow (album)": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ],
+        "The Shins": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a73f2265542993a88ae2ea9",
+      "queries": [
+        "Who won a Nobel Prize in 1943 and is associated with Max Volmer?",
+        "1943 Nobel Prize in Chemistry Max Volmer",
+        "1943 Nobel Prize in Chemistry"
+      ],
+      "missing_title_ranks": {
+        "Otto Stern": [
+          {
+            "bm25": 27,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a846f395542990548d0b2b8",
+      "queries": [
+        "What actor portrayed a character in a television series about a fictional race of superhumans appearing in American comic books published by Marvel Comics?",
+        "Marvel Comics superhuman TV series actors",
+        "Clark Gregg Marvel TV series"
+      ],
+      "missing_title_ranks": {
+        "Ken Leung": [
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          },
+          {
+            "bm25": null,
+            "exact": null,
+            "pool": null
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4175 @@
+{
+  "scope": "Rule stress test on public training contexts outside development and reserved IDs. No Qwen predictions.",
+  "inputs": "First nine supplied passages. Reference-preservation and passage-title probes are separate.",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "selection": {
+    "source_rows": 90447,
+    "excluded_ids": 256,
+    "duplicate_questions": 12
+  },
+  "rules_sha256": "00400dd38ed4cc72c3af6e230ae05694fc7db522eade7937793e21d40b45612b",
+  "excluded_ids_sha256": "39daecc3dc199d557db043050188eaf1edac1f32ba2fe0c2909c3e8246c330bd",
+  "totals": {
+    "questions": 90179,
+    "title_expansions": 5952,
+    "title_only_exact": 341,
+    "expansion_only_exact": 145,
+    "credit_proposals": 223,
+    "credit_exact": 194,
+    "correct_inputs_changed": 370,
+    "exact_matches_lost": 369,
+    "name_expansion_losses": 340,
+    "linked_credit_losses": 29,
+    "credit_losses_outside_support": 25,
+    "credit_losses_outside_support_with_all_titles_present": 20
+  },
+  "question_ids_sha256": "759306f2e9287217f6bb13aa7a52dbe6b7fe04e06f391e5ebcf6f1bef587e794",
+  "regressions": [
+    {
+      "id": "5ae245365542994d89d5b3af",
+      "reference": "Peter F. Paul",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Peter Franklin Paul",
+        "sources": [
+          "Peter F. Paul"
+        ]
+      }
+    },
+    {
+      "id": "5a7400255542993a88ae2ee6",
+      "reference": "Fetty Wap",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Willie Maxwell II",
+        "sources": [
+          "Fetty Wap"
+        ]
+      }
+    },
+    {
+      "id": "5abb99c85542992ccd8e7f5b",
+      "reference": "Jhené Aiko",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jhené Aiko Efuru Chilombo",
+        "sources": [
+          "Jhené Aiko"
+        ]
+      }
+    },
+    {
+      "id": "5ae77a31554299540e5a55c7",
+      "reference": "Mildred J. Hill",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mildred Jane Hill",
+        "sources": [
+          "Mildred J. Hill"
+        ]
+      }
+    },
+    {
+      "id": "5a778fe55542992a6e59def4",
+      "reference": "Dr. Dre",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Andre Romelle Young",
+        "sources": [
+          "Dr. Dre"
+        ]
+      }
+    },
+    {
+      "id": "5a90877655429933b8a20533",
+      "reference": "Raoul Walsh",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Robert Mulligan",
+        "sources": [
+          "Atticus Finch",
+          "To Kill a Mockingbird (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a732f0a5542991f29ee2d41",
+      "reference": "Judy Greer",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Judith Therese Evans",
+        "sources": [
+          "Judy Greer"
+        ]
+      }
+    },
+    {
+      "id": "5ae406ea55429970de88d872",
+      "reference": "Venetian Snares",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Aaron Funk",
+        "sources": [
+          "Venetian Snares"
+        ]
+      }
+    },
+    {
+      "id": "5ab7d11a5542995dae37e9a7",
+      "reference": "Stephen Pearcy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Stephen Eric Pearcy",
+        "sources": [
+          "Stephen Pearcy"
+        ]
+      }
+    },
+    {
+      "id": "5ae0fcb9554299422ee995a0",
+      "reference": "Yaki Kadafi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Yafeu Akiyele Fula",
+        "sources": [
+          "Yaki Kadafi"
+        ]
+      }
+    },
+    {
+      "id": "5ae69afd5542996d980e7c4d",
+      "reference": "Little Richard",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Richard Wayne Penniman",
+        "sources": [
+          "Little Richard"
+        ]
+      }
+    },
+    {
+      "id": "5ac1240a55429964131be15f",
+      "reference": "Anushka Shetty",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sweety Shetty",
+        "sources": [
+          "Anushka Shetty"
+        ]
+      }
+    },
+    {
+      "id": "5ae72441554299572ea54728",
+      "reference": "Arabian Prince",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Kim Renard Nazel",
+        "sources": [
+          "Arabian Prince"
+        ]
+      }
+    },
+    {
+      "id": "5a8640a05542991e771815dd",
+      "reference": "Moana Pozzi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Anna Moana Rosa Pozzi",
+        "sources": [
+          "Moana Pozzi"
+        ]
+      }
+    },
+    {
+      "id": "5ac4a21b5542996feb3fe926",
+      "reference": "Tony Hoare",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sir Charles Antony Richard Hoare FRS FREng",
+        "sources": [
+          "Tony Hoare"
+        ]
+      }
+    },
+    {
+      "id": "5a8b8b9a5542997f31a41d6a",
+      "reference": "Kool Keith",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Keith Thornton",
+        "sources": [
+          "Kool Keith"
+        ]
+      }
+    },
+    {
+      "id": "5ac50cf35542994611c8b33f",
+      "reference": "H. P. Lovecraft",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Howard Phillips Lovecraft",
+        "sources": [
+          "H. P. Lovecraft"
+        ]
+      }
+    },
+    {
+      "id": "5a8f224055429918e830d198",
+      "reference": "Waka Flocka Flame",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Juaquin James Malphurs",
+        "sources": [
+          "Waka Flocka Flame"
+        ]
+      }
+    },
+    {
+      "id": "5ac10894554299294b219071",
+      "reference": "DJ Maphorisa",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Themba Sekowe",
+        "sources": [
+          "DJ Maphorisa"
+        ]
+      }
+    },
+    {
+      "id": "5ab9c08e554299753720f847",
+      "reference": "Nardwuar the Human Serviette",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "John Ruskin",
+        "sources": [
+          "Nardwuar the Human Serviette"
+        ]
+      }
+    },
+    {
+      "id": "5a8c7183554299653c1aa069",
+      "reference": "John Wayne",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Marion Mitchell Morrison",
+        "sources": [
+          "John Wayne"
+        ]
+      }
+    },
+    {
+      "id": "5ab7ba9355429928e1fe38b6",
+      "reference": "James McTeigue",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Stuart Urban",
+        "sources": [
+          "Natasha Wightman",
+          "Revelation (2001 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a8c4caa554299653c1aa02e",
+      "reference": "Eminem",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Marshall Bruce Mathers III",
+        "sources": [
+          "Eminem"
+        ]
+      }
+    },
+    {
+      "id": "5a7916e355429907847277ae",
+      "reference": "Soulja Boy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "DeAndre Cortez Way",
+        "sources": [
+          "Soulja Boy"
+        ]
+      }
+    },
+    {
+      "id": "5ab6856855429954757d3323",
+      "reference": "Yaki Kadafi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Yafeu Akiyele Fula",
+        "sources": [
+          "Yaki Kadafi"
+        ]
+      }
+    },
+    {
+      "id": "5ac1839155429964131be208",
+      "reference": "Demi Moore",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Demi Gene Guynes",
+        "sources": [
+          "Demi Moore"
+        ]
+      }
+    },
+    {
+      "id": "5addfeb35542997dc7907110",
+      "reference": "Nate Dogg",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nathaniel Dwayne Hale",
+        "sources": [
+          "Nate Dogg"
+        ]
+      }
+    },
+    {
+      "id": "5ac52e7c5542994611c8b3f9",
+      "reference": "Cam'ron",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Cameron Ezike Giles",
+        "sources": [
+          "Cam'ron"
+        ]
+      }
+    },
+    {
+      "id": "5ae07e8855429945ae959382",
+      "reference": "Chris Weitz and Paul Weitz",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Peter Hedges",
+        "sources": [
+          "Nicholas Hoult",
+          "About a Boy (film)"
+        ]
+      },
+      "work_outside_support": false,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a773bdb55429972597f14b3",
+      "reference": "Smiley Burnette",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lester Alvin Burnett",
+        "sources": [
+          "Smiley Burnette"
+        ]
+      }
+    },
+    {
+      "id": "5adce2435542994d58a2f70c",
+      "reference": "Ryan Murphy, Brad Falchuk, and Ian Brennan",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Ryan Murphy",
+        "sources": [
+          "Tina in the Sky with Diamonds",
+          "Glee (TV series)"
+        ]
+      },
+      "work_outside_support": false,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ae722975542992ae0d163af",
+      "reference": "Yo Gotti",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mario Mims",
+        "sources": [
+          "Yo Gotti"
+        ]
+      }
+    },
+    {
+      "id": "5ab59c0f554299488d4d99f8",
+      "reference": "Nick Hogan",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nicholas Allan Bollea",
+        "sources": [
+          "Nick Hogan"
+        ]
+      }
+    },
+    {
+      "id": "5abaca9155429901930fa8bc",
+      "reference": "A. L. Rowse",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Alfred Leslie Rowse",
+        "sources": [
+          "A. L. Rowse"
+        ]
+      }
+    },
+    {
+      "id": "5ac4d1955542996feb3fe947",
+      "reference": "Ruby Rose",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ruby Rose Langenheim",
+        "sources": [
+          "Ruby Rose"
+        ]
+      }
+    },
+    {
+      "id": "5added1d5542995b365fab8c",
+      "reference": "James Fox",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William Fox",
+        "sources": [
+          "James Fox"
+        ]
+      }
+    },
+    {
+      "id": "5a74c41855429974ef308c58",
+      "reference": "Laurence J. Peter",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Laurence Johnston Peter",
+        "sources": [
+          "Laurence J. Peter"
+        ]
+      }
+    },
+    {
+      "id": "5a83de775542992ef85e237f",
+      "reference": "Lil' Kim",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Kimberly Denise Jones",
+        "sources": [
+          "Lil' Kim"
+        ]
+      }
+    },
+    {
+      "id": "5ac2b3fc554299657fa29019",
+      "reference": "Boris Karloff",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William Henry Pratt",
+        "sources": [
+          "Boris Karloff"
+        ]
+      }
+    },
+    {
+      "id": "5ae359a45542990afbd1e112",
+      "reference": "Philippe Pétain",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Henri Philippe Benoni Omer Joseph Pétain",
+        "sources": [
+          "Philippe Pétain"
+        ]
+      }
+    },
+    {
+      "id": "5a713df55542994082a3e6db",
+      "reference": "Prince Royce",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Geoffrey Royce Rojas",
+        "sources": [
+          "Prince Royce"
+        ]
+      }
+    },
+    {
+      "id": "5ae7941e5542997b22f6a7b8",
+      "reference": "Kari Skogland",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Adam Green",
+        "sources": [
+          "Kevin Zegers",
+          "Frozen (2010 American film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": false
+    },
+    {
+      "id": "5a7f5df45542992097ad2f3f",
+      "reference": "Michael B. Jordan",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Michael Bakari Jordan",
+        "sources": [
+          "Michael B. Jordan"
+        ]
+      }
+    },
+    {
+      "id": "5ab9cfed55429901930fa727",
+      "reference": "Mindy Kaling",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Vera Mindy Chokalingam",
+        "sources": [
+          "Mindy Kaling"
+        ]
+      }
+    },
+    {
+      "id": "5ae56edc5542992663a4f1f7",
+      "reference": "Gong Yoo",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Gong Ji-chul",
+        "sources": [
+          "Gong Yoo"
+        ]
+      }
+    },
+    {
+      "id": "5ae53e0f5542992663a4f194",
+      "reference": "Doug E. Fresh",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Douglas E. Davis",
+        "sources": [
+          "Doug E. Fresh"
+        ]
+      }
+    },
+    {
+      "id": "5a82ef4155429954d2e2ebc7",
+      "reference": "Olivier Megaton",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Pierre Morel",
+        "sources": [
+          "Maggie Grace",
+          "Taken (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ab8f7135542991b5579f0a6",
+      "reference": "Richard S. Hamilton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Richard Streit Hamilton",
+        "sources": [
+          "Richard S. Hamilton"
+        ]
+      }
+    },
+    {
+      "id": "5a7664395542992db9473792",
+      "reference": "Matthew Rhys",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Matthew Rhys Evans",
+        "sources": [
+          "Matthew Rhys"
+        ]
+      }
+    },
+    {
+      "id": "5add707e5542992200553b1c",
+      "reference": "Ha Ji-won",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jeon Hae-rim",
+        "sources": [
+          "Ha Ji-won"
+        ]
+      }
+    },
+    {
+      "id": "5ae7ed8d5542994a481bbe36",
+      "reference": "Brie Larson",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Brianne Sidonie Desaulniers",
+        "sources": [
+          "Brie Larson"
+        ]
+      }
+    },
+    {
+      "id": "5ab6a647554299710c8d1f22",
+      "reference": "José José",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "José Rómulo Sosa Ortiz",
+        "sources": [
+          "José José"
+        ]
+      }
+    },
+    {
+      "id": "5a8c5164554299653c1aa03b",
+      "reference": "The Malayala Manorama Co. Ltd",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "The Malayala Manorama Co",
+        "sources": [
+          "Deepak Tiwari",
+          "The Week (Indian magazine)"
+        ]
+      },
+      "work_outside_support": false,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ab587e25542992aa134a34c",
+      "reference": "Sage the Gemini",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Dominic Wynn Woods",
+        "sources": [
+          "Sage the Gemini"
+        ]
+      }
+    },
+    {
+      "id": "5ab34ea25542992ade7c6dd2",
+      "reference": "Fonzworth Bentley",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Derek Watkins",
+        "sources": [
+          "Fonzworth Bentley"
+        ]
+      }
+    },
+    {
+      "id": "5a7518b855429916b0164258",
+      "reference": "Erasmus",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Desiderius Erasmus Roterodamus",
+        "sources": [
+          "Erasmus"
+        ]
+      }
+    },
+    {
+      "id": "5a8772645542993e715abf48",
+      "reference": "George P. Bush",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "George Prescott Bush",
+        "sources": [
+          "George P. Bush"
+        ]
+      }
+    },
+    {
+      "id": "5ab8732355429934fafe6dc3",
+      "reference": "Shu Qi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lin Li-hui",
+        "sources": [
+          "Shu Qi"
+        ]
+      }
+    },
+    {
+      "id": "5ae0b1cc55429945ae95942c",
+      "reference": "Ben Keith",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Bennett Keith Schaeufele",
+        "sources": [
+          "Ben Keith"
+        ]
+      }
+    },
+    {
+      "id": "5abab895554299232ef4a385",
+      "reference": "Soulja Boy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "DeAndre Cortez Way",
+        "sources": [
+          "Soulja Boy"
+        ]
+      }
+    },
+    {
+      "id": "5a8dd8e455429917b4a5bcd0",
+      "reference": "George Michael",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Georgios Kyriacos Panayiotou",
+        "sources": [
+          "George Michael"
+        ]
+      }
+    },
+    {
+      "id": "5ac338c8554299218029dbd4",
+      "reference": "Charles S. Dutton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Charles Stanley Dutton",
+        "sources": [
+          "Charles S. Dutton"
+        ]
+      }
+    },
+    {
+      "id": "5a8f202555429924144829d8",
+      "reference": "Liev Schreiber",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Isaac Liev Schreiber",
+        "sources": [
+          "Liev Schreiber"
+        ]
+      }
+    },
+    {
+      "id": "5a7113205542994082a3e55e",
+      "reference": "Evelyn Nesbit",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Florence Evelyn Nesbit",
+        "sources": [
+          "Evelyn Nesbit"
+        ]
+      }
+    },
+    {
+      "id": "5ae49cca5542995dadf24375",
+      "reference": "Jean-Claude Van Damme",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jean-Claude Camille François Van Varenberg",
+        "sources": [
+          "Jean-Claude Van Damme"
+        ]
+      }
+    },
+    {
+      "id": "5a7fcad855429969796c1b6d",
+      "reference": "Whoopi Goldberg",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Caryn Elaine Johnson",
+        "sources": [
+          "Whoopi Goldberg"
+        ]
+      }
+    },
+    {
+      "id": "5ae0f683554299422ee99581",
+      "reference": "Belle Starr",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Myra Maybelle Shirley Reed Starr",
+        "sources": [
+          "Belle Starr"
+        ]
+      }
+    },
+    {
+      "id": "5ab924ab554299753720f73f",
+      "reference": "Shu Qi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lin Li-hui",
+        "sources": [
+          "Shu Qi"
+        ]
+      }
+    },
+    {
+      "id": "5abba0145542992ccd8e7f5f",
+      "reference": "Darude",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ville Virtanen",
+        "sources": [
+          "Darude"
+        ]
+      }
+    },
+    {
+      "id": "5a8990d55542993b751ca944",
+      "reference": "Tom Cruise",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Thomas Cruise Mapother IV",
+        "sources": [
+          "Tom Cruise"
+        ]
+      }
+    },
+    {
+      "id": "5ab5d37e5542992aa134a3a7",
+      "reference": "Bianca Del Rio",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Roy Haylock",
+        "sources": [
+          "Bianca Del Rio"
+        ]
+      }
+    },
+    {
+      "id": "5a890bef554299515336127a",
+      "reference": "John Wayne",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Marion Mitchell Morrison",
+        "sources": [
+          "John Wayne"
+        ]
+      }
+    },
+    {
+      "id": "5a73c29f55429905862fe0b3",
+      "reference": "T. Boone Pickens",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Thomas Boone Pickens Jr.",
+        "sources": [
+          "T. Boone Pickens"
+        ]
+      }
+    },
+    {
+      "id": "5ade151055429939a52fe7fe",
+      "reference": "Brittany Murphy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Brittany Murphy-Monjack",
+        "sources": [
+          "Brittany Murphy"
+        ]
+      }
+    },
+    {
+      "id": "5a76f5ea55429972597f1401",
+      "reference": "Luke Macfarlane",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Thomas Luke Macfarlane",
+        "sources": [
+          "Luke Macfarlane"
+        ]
+      }
+    },
+    {
+      "id": "5a749aec55429979e28829b6",
+      "reference": "Kiko Mizuhara",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Audrie Kiko Daniel",
+        "sources": [
+          "Kiko Mizuhara"
+        ]
+      }
+    },
+    {
+      "id": "5ab9b85d554299743d22ebc7",
+      "reference": "Grumpy Cat",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Tardar Sauce",
+        "sources": [
+          "Grumpy Cat"
+        ]
+      }
+    },
+    {
+      "id": "5a7337d55542994cef4bc4d1",
+      "reference": "Tia Carrere",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Althea Rae Janairo",
+        "sources": [
+          "Tia Carrere"
+        ]
+      }
+    },
+    {
+      "id": "5a8c49de554299653c1aa023",
+      "reference": "Sabrina Bryan",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Reba Sabrina Hinojos",
+        "sources": [
+          "Sabrina Bryan"
+        ]
+      }
+    },
+    {
+      "id": "5a835abe5542996488c2e426",
+      "reference": "Scott Glenn",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Theodore Scott Glenn",
+        "sources": [
+          "Scott Glenn"
+        ]
+      }
+    },
+    {
+      "id": "5add322f5542992ae4cec4e9",
+      "reference": "Krayzie Bone",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Anthony Henderson",
+        "sources": [
+          "Krayzie Bone"
+        ]
+      }
+    },
+    {
+      "id": "5ac23fa155429951e9e684dd",
+      "reference": "Flying Lotus",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Steven Ellison",
+        "sources": [
+          "Flying Lotus"
+        ]
+      }
+    },
+    {
+      "id": "5ab200d6554299340b525467",
+      "reference": "Shu Qi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lin Li-hui",
+        "sources": [
+          "Shu Qi"
+        ]
+      }
+    },
+    {
+      "id": "5abaf14a55429966062416a7",
+      "reference": "Angelababy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Angela Yeung Wing",
+        "sources": [
+          "Angelababy"
+        ]
+      }
+    },
+    {
+      "id": "5a8dc6ba55429941ae14e05e",
+      "reference": "Téa Leoni",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Elizabeth Téa Pantaleoni",
+        "sources": [
+          "Téa Leoni"
+        ]
+      }
+    },
+    {
+      "id": "5ab7b88855429928e1fe38a3",
+      "reference": "Kid Rock",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Robert James Ritchie",
+        "sources": [
+          "Kid Rock"
+        ]
+      }
+    },
+    {
+      "id": "5ae7eb7a55429952e35ea9e2",
+      "reference": "Gary Glitter",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Paul Francis Gadd",
+        "sources": [
+          "Gary Glitter"
+        ]
+      }
+    },
+    {
+      "id": "5ab2091e554299722f9b4ca0",
+      "reference": "Danny Brown",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Daniel Dewan Sewell",
+        "sources": [
+          "Danny Brown"
+        ]
+      }
+    },
+    {
+      "id": "5a8a87505542996c9b8d5f1f",
+      "reference": "Shawty Lo",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Carlos Rico Walker",
+        "sources": [
+          "Shawty Lo"
+        ]
+      }
+    },
+    {
+      "id": "5a74649355429929fddd8407",
+      "reference": "Jesse Jane",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Cindy Taylor",
+        "sources": [
+          "Jesse Jane"
+        ]
+      }
+    },
+    {
+      "id": "5a888d0f5542997e5c09a614",
+      "reference": "Biz Markie",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Marcel Theo Hall",
+        "sources": [
+          "Biz Markie"
+        ]
+      }
+    },
+    {
+      "id": "5abf0f1d5542993fe9a41dcd",
+      "reference": "Alan S. Chartock",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Alan Seth Chartock",
+        "sources": [
+          "Alan S. Chartock"
+        ]
+      }
+    },
+    {
+      "id": "5ac3afc75542995ef918c1f2",
+      "reference": "Nicolas Winding Refn",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Burr Steers",
+        "sources": [
+          "Bella Heathcote",
+          "Pride and Prejudice and Zombies (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": false
+    },
+    {
+      "id": "5a84e0de5542994c784dda74",
+      "reference": "Anna of the North",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Anna Lotterud",
+        "sources": [
+          "Anna of the North"
+        ]
+      }
+    },
+    {
+      "id": "5a70f02b5542994082a3e3fd",
+      "reference": "Macklemore",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Benjamin Hammond Haggerty",
+        "sources": [
+          "Macklemore"
+        ]
+      }
+    },
+    {
+      "id": "5ab939f45542996be202045b",
+      "reference": "Ailee",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Amy Lee",
+        "sources": [
+          "Ailee"
+        ]
+      }
+    },
+    {
+      "id": "5abf9c855542994516f454dc",
+      "reference": "Didier Zokora",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Déguy Alain Didier Zokora",
+        "sources": [
+          "Didier Zokora"
+        ]
+      }
+    },
+    {
+      "id": "5a846e675542992ef85e23f6",
+      "reference": "Shannon Elizabeth",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Shannon Elizabeth Fadal",
+        "sources": [
+          "Shannon Elizabeth"
+        ]
+      }
+    },
+    {
+      "id": "5ab8e65f55429934fafe6e18",
+      "reference": "Liv Kristine",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Liv Kristine Espenæs",
+        "sources": [
+          "Liv Kristine"
+        ]
+      }
+    },
+    {
+      "id": "5a8aaa525542992d82986f4f",
+      "reference": "Gene Wilder",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jerome Silberman",
+        "sources": [
+          "Gene Wilder"
+        ]
+      }
+    },
+    {
+      "id": "5ab57f7e554299488d4d99bf",
+      "reference": "Lon Chaney Jr.",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Creighton Tull Chaney",
+        "sources": [
+          "Lon Chaney Jr."
+        ]
+      }
+    },
+    {
+      "id": "5ab9362855429934fafe6e75",
+      "reference": "Edward J. DeBartolo Jr.",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Edward John DeBartolo Jr.",
+        "sources": [
+          "Edward J. DeBartolo Jr."
+        ]
+      }
+    },
+    {
+      "id": "5ae2953a554299495565dad3",
+      "reference": "Rosamund Kwan",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Kwan Chi-lam",
+        "sources": [
+          "Rosamund Kwan"
+        ]
+      }
+    },
+    {
+      "id": "5ab293da554299340b525525",
+      "reference": "Phil X",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Philip Eric Xenidis",
+        "sources": [
+          "Phil X"
+        ]
+      }
+    },
+    {
+      "id": "5a835c3b554299123d8c2103",
+      "reference": "Michelle Johnston",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "John Schultz",
+        "sources": [
+          "Sofia Carson",
+          "Adventures in Babysitting (2016 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a85a40f5542997175ce1fe7",
+      "reference": "Awkwafina",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nora Lum",
+        "sources": [
+          "Awkwafina"
+        ]
+      }
+    },
+    {
+      "id": "5a7110935542994082a3e54c",
+      "reference": "Jeffrey R. MacDonald",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jeffrey Robert MacDonald",
+        "sources": [
+          "Jeffrey R. MacDonald"
+        ]
+      }
+    },
+    {
+      "id": "5ac512ad5542996feb3fe9ec",
+      "reference": "Sigourney Weaver",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Susan Alexandra Weaver",
+        "sources": [
+          "Sigourney Weaver"
+        ]
+      }
+    },
+    {
+      "id": "5a8d1551554299585d9e37a9",
+      "reference": "C. S. Lewis",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Clive Staples Lewis",
+        "sources": [
+          "C. S. Lewis"
+        ]
+      }
+    },
+    {
+      "id": "5abfea035542997d6429593d",
+      "reference": "Crooked I",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Dominick Wickliffe",
+        "sources": [
+          "Crooked I"
+        ]
+      }
+    },
+    {
+      "id": "5ac1774b5542994d76dcce4c",
+      "reference": "Macklemore",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Benjamin Hammond Haggerty",
+        "sources": [
+          "Macklemore"
+        ]
+      }
+    },
+    {
+      "id": "5ae393ce5542994393b9e711",
+      "reference": "Ghostface Killah",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Dennis Coles",
+        "sources": [
+          "Ghostface Killah"
+        ]
+      }
+    },
+    {
+      "id": "5a74d0935542993748c896ed",
+      "reference": "David L. Boren",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "David Lyle Boren",
+        "sources": [
+          "David L. Boren"
+        ]
+      }
+    },
+    {
+      "id": "5a7750a155429972597f14f8",
+      "reference": "Washed Out",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ernest Weatherly Greene Jr.",
+        "sources": [
+          "Washed Out"
+        ]
+      }
+    },
+    {
+      "id": "5a8e0686554299068b959e30",
+      "reference": "Tommy Steele",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Tommy Steele OBE",
+        "sources": [
+          "Tommy Steele"
+        ]
+      }
+    },
+    {
+      "id": "5ab62445554299110f2199e2",
+      "reference": "Tia Carrere",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Althea Rae Janairo",
+        "sources": [
+          "Tia Carrere"
+        ]
+      }
+    },
+    {
+      "id": "5a8721145542996432c57226",
+      "reference": "Bree Olson",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Rachel Marie Oberlin",
+        "sources": [
+          "Bree Olson"
+        ]
+      }
+    },
+    {
+      "id": "5a88cb4655429946c8d6e8b2",
+      "reference": "Cashmere Cat",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Magnus August Høiberg",
+        "sources": [
+          "Cashmere Cat"
+        ]
+      }
+    },
+    {
+      "id": "5a79fd7f5542994f819ef117",
+      "reference": "Jenna Coleman",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jenna-Louise Coleman",
+        "sources": [
+          "Jenna Coleman"
+        ]
+      }
+    },
+    {
+      "id": "5ab86ef355429916710eb04d",
+      "reference": "Twiggy Ramirez",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jeordie Osbourne White",
+        "sources": [
+          "Twiggy Ramirez"
+        ]
+      }
+    },
+    {
+      "id": "5ab3d9a7554299753aec59c8",
+      "reference": "Macklemore",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Benjamin Hammond Haggerty",
+        "sources": [
+          "Macklemore"
+        ]
+      }
+    },
+    {
+      "id": "5a8f45195542992414482a27",
+      "reference": "Rick Springfield",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Richard Lewis Springthorpe",
+        "sources": [
+          "Rick Springfield"
+        ]
+      }
+    },
+    {
+      "id": "5ab57cdc5542997d4ad1f15a",
+      "reference": "Nicolas Cage",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nicolas Kim Coppola",
+        "sources": [
+          "Nicolas Cage"
+        ]
+      }
+    },
+    {
+      "id": "5ae22fe9554299495565da31",
+      "reference": "Louis Walsh",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Michael Louis Vincent Walsh",
+        "sources": [
+          "Louis Walsh"
+        ]
+      }
+    },
+    {
+      "id": "5a772b575542993569682d14",
+      "reference": "Sheila E.",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sheila Cecelia Escovedo",
+        "sources": [
+          "Sheila E."
+        ]
+      }
+    },
+    {
+      "id": "5a714b8f5542994082a3e78e",
+      "reference": "William C. C. Claiborne",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William Charles Cole Claiborne",
+        "sources": [
+          "William C. C. Claiborne"
+        ]
+      }
+    },
+    {
+      "id": "5a77bdcd5542997042120b0c",
+      "reference": "Bill Sienkiewicz",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Boleslav William Felix Robert Sienkiewicz",
+        "sources": [
+          "Bill Sienkiewicz"
+        ]
+      }
+    },
+    {
+      "id": "5adfaddf554299603e41835f",
+      "reference": "Joe C.",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Joseph Calleja",
+        "sources": [
+          "Joe C."
+        ]
+      }
+    },
+    {
+      "id": "5a72f5b95542991f29ee2ce8",
+      "reference": "Coolio",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Artis Leon Ivey Jr.",
+        "sources": [
+          "Coolio"
+        ]
+      }
+    },
+    {
+      "id": "5a8ba08355429971feec473e",
+      "reference": "André the Giant",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "André René Roussimoff",
+        "sources": [
+          "André the Giant"
+        ]
+      }
+    },
+    {
+      "id": "5a7721e555429966f1a36c95",
+      "reference": "Y. A. Tittle",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Yelberton Abraham Tittle Jr.",
+        "sources": [
+          "Y. A. Tittle"
+        ]
+      }
+    },
+    {
+      "id": "5a7e6c8355429934daa2fc20",
+      "reference": "Shaan Shahid",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Armaghan Shahid",
+        "sources": [
+          "Shaan Shahid"
+        ]
+      }
+    },
+    {
+      "id": "5ab44e7555429942dd415f13",
+      "reference": "P. J. Hogan",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Leslye Headland",
+        "sources": [
+          "Isla Fisher",
+          "Bachelorette (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ae0d88955429945ae959480",
+      "reference": "Piers Morgan",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Piers Stefan Pughe-Morgan",
+        "sources": [
+          "Piers Morgan"
+        ]
+      }
+    },
+    {
+      "id": "5ae55ad75542992663a4f1e0",
+      "reference": "Lil Durk",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Durk Banks",
+        "sources": [
+          "Lil Durk"
+        ]
+      }
+    },
+    {
+      "id": "5ae6563a5542992ae0d162de",
+      "reference": "Lily James",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lily Chloe Ninette Thomson",
+        "sources": [
+          "Lily James"
+        ]
+      }
+    },
+    {
+      "id": "5ab3c72455429969a97a81bd",
+      "reference": "J. Paul Getty",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jean Paul Getty",
+        "sources": [
+          "J. Paul Getty"
+        ]
+      }
+    },
+    {
+      "id": "5ab736175542993667793f8f",
+      "reference": "Nas",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nasir Bin Olu Dara Jones",
+        "sources": [
+          "Nas"
+        ]
+      }
+    },
+    {
+      "id": "5ac174215542994d76dcce39",
+      "reference": "Mac Miller",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Malcolm James McCormick",
+        "sources": [
+          "Mac Miller"
+        ]
+      }
+    },
+    {
+      "id": "5ac190105542994ab5c67d7d",
+      "reference": "Lil B",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Brandon Christopher McCartney",
+        "sources": [
+          "Lil B"
+        ]
+      }
+    },
+    {
+      "id": "5ae593115542993aec5ec1c7",
+      "reference": "Lady Miss Kier",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Kierin Magenta Kirby",
+        "sources": [
+          "Lady Miss Kier"
+        ]
+      }
+    },
+    {
+      "id": "5ae7e439554299540e5a567f",
+      "reference": "George W. Bush",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "George Walker Bush",
+        "sources": [
+          "George W. Bush"
+        ]
+      }
+    },
+    {
+      "id": "5ae39cb25542990afbd1e191",
+      "reference": "David L. Boren",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "David Lyle Boren",
+        "sources": [
+          "David L. Boren"
+        ]
+      }
+    },
+    {
+      "id": "5ae73a545542991e8301cc01",
+      "reference": "David L. Boren",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "David Lyle Boren",
+        "sources": [
+          "David L. Boren"
+        ]
+      }
+    },
+    {
+      "id": "5ab5728f5542997d4ad1f12a",
+      "reference": "Ellen Page",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ellen Grace Philpotts-Page",
+        "sources": [
+          "Ellen Page"
+        ]
+      }
+    },
+    {
+      "id": "5a7f80f55542992097ad2f8d",
+      "reference": "Ghostface Killah",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Dennis Coles",
+        "sources": [
+          "Ghostface Killah"
+        ]
+      }
+    },
+    {
+      "id": "5adc8d27554299473435373c",
+      "reference": "Moria Casán",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ana María Casanova",
+        "sources": [
+          "Moria Casán"
+        ]
+      }
+    },
+    {
+      "id": "5a8727985542991e771816f6",
+      "reference": "Boris Karloff",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William Henry Pratt",
+        "sources": [
+          "Boris Karloff"
+        ]
+      }
+    },
+    {
+      "id": "5ab30f5555429976abd1bc46",
+      "reference": "Mike Will Made It",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Michael Len Williams II",
+        "sources": [
+          "Mike Will Made It"
+        ]
+      }
+    },
+    {
+      "id": "5a7c86b55542996dd594b94c",
+      "reference": "Natascha McElhone",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Natasha Abigail Taylor",
+        "sources": [
+          "Natascha McElhone"
+        ]
+      }
+    },
+    {
+      "id": "5a803dbf554299485f598598",
+      "reference": "John Hamburg",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Chris McCoy",
+        "sources": [
+          "Zoey Deutch",
+          "Good Kids"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ae5a4f455429960a22e0315",
+      "reference": "Eric Bana",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Eric Banadinović",
+        "sources": [
+          "Eric Bana"
+        ]
+      }
+    },
+    {
+      "id": "5ac06f5b554299294b218fd8",
+      "reference": "Snoop Dogg",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Calvin Cordozar Broadus Jr.",
+        "sources": [
+          "Snoop Dogg"
+        ]
+      }
+    },
+    {
+      "id": "5a80ee07554299260e20a1c8",
+      "reference": "Jadakiss",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jason Phillips",
+        "sources": [
+          "Jadakiss"
+        ]
+      }
+    },
+    {
+      "id": "5a775a455542994aec3b72a0",
+      "reference": "Toni Collette",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Toni Collett",
+        "sources": [
+          "Toni Collette"
+        ]
+      }
+    },
+    {
+      "id": "5ae7eac55542994a481bbe1b",
+      "reference": "Stephen Pearcy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Stephen Eric Pearcy",
+        "sources": [
+          "Stephen Pearcy"
+        ]
+      }
+    },
+    {
+      "id": "5a75284e5542993748c897d6",
+      "reference": "Seohyun",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Seo Ju-hyun",
+        "sources": [
+          "Seohyun"
+        ]
+      }
+    },
+    {
+      "id": "5a77f6ee5542995d8318133a",
+      "reference": "Ruthie Henshall",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Valentine Ruth Henshall",
+        "sources": [
+          "Ruthie Henshall"
+        ]
+      }
+    },
+    {
+      "id": "5ae6a0b65542996d980e7c69",
+      "reference": "Lil Peep",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Gustav Åhr",
+        "sources": [
+          "Lil Peep"
+        ]
+      }
+    },
+    {
+      "id": "5a8a12375542992d82986e8d",
+      "reference": "The Weeknd",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Abel Makkonen Tesfaye",
+        "sources": [
+          "The Weeknd"
+        ]
+      }
+    },
+    {
+      "id": "5ab98ef6554299743d22eb70",
+      "reference": "Ritchie Valens",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Richard Steven Valenzuela",
+        "sources": [
+          "Ritchie Valens"
+        ]
+      }
+    },
+    {
+      "id": "5a75cd745542992db94736c9",
+      "reference": "Sundar Pichai",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Pichai Sundararajan",
+        "sources": [
+          "Sundar Pichai"
+        ]
+      }
+    },
+    {
+      "id": "5adfc1f5554299603e4183a5",
+      "reference": "Mindy Kaling",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Vera Mindy Chokalingam",
+        "sources": [
+          "Mindy Kaling"
+        ]
+      }
+    },
+    {
+      "id": "5adfbe44554299025d62a342",
+      "reference": "May Robson",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mary Jeanette Robison",
+        "sources": [
+          "May Robson"
+        ]
+      }
+    },
+    {
+      "id": "5a7a31b55542996c55b2dd38",
+      "reference": "A Guy Called Gerald",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Gerald Simpson",
+        "sources": [
+          "A Guy Called Gerald"
+        ]
+      }
+    },
+    {
+      "id": "5ab8610455429934fafe6d93",
+      "reference": "William the Conqueror",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William I",
+        "sources": [
+          "William the Conqueror"
+        ]
+      }
+    },
+    {
+      "id": "5ae12fd6554299422ee99622",
+      "reference": "Frank Vincent",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Frank Vincent Gattuso Jr.",
+        "sources": [
+          "Frank Vincent"
+        ]
+      }
+    },
+    {
+      "id": "5a8f84c05542992414482af1",
+      "reference": "Jenna Coleman",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jenna-Louise Coleman",
+        "sources": [
+          "Jenna Coleman"
+        ]
+      }
+    },
+    {
+      "id": "5a7e86485542997cc2c47560",
+      "reference": "Ronnie Spector",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Veronica Yvette Bennett",
+        "sources": [
+          "Ronnie Spector"
+        ]
+      }
+    },
+    {
+      "id": "5a734e5a5542992359bc32f2",
+      "reference": "Yaki Kadafi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Yafeu Akiyele Fula",
+        "sources": [
+          "Yaki Kadafi"
+        ]
+      }
+    },
+    {
+      "id": "5adbdddd5542996e68525267",
+      "reference": "Sam Kelly",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Roger Michael Kelly",
+        "sources": [
+          "Sam Kelly"
+        ]
+      }
+    },
+    {
+      "id": "5ac3e5fb554299076e296cc7",
+      "reference": "Heathcote Williams",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "John Henley Heathcote-Williams",
+        "sources": [
+          "Heathcote Williams"
+        ]
+      }
+    },
+    {
+      "id": "5ab5889d5542992aa134a34f",
+      "reference": "Yvonne Strahovski",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Yvonne Jaqueline Strzechowski",
+        "sources": [
+          "Yvonne Strahovski"
+        ]
+      }
+    },
+    {
+      "id": "5ab3ed725542992ade7c6ee6",
+      "reference": "Demi Moore",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Demi Gene Guynes",
+        "sources": [
+          "Demi Moore"
+        ]
+      }
+    },
+    {
+      "id": "5ab961b5554299743d22eb2b",
+      "reference": "Judd Apatow, Lesley Arfin, and Paul Rust",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Judd Apatow",
+        "sources": [
+          "Briga Heelan",
+          "Love (TV series)"
+        ]
+      },
+      "work_outside_support": false,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ac3eb3b55429919431738b0",
+      "reference": "Big L",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lamont Coleman",
+        "sources": [
+          "Big L"
+        ]
+      }
+    },
+    {
+      "id": "5a8058c75542996402f6a4ee",
+      "reference": "Shakin' Stevens",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Michael Barratt",
+        "sources": [
+          "Shakin' Stevens"
+        ]
+      }
+    },
+    {
+      "id": "5ae07a6355429945ae959359",
+      "reference": "French Montana",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Karim Kharbouch",
+        "sources": [
+          "French Montana"
+        ]
+      }
+    },
+    {
+      "id": "5ae6651d5542996d980e7b4c",
+      "reference": "Kathleen Turner",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mary Kathleen Turner",
+        "sources": [
+          "Kathleen Turner"
+        ]
+      }
+    },
+    {
+      "id": "5ae5292755429908b632652d",
+      "reference": "Gene Wilder",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jerome Silberman",
+        "sources": [
+          "Gene Wilder"
+        ]
+      }
+    },
+    {
+      "id": "5a77d9ab5542997042120b56",
+      "reference": "Anthony Michael Hall",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Michael Anthony Hall",
+        "sources": [
+          "Anthony Michael Hall"
+        ]
+      }
+    },
+    {
+      "id": "5ab5391655429942dd41602c",
+      "reference": "Honoré Jackson",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William Henry Jackson",
+        "sources": [
+          "Honoré Jackson"
+        ]
+      }
+    },
+    {
+      "id": "5ae834b75542997ec2727769",
+      "reference": "Jeffrey R. MacDonald",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jeffrey Robert MacDonald",
+        "sources": [
+          "Jeffrey R. MacDonald"
+        ]
+      }
+    },
+    {
+      "id": "5a83a5a25542992ef85e233d",
+      "reference": "LL Cool J",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "James Todd Smith",
+        "sources": [
+          "LL Cool J"
+        ]
+      }
+    },
+    {
+      "id": "5ac021445542996f0d89cb2c",
+      "reference": "Rivaldo",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Rivaldo Vítor Borba Ferreira",
+        "sources": [
+          "Rivaldo"
+        ]
+      }
+    },
+    {
+      "id": "5adfed0a55429925eb1afb38",
+      "reference": "John F. Kennedy Jr.",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "John Fitzgerald Kennedy Jr.",
+        "sources": [
+          "John F. Kennedy Jr."
+        ]
+      }
+    },
+    {
+      "id": "5a847a30554299123d8c2263",
+      "reference": "G. Gordon Liddy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "George Gordon Battle Liddy",
+        "sources": [
+          "G. Gordon Liddy"
+        ]
+      }
+    },
+    {
+      "id": "5ae4c57055429960a22e01d6",
+      "reference": "Bill Melendez",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "José Cuauhtémoc Meléndez",
+        "sources": [
+          "Bill Melendez"
+        ]
+      }
+    },
+    {
+      "id": "5a84e1fb5542991dd0999e17",
+      "reference": "Elvis Costello",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Declan Patrick MacManus",
+        "sources": [
+          "Elvis Costello"
+        ]
+      }
+    },
+    {
+      "id": "5a769ebf5542993569682c5f",
+      "reference": "Butch Vig",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Bryan David Vig",
+        "sources": [
+          "Butch Vig"
+        ]
+      }
+    },
+    {
+      "id": "5ae209745542994d89d5b31e",
+      "reference": "Brook Lee",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Brook Antoinette Mahealani Lee",
+        "sources": [
+          "Brook Lee"
+        ]
+      }
+    },
+    {
+      "id": "5ae833ab5542997ec2727762",
+      "reference": "Jaycee Chan",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Joming Jaycee Chan",
+        "sources": [
+          "Jaycee Chan"
+        ]
+      }
+    },
+    {
+      "id": "5adeaf2055429939a52fe953",
+      "reference": "Guillermo del Toro",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Vicente Aranda",
+        "sources": [
+          "Maribel Verdú",
+          "Lovers (1991 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5adcd2f95542990d50227d3e",
+      "reference": "Mel B",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Melanie Janine Brown",
+        "sources": [
+          "Mel B"
+        ]
+      }
+    },
+    {
+      "id": "5a72237d55429971e9dc92cb",
+      "reference": "T. Boone Pickens",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Thomas Boone Pickens Jr.",
+        "sources": [
+          "T. Boone Pickens"
+        ]
+      }
+    },
+    {
+      "id": "5ac0a83c5542992a796ded53",
+      "reference": "Deborah Allen",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Deborah Lynn Thurmond",
+        "sources": [
+          "Deborah Allen"
+        ]
+      }
+    },
+    {
+      "id": "5ae6882c5542996d980e7bee",
+      "reference": "Ice-T",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Tracy Lauren Marrow",
+        "sources": [
+          "Ice-T"
+        ]
+      }
+    },
+    {
+      "id": "5a7719f65542994aec3b71ec",
+      "reference": "U-God",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lamont Jody Hawkins",
+        "sources": [
+          "U-God"
+        ]
+      }
+    },
+    {
+      "id": "5a7d354e554299452d57bb5a",
+      "reference": "Anthony G. Brown",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Anthony Gregory Brown",
+        "sources": [
+          "Anthony G. Brown"
+        ]
+      }
+    },
+    {
+      "id": "5adf495f5542993a75d2648d",
+      "reference": "OG Maco",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Maco Mattox",
+        "sources": [
+          "OG Maco"
+        ]
+      }
+    },
+    {
+      "id": "5abd09085542996e802b4697",
+      "reference": "Jason Aldean",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jason Aldine Williams",
+        "sources": [
+          "Jason Aldean"
+        ]
+      }
+    },
+    {
+      "id": "5a7717d75542993569682cb3",
+      "reference": "Halston Sage",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Halston Jean Schrage",
+        "sources": [
+          "Halston Sage"
+        ]
+      }
+    },
+    {
+      "id": "5ac5049c5542994611c8b318",
+      "reference": "Anthony G. Brown",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Anthony Gregory Brown",
+        "sources": [
+          "Anthony G. Brown"
+        ]
+      }
+    },
+    {
+      "id": "5ac4113e5542997ea680c9d6",
+      "reference": "Danny Leiner",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Alfonso Cuarón",
+        "sources": [
+          "Errol Sitahal",
+          "A Little Princess (1995 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a7d23f35542995ed0d16602",
+      "reference": "James Blunt",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "James Hillier Blount",
+        "sources": [
+          "James Blunt"
+        ]
+      }
+    },
+    {
+      "id": "5a90aeaf5542990a98493697",
+      "reference": "Ab-Soul",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Herbert Anthony Stevens IV",
+        "sources": [
+          "Ab-Soul"
+        ]
+      }
+    },
+    {
+      "id": "5a8f3efc5542992414482a03",
+      "reference": "Jermaine Dupri",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jermaine Dupri Mauldin",
+        "sources": [
+          "Jermaine Dupri"
+        ]
+      }
+    },
+    {
+      "id": "5abc54ac55429959677d6a85",
+      "reference": "Little Richard",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Richard Wayne Penniman",
+        "sources": [
+          "Little Richard"
+        ]
+      }
+    },
+    {
+      "id": "5ab4bc115542990594ba9ca9",
+      "reference": "Billie Holiday",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Eleanora Fagan",
+        "sources": [
+          "Billie Holiday"
+        ]
+      }
+    },
+    {
+      "id": "5ae140905542997b2ef7d17d",
+      "reference": "Fonzworth Bentley",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Derek Watkins",
+        "sources": [
+          "Fonzworth Bentley"
+        ]
+      }
+    },
+    {
+      "id": "5a8849d25542996e4f308933",
+      "reference": "Paul Wall",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Paul Michael Slayton",
+        "sources": [
+          "Paul Wall"
+        ]
+      }
+    },
+    {
+      "id": "5a77a95d5542992a6e59df64",
+      "reference": "Liev Schreiber",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Isaac Liev Schreiber",
+        "sources": [
+          "Liev Schreiber"
+        ]
+      }
+    },
+    {
+      "id": "5add50f85542992200553a9d",
+      "reference": "Song Ji-hyo",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Cheon Soo-yeon",
+        "sources": [
+          "Song Ji-hyo"
+        ]
+      }
+    },
+    {
+      "id": "5a7196ee5542994082a3e889",
+      "reference": "Bela Lugosi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Béla Ferenc Dezső Blaskó",
+        "sources": [
+          "Bela Lugosi"
+        ]
+      }
+    },
+    {
+      "id": "5ae12eb55542997b2ef7d11d",
+      "reference": "Peter F. Paul",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Peter Franklin Paul",
+        "sources": [
+          "Peter F. Paul"
+        ]
+      }
+    },
+    {
+      "id": "5adead4e5542992fa25da7ff",
+      "reference": "Ruby Rose",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ruby Rose Langenheim",
+        "sources": [
+          "Ruby Rose"
+        ]
+      }
+    },
+    {
+      "id": "5a8e11a3554299653c1aa161",
+      "reference": "Roger B. Taney",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Roger Brooke Taney",
+        "sources": [
+          "Roger B. Taney"
+        ]
+      }
+    },
+    {
+      "id": "5a77c04e5542997042120b18",
+      "reference": "Falz",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Folarin Falana",
+        "sources": [
+          "Falz"
+        ]
+      }
+    },
+    {
+      "id": "5ac0d817554299294b219037",
+      "reference": "Nicholas Hytner",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Olivier Megaton",
+        "sources": [
+          "Zoe Saldana",
+          "Colombiana"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ab39eef554299753aec5978",
+      "reference": "Rajinikanth",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Shivaji Rao Gaekwad",
+        "sources": [
+          "Rajinikanth"
+        ]
+      }
+    },
+    {
+      "id": "5a872c225542991e77181708",
+      "reference": "Marie Lloyd",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Matilda Alice Victoria Wood",
+        "sources": [
+          "Marie Lloyd"
+        ]
+      }
+    },
+    {
+      "id": "5ae514b555429908b6326515",
+      "reference": "Onew",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Lee Jin-ki",
+        "sources": [
+          "Onew"
+        ]
+      }
+    },
+    {
+      "id": "5ae0060155429906c02daaa9",
+      "reference": "J. Paul Getty",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jean Paul Getty",
+        "sources": [
+          "J. Paul Getty"
+        ]
+      }
+    },
+    {
+      "id": "5a8cb1a8554299585d9e3724",
+      "reference": "J. P. Moreland",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "James Porter Moreland",
+        "sources": [
+          "J. P. Moreland"
+        ]
+      }
+    },
+    {
+      "id": "5ae718ef554299572ea546d8",
+      "reference": "Jamie Foxx",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Eric Marlon Bishop",
+        "sources": [
+          "Jamie Foxx"
+        ]
+      }
+    },
+    {
+      "id": "5addb6785542995b365fab6a",
+      "reference": "Peter Throckmorton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Edgerton Alvord Throckmorton",
+        "sources": [
+          "Peter Throckmorton"
+        ]
+      }
+    },
+    {
+      "id": "5ae7414d554299572ea5479a",
+      "reference": "Morrissey",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Steven Patrick Morrissey",
+        "sources": [
+          "Morrissey"
+        ]
+      }
+    },
+    {
+      "id": "5ae717135542995703ce8bcd",
+      "reference": "Robert Miles",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Roberto Concina",
+        "sources": [
+          "Robert Miles"
+        ]
+      }
+    },
+    {
+      "id": "5a80e791554299260e20a1b5",
+      "reference": "Buckethead",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Brian Patrick Carroll",
+        "sources": [
+          "Buckethead"
+        ]
+      }
+    },
+    {
+      "id": "5a810563554299260e20a203",
+      "reference": "Philippe Pétain",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Henri Philippe Benoni Omer Joseph Pétain",
+        "sources": [
+          "Philippe Pétain"
+        ]
+      }
+    },
+    {
+      "id": "5ab95df655429970cfb8ea8f",
+      "reference": "Robert F. Chew",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Robert Frederick Chew",
+        "sources": [
+          "Robert F. Chew"
+        ]
+      }
+    },
+    {
+      "id": "5ae1310355429920d52342fc",
+      "reference": "Timati",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Timur Ildarovich Yunusov",
+        "sources": [
+          "Timati"
+        ]
+      }
+    },
+    {
+      "id": "5a730e2f5542991f29ee2cff",
+      "reference": "Bobby Troup",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Robert Wesley Troup Jr.",
+        "sources": [
+          "Bobby Troup"
+        ]
+      }
+    },
+    {
+      "id": "5a7df75f5542997cc2c474d6",
+      "reference": "Kavinsky",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Vincent Pierre Claude Belorgey",
+        "sources": [
+          "Kavinsky"
+        ]
+      }
+    },
+    {
+      "id": "5a845dac554299123d8c2224",
+      "reference": "Sean M. Carroll",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sean Michael Carroll",
+        "sources": [
+          "Sean M. Carroll"
+        ]
+      }
+    },
+    {
+      "id": "5ab99f0a554299131ca423a6",
+      "reference": "Joan Rivers",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Joan Alexandra Molinsky",
+        "sources": [
+          "Joan Rivers"
+        ]
+      }
+    },
+    {
+      "id": "5a8fc2a055429918e830d2ce",
+      "reference": "Tia Carrere",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Althea Rae Janairo",
+        "sources": [
+          "Tia Carrere"
+        ]
+      }
+    },
+    {
+      "id": "5a72bd785542994cef4bc3ec",
+      "reference": "Demi Moore",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Demi Gene Guynes",
+        "sources": [
+          "Demi Moore"
+        ]
+      }
+    },
+    {
+      "id": "5adce24a5542994ed6169c15",
+      "reference": "George A. Romero",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "George Andrew Romero",
+        "sources": [
+          "George A. Romero"
+        ]
+      }
+    },
+    {
+      "id": "5a777f4055429949eeb29e8a",
+      "reference": "Lorde",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ella Marija Lani Yelich-O'Connor",
+        "sources": [
+          "Lorde"
+        ]
+      }
+    },
+    {
+      "id": "5a8a380e55429930ff3c0d0f",
+      "reference": "Kat Dennings",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Katherine Litwack",
+        "sources": [
+          "Kat Dennings"
+        ]
+      }
+    },
+    {
+      "id": "5a8c9c8e554299653c1aa0cf",
+      "reference": "Badly Drawn Boy",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Damon Michael Gough",
+        "sources": [
+          "Badly Drawn Boy"
+        ]
+      }
+    },
+    {
+      "id": "5a7380ba554299623ed4abbc",
+      "reference": "Robert H. Grubbs",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Robert Howard Grubbs",
+        "sources": [
+          "Robert H. Grubbs"
+        ]
+      }
+    },
+    {
+      "id": "5a7343235542991f9a20c6c7",
+      "reference": "Nelson A. Miles",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nelson Appleton Miles",
+        "sources": [
+          "Nelson A. Miles"
+        ]
+      }
+    },
+    {
+      "id": "5ae69bfe5542996d980e7c59",
+      "reference": "Stephen King",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "John Sayles",
+        "sources": [
+          "Lewis Teague",
+          "Alligator (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": false
+    },
+    {
+      "id": "5abe3e8255429976d4830aa4",
+      "reference": "Robert H. Goddard",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Robert Hutchings Goddard",
+        "sources": [
+          "Robert H. Goddard"
+        ]
+      }
+    },
+    {
+      "id": "5a80aefa5542996402f6a5ea",
+      "reference": "Canibus",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Germaine Williams",
+        "sources": [
+          "Canibus"
+        ]
+      }
+    },
+    {
+      "id": "5a7d2ced554299452d57bb46",
+      "reference": "Johnny Ramone",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "John William Cummings",
+        "sources": [
+          "Johnny Ramone"
+        ]
+      }
+    },
+    {
+      "id": "5ae471b65542995dadf24338",
+      "reference": "Larry Blyden",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ivan Lawrence Blieden",
+        "sources": [
+          "Larry Blyden"
+        ]
+      }
+    },
+    {
+      "id": "5abd00095542992ac4f38192",
+      "reference": "Milton H. Erickson",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Milton Hyland Erickson",
+        "sources": [
+          "Milton H. Erickson"
+        ]
+      }
+    },
+    {
+      "id": "5adea48d5542992fa25da7eb",
+      "reference": "Ty Dolla Sign",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Tyrone William Griffin Jr.",
+        "sources": [
+          "Ty Dolla Sign"
+        ]
+      }
+    },
+    {
+      "id": "5a8c5e52554299585d9e3677",
+      "reference": "Anna of the North",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Anna Lotterud",
+        "sources": [
+          "Anna of the North"
+        ]
+      }
+    },
+    {
+      "id": "5ae3e8b95542995dadf24244",
+      "reference": "R. Lee Ermey",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ronald Lee Ermey",
+        "sources": [
+          "R. Lee Ermey"
+        ]
+      }
+    },
+    {
+      "id": "5ae2ed7c5542991a06ce9908",
+      "reference": "Nayanthara",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Diana Mariam Kuriyan",
+        "sources": [
+          "Nayanthara"
+        ]
+      }
+    },
+    {
+      "id": "5a74c9a25542996c70cfadea",
+      "reference": "Rose Marie",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Rose Marie Mazetta",
+        "sources": [
+          "Rose Marie"
+        ]
+      }
+    },
+    {
+      "id": "5abb716f554299642a094a93",
+      "reference": "J. Robert Oppenheimer",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Julius Robert Oppenheimer",
+        "sources": [
+          "J. Robert Oppenheimer"
+        ]
+      }
+    },
+    {
+      "id": "5ac414b55542997ea680c9f2",
+      "reference": "Skream",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Oliver Dene Jones",
+        "sources": [
+          "Skream"
+        ]
+      }
+    },
+    {
+      "id": "5abd0d065542996e802b46c4",
+      "reference": "Alain Page and David Kajganich",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "David Kajganich",
+        "sources": [
+          "Luca Guadagnino",
+          "Suspiria (upcoming film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5abe447f55429976d4830acb",
+      "reference": "Pete Rock",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Peter O. Philips",
+        "sources": [
+          "Pete Rock"
+        ]
+      }
+    },
+    {
+      "id": "5a8190b6554299260e20a292",
+      "reference": "Martin Sheen",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ramón Antonio Gerardo Estévez",
+        "sources": [
+          "Martin Sheen"
+        ]
+      }
+    },
+    {
+      "id": "5a7da1dd5542990b8f5039da",
+      "reference": "Charlie Sheen",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Carlos Irwin Estévez",
+        "sources": [
+          "Charlie Sheen"
+        ]
+      }
+    },
+    {
+      "id": "5ae1b48d554299492dc91b76",
+      "reference": "Harvey Bernhard",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Brad Wood",
+        "sources": [
+          "Eight Arms to Hold You",
+          "Ghost Notes"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a906a1a5542990a9849362b",
+      "reference": "Natascha McElhone",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Natasha Abigail Taylor",
+        "sources": [
+          "Natascha McElhone"
+        ]
+      }
+    },
+    {
+      "id": "5ab999b2554299131ca42393",
+      "reference": "J. B. S. Haldane",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "John Burdon Sanderson Haldane",
+        "sources": [
+          "J. B. S. Haldane"
+        ]
+      }
+    },
+    {
+      "id": "5a78a52a554299148911f8f9",
+      "reference": "Anna of the North",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Anna Lotterud",
+        "sources": [
+          "Anna of the North"
+        ]
+      }
+    },
+    {
+      "id": "5a762be05542992d0ec06046",
+      "reference": "Vijay Sethupathi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Vijaya Gurunatha Sethupathi",
+        "sources": [
+          "Vijay Sethupathi"
+        ]
+      }
+    },
+    {
+      "id": "5ac0073a5542996f0d89cb0a",
+      "reference": "Kat Dennings",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Katherine Litwack",
+        "sources": [
+          "Kat Dennings"
+        ]
+      }
+    },
+    {
+      "id": "5abfc79f5542993fe9a41e4c",
+      "reference": "Whoopi Goldberg",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Caryn Elaine Johnson",
+        "sources": [
+          "Whoopi Goldberg"
+        ]
+      }
+    },
+    {
+      "id": "5a74b0c255429974ef308c33",
+      "reference": "Jimmy Thunder",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "James Peau",
+        "sources": [
+          "Jimmy Thunder"
+        ]
+      }
+    },
+    {
+      "id": "5a735f4455429901807db013",
+      "reference": "Peter F. Paul",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Peter Franklin Paul",
+        "sources": [
+          "Peter F. Paul"
+        ]
+      }
+    },
+    {
+      "id": "5ab9ad58554299131ca423c7",
+      "reference": "Cardi B",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Belcalis Almanzar",
+        "sources": [
+          "Cardi B"
+        ]
+      }
+    },
+    {
+      "id": "5a7937f155429970f5fffe79",
+      "reference": "Dalida",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Yolanda Cristina Gigliotti",
+        "sources": [
+          "Dalida"
+        ]
+      }
+    },
+    {
+      "id": "5a736dd25542991f29ee2e0d",
+      "reference": "Graham Norton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Graham William Walker",
+        "sources": [
+          "Graham Norton"
+        ]
+      }
+    },
+    {
+      "id": "5ae363715542991a06ce99b1",
+      "reference": "King Diamond",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Kim Bendix Petersen",
+        "sources": [
+          "King Diamond"
+        ]
+      }
+    },
+    {
+      "id": "5aba6bd455429955dce3ee18",
+      "reference": "Thomas E. Dewey",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Thomas Edmund Dewey",
+        "sources": [
+          "Thomas E. Dewey"
+        ]
+      }
+    },
+    {
+      "id": "5ab28386554299706120964c",
+      "reference": "Sofia Rotaru",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sofiya Mykhaylivna Yevdokymenko-Rotaru",
+        "sources": [
+          "Sofia Rotaru"
+        ]
+      }
+    },
+    {
+      "id": "5a8e5b095542990e94052ae6",
+      "reference": "Sundar Pichai",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Pichai Sundararajan",
+        "sources": [
+          "Sundar Pichai"
+        ]
+      }
+    },
+    {
+      "id": "5a734f615542994cef4bc52f",
+      "reference": "Bo Diddley",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ellas McDaniel",
+        "sources": [
+          "Bo Diddley"
+        ]
+      }
+    },
+    {
+      "id": "5a8f239755429918e830d19b",
+      "reference": "Eve Hewson",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Memphis Eve Sunny Day Hewson",
+        "sources": [
+          "Eve Hewson"
+        ]
+      }
+    },
+    {
+      "id": "5ae78ea6554299540e5a5603",
+      "reference": "Falz",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Folarin Falana",
+        "sources": [
+          "Falz"
+        ]
+      }
+    },
+    {
+      "id": "5a8eb6ed55429917b4a5bdb9",
+      "reference": "Max B",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Charly Wingate",
+        "sources": [
+          "Max B"
+        ]
+      }
+    },
+    {
+      "id": "5ae1b07f5542997283cd2239",
+      "reference": "Paul Brandt",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Paul Rennée Belobersycky",
+        "sources": [
+          "Paul Brandt"
+        ]
+      }
+    },
+    {
+      "id": "5abe4dbb55429933744ab833",
+      "reference": "BeBe Zahara Benet",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nea Marshall Kudi Ngwa",
+        "sources": [
+          "BeBe Zahara Benet"
+        ]
+      }
+    },
+    {
+      "id": "5ab32913554299233954ff39",
+      "reference": "Yaki Kadafi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Yafeu Akiyele Fula",
+        "sources": [
+          "Yaki Kadafi"
+        ]
+      }
+    },
+    {
+      "id": "5abdbdcc5542993f32c2a041",
+      "reference": "Joey Bishop",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Joseph Abraham Gottlieb",
+        "sources": [
+          "Joey Bishop"
+        ]
+      }
+    },
+    {
+      "id": "5ac4b470554299076e296dcf",
+      "reference": "Husband E. Kimmel",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Husband Edward Kimmel",
+        "sources": [
+          "Husband E. Kimmel"
+        ]
+      }
+    },
+    {
+      "id": "5a72282355429971e9dc9308",
+      "reference": "Collin Raye",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Floyd Elliot Wray",
+        "sources": [
+          "Collin Raye"
+        ]
+      }
+    },
+    {
+      "id": "5abe2b885542991f661060f3",
+      "reference": "George Michael",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Georgios Kyriacos Panayiotou",
+        "sources": [
+          "George Michael"
+        ]
+      }
+    },
+    {
+      "id": "5ab412895542992339550033",
+      "reference": "Sen Dog",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Senen Reyes",
+        "sources": [
+          "Sen Dog"
+        ]
+      }
+    },
+    {
+      "id": "5ac53d1a5542993e66e82249",
+      "reference": "Sheila E.",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sheila Cecelia Escovedo",
+        "sources": [
+          "Sheila E."
+        ]
+      }
+    },
+    {
+      "id": "5a83afcb5542990548d0b21e",
+      "reference": "DJ Maphorisa",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Themba Sekowe",
+        "sources": [
+          "DJ Maphorisa"
+        ]
+      }
+    },
+    {
+      "id": "5ae1b23f5542997283cd2242",
+      "reference": "Danny Thomas",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Amos Muzyad Yakhoob Kairouz",
+        "sources": [
+          "Danny Thomas"
+        ]
+      }
+    },
+    {
+      "id": "5ae74d0c5542997b22f6a69b",
+      "reference": "C. M. Newton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Charles Martin Newton",
+        "sources": [
+          "C. M. Newton"
+        ]
+      }
+    },
+    {
+      "id": "5a7a28685542996a35c1710f",
+      "reference": "Charles S. Dutton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Charles Stanley Dutton",
+        "sources": [
+          "Charles S. Dutton"
+        ]
+      }
+    },
+    {
+      "id": "5a87a3645542994846c1cdba",
+      "reference": "Static Major",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Stephen Ellis Garrett",
+        "sources": [
+          "Static Major"
+        ]
+      }
+    },
+    {
+      "id": "5a90c49955429916514e7568",
+      "reference": "Bugzy Malone",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Aaron Davis",
+        "sources": [
+          "Bugzy Malone"
+        ]
+      }
+    },
+    {
+      "id": "5ab1f5bf554299449642c829",
+      "reference": "DJ Mustard",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Dijon Isaiah McFarlane",
+        "sources": [
+          "DJ Mustard"
+        ]
+      }
+    },
+    {
+      "id": "5a7706415542994aec3b71c3",
+      "reference": "Philip K. Dick",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Philip Kindred Dick",
+        "sources": [
+          "Philip K. Dick"
+        ]
+      }
+    },
+    {
+      "id": "5ae6a7995542995703ce8b81",
+      "reference": "Charles Carroll of Carrollton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Charles Carroll",
+        "sources": [
+          "Charles Carroll of Carrollton"
+        ]
+      }
+    },
+    {
+      "id": "5ae0a09d5542993d6555ebca",
+      "reference": "George W. Bush",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "George Walker Bush",
+        "sources": [
+          "George W. Bush"
+        ]
+      }
+    },
+    {
+      "id": "5a77d1975542997042120b47",
+      "reference": "A. A. Milne",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Alan Alexander Milne",
+        "sources": [
+          "A. A. Milne"
+        ]
+      }
+    },
+    {
+      "id": "5adc103555429947ff1738f1",
+      "reference": "Mayo Methot",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mayo June Methot",
+        "sources": [
+          "Mayo Methot"
+        ]
+      }
+    },
+    {
+      "id": "5a83301355429954d2e2ec50",
+      "reference": "Katy Perry",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Katheryn Elizabeth Hudson",
+        "sources": [
+          "Katy Perry"
+        ]
+      }
+    },
+    {
+      "id": "5ac1a85d55429963665198d1",
+      "reference": "John Boyega",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "John Adedayo B. Adegboyega",
+        "sources": [
+          "John Boyega"
+        ]
+      }
+    },
+    {
+      "id": "5a7128905542994082a3e5f0",
+      "reference": "Yesung",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Kim Jong-hoon",
+        "sources": [
+          "Yesung"
+        ]
+      }
+    },
+    {
+      "id": "5a8effd95542997ba9cb3180",
+      "reference": "Lorde",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ella Marija Lani Yelich-O'Connor",
+        "sources": [
+          "Lorde"
+        ]
+      }
+    },
+    {
+      "id": "5a7a38925542996a35c1713c",
+      "reference": "Toni Collette",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Toni Collett",
+        "sources": [
+          "Toni Collette"
+        ]
+      }
+    },
+    {
+      "id": "5a85d8a85542997b5ce4002d",
+      "reference": "Action Bronson",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Arian Asllani",
+        "sources": [
+          "Action Bronson"
+        ]
+      }
+    },
+    {
+      "id": "5ab25f665542993be8fa98ee",
+      "reference": "Michael Showalter",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Nancy Meyers",
+        "sources": [
+          "Zoe Kazan",
+          "It's Complicated (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5abafe2b55429966062416c5",
+      "reference": "Nate Dogg",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Nathaniel Dwayne Hale",
+        "sources": [
+          "Nate Dogg"
+        ]
+      }
+    },
+    {
+      "id": "5a82870d5542995ce29dcd07",
+      "reference": "C. S. Lewis",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Clive Staples Lewis",
+        "sources": [
+          "C. S. Lewis"
+        ]
+      }
+    },
+    {
+      "id": "5a807e87554299485f598623",
+      "reference": "Jaz-O",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jonathan Burks",
+        "sources": [
+          "Jaz-O"
+        ]
+      }
+    },
+    {
+      "id": "5a7b1dff554299042af8f6e3",
+      "reference": "SpaceGhostPurrp",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Markese Rolle",
+        "sources": [
+          "SpaceGhostPurrp"
+        ]
+      }
+    },
+    {
+      "id": "5adde2905542997dc7907089",
+      "reference": "George Michael",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Georgios Kyriacos Panayiotou",
+        "sources": [
+          "George Michael"
+        ]
+      }
+    },
+    {
+      "id": "5a7324255542991f29ee2d07",
+      "reference": "Manya Surve",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Manohar Arjun Surve",
+        "sources": [
+          "Manya Surve"
+        ]
+      }
+    },
+    {
+      "id": "5a74d3135542993748c896f8",
+      "reference": "Bankroll Fresh",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Trentavious Zamon White Sr.",
+        "sources": [
+          "Bankroll Fresh"
+        ]
+      }
+    },
+    {
+      "id": "5ac3c2a15542993915413949",
+      "reference": "Fela Kuti",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Fela Anikulapo Kuti",
+        "sources": [
+          "Fela Kuti"
+        ]
+      }
+    },
+    {
+      "id": "5ab83cfc5542990e739ec884",
+      "reference": "Danny Leiner",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Alfonso Cuarón",
+        "sources": [
+          "Errol Sitahal",
+          "A Little Princess (1995 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": false
+    },
+    {
+      "id": "5ab5b8b0554299494045f042",
+      "reference": "Alicia Keys",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Alicia Augello Cook",
+        "sources": [
+          "Alicia Keys"
+        ]
+      }
+    },
+    {
+      "id": "5a8b7eeb5542995d1e6f13c2",
+      "reference": "Whoopi Goldberg",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Caryn Elaine Johnson",
+        "sources": [
+          "Whoopi Goldberg"
+        ]
+      }
+    },
+    {
+      "id": "5a77977655429967ab105207",
+      "reference": "J. Cole",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jermaine Lamarr Cole",
+        "sources": [
+          "J. Cole"
+        ]
+      }
+    },
+    {
+      "id": "5ac248775542994d76dccf08",
+      "reference": "Paul Wesley",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Pawel Tomasz Wasilewski",
+        "sources": [
+          "Paul Wesley"
+        ]
+      }
+    },
+    {
+      "id": "5a85fdf355429960ec39b5f5",
+      "reference": "Ice-T",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Tracy Lauren Marrow",
+        "sources": [
+          "Ice-T"
+        ]
+      }
+    },
+    {
+      "id": "5a81280b55429938b61422d5",
+      "reference": "John T. Scopes",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "John Thomas Scopes",
+        "sources": [
+          "John T. Scopes"
+        ]
+      }
+    },
+    {
+      "id": "5ade15865542990dbb2f7f4b",
+      "reference": "Big Sean",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sean Michael Leonard Anderson",
+        "sources": [
+          "Big Sean"
+        ]
+      }
+    },
+    {
+      "id": "5ab8f94a5542991b5579f0af",
+      "reference": "T. N. Krishnan",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Trippunithura Narayanan Krishnan",
+        "sources": [
+          "T. N. Krishnan"
+        ]
+      }
+    },
+    {
+      "id": "5a8eecf95542995a26add563",
+      "reference": "Vin Diesel",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mark Sinclair",
+        "sources": [
+          "Vin Diesel"
+        ]
+      }
+    },
+    {
+      "id": "5a777e9055429949eeb29e81",
+      "reference": "Chiranjeevi",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Konidela Siva Sankara Vara Prasad",
+        "sources": [
+          "Chiranjeevi"
+        ]
+      }
+    },
+    {
+      "id": "5abb3efd5542992ccd8e7f38",
+      "reference": "Jamie Foxx",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Eric Marlon Bishop",
+        "sources": [
+          "Jamie Foxx"
+        ]
+      }
+    },
+    {
+      "id": "5adce2285542992c1e3a245b",
+      "reference": "Daddy Yankee",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Ramón Luis Ayala Rodríguez",
+        "sources": [
+          "Daddy Yankee"
+        ]
+      }
+    },
+    {
+      "id": "5ae378f95542992e3233c414",
+      "reference": "Stiles White",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Levan Gabriadze",
+        "sources": [
+          "Shelley Hennig",
+          "Unfriended"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a7c666f554299683c1c62f8",
+      "reference": "Jamie Foxx",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Eric Marlon Bishop",
+        "sources": [
+          "Jamie Foxx"
+        ]
+      }
+    },
+    {
+      "id": "5ae1ab5d554299492dc91b5c",
+      "reference": "Robert M. Pirsig",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Robert Maynard Pirsig",
+        "sources": [
+          "Robert M. Pirsig"
+        ]
+      }
+    },
+    {
+      "id": "5abfdfcd5542997d642958ff",
+      "reference": "Dumbfoundead",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jonathan Park",
+        "sources": [
+          "Dumbfoundead"
+        ]
+      }
+    },
+    {
+      "id": "5ab7cf6d55429928e1fe391a",
+      "reference": "Barry Orton",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Randal Barry Orton",
+        "sources": [
+          "Barry Orton"
+        ]
+      }
+    },
+    {
+      "id": "5ac23b5655429951e9e684b3",
+      "reference": "Robert Wise",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Spike Lee",
+        "sources": [
+          "Ruby Dee",
+          "Do the Right Thing"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ae372f25542990afbd1e155",
+      "reference": "M. K. Thyagaraja Bhagavathar",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mayavaram Krishnamurthy Thyagaraja Bhagavathar",
+        "sources": [
+          "M. K. Thyagaraja Bhagavathar"
+        ]
+      }
+    },
+    {
+      "id": "5ae26b615542996483e649a1",
+      "reference": "Paul Wall",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Paul Michael Slayton",
+        "sources": [
+          "Paul Wall"
+        ]
+      }
+    },
+    {
+      "id": "5ac1c52055429964131be283",
+      "reference": "Guillermo del Toro",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Pedro Almodóvar",
+        "sources": [
+          "Daniel Giménez Cacho",
+          "Bad Education (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ac437e55542995c82c4acf4",
+      "reference": "PJ Harvey",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Polly Jean Harvey MBE",
+        "sources": [
+          "PJ Harvey"
+        ]
+      }
+    },
+    {
+      "id": "5a7de92a5542997cc2c474be",
+      "reference": "W. C. Fields",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William Claude Dukenfield",
+        "sources": [
+          "W. C. Fields"
+        ]
+      }
+    },
+    {
+      "id": "5ab707f15542992aa3b8c77f",
+      "reference": "Mase",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Mason Durell Betha",
+        "sources": [
+          "Mase"
+        ]
+      }
+    },
+    {
+      "id": "5ae0e57c5542993d6555ec89",
+      "reference": "J. P. Moreland",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "James Porter Moreland",
+        "sources": [
+          "J. P. Moreland"
+        ]
+      }
+    },
+    {
+      "id": "5a81fe5055429926c1cdadda",
+      "reference": "Joan Jett",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Joan Marie Larkin",
+        "sources": [
+          "Joan Jett"
+        ]
+      }
+    },
+    {
+      "id": "5abe355d5542993f32c2a08a",
+      "reference": "Lil Peep",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Gustav Åhr",
+        "sources": [
+          "Lil Peep"
+        ]
+      }
+    },
+    {
+      "id": "5a8c6481554299240d9c2152",
+      "reference": "John Carney",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Enda Walsh",
+        "sources": [
+          "Falling Slowly",
+          "Once (musical)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a90187c55429933b8a20475",
+      "reference": "Omar Mateen",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Omar Mir Seddique",
+        "sources": [
+          "Omar Mateen"
+        ]
+      }
+    },
+    {
+      "id": "5abe1b395542991f661060ca",
+      "reference": "Snoop Dogg",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Calvin Cordozar Broadus Jr.",
+        "sources": [
+          "Snoop Dogg"
+        ]
+      }
+    },
+    {
+      "id": "5a78b26d554299148911f940",
+      "reference": "E-Sir",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Issah Mmari Wangui",
+        "sources": [
+          "E-Sir"
+        ]
+      }
+    },
+    {
+      "id": "5ab926ab554299753720f758",
+      "reference": "Sundar Pichai",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Pichai Sundararajan",
+        "sources": [
+          "Sundar Pichai"
+        ]
+      }
+    },
+    {
+      "id": "5abeb2ce5542997ec76fd351",
+      "reference": "Ludacris",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Christopher Brian Bridges",
+        "sources": [
+          "Ludacris"
+        ]
+      }
+    },
+    {
+      "id": "5a8121a1554299260e20a255",
+      "reference": "Christina Milian",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Christine Flores",
+        "sources": [
+          "Christina Milian"
+        ]
+      }
+    },
+    {
+      "id": "5a8a332455429930ff3c0cf6",
+      "reference": "Jessie J",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jessica Ellen Cornish",
+        "sources": [
+          "Jessie J"
+        ]
+      }
+    },
+    {
+      "id": "5a8b9fac5542995d1e6f1426",
+      "reference": "Cris Morena",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "María Cristina De Giacomi",
+        "sources": [
+          "Cris Morena"
+        ]
+      }
+    },
+    {
+      "id": "5a7d29625542995ed0d16613",
+      "reference": "Alison Murray",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Jason Reitman",
+        "sources": [
+          "Jason Reitman",
+          "Young Adult (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ac539415542994611c8b43b",
+      "reference": "Cyhi the Prynce",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Cydel Young",
+        "sources": [
+          "Cyhi the Prynce"
+        ]
+      }
+    },
+    {
+      "id": "5abb22645542992ccd8e7f20",
+      "reference": "Julie Taymor",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Pier Paolo Pasolini",
+        "sources": [
+          "Kayoko Shiraishi",
+          "Oedipus Rex (1967 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ac16e1a5542994ab5c67d2a",
+      "reference": "James Blunt",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "James Hillier Blount",
+        "sources": [
+          "James Blunt"
+        ]
+      }
+    },
+    {
+      "id": "5a89a0cf55429946c8d6e978",
+      "reference": "Sophie Fiennes",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Sophia Victoria Twisleton-Wykeham-Fiennes",
+        "sources": [
+          "Sophie Fiennes"
+        ]
+      }
+    },
+    {
+      "id": "5ae48dd15542995ad6573d7c",
+      "reference": "Henry Selick",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Tim Burton",
+        "sources": [
+          "Rick Heinrichs",
+          "Vincent (1982 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": false
+    },
+    {
+      "id": "5ae44fe75542995dadf24314",
+      "reference": "Tia Carrere",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Althea Rae Janairo",
+        "sources": [
+          "Tia Carrere"
+        ]
+      }
+    },
+    {
+      "id": "5ade7f005542997c77adee3d",
+      "reference": "John Wayne",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Marion Mitchell Morrison",
+        "sources": [
+          "John Wayne"
+        ]
+      }
+    },
+    {
+      "id": "5ae4d58855429913cc204520",
+      "reference": "J. Cole",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Jermaine Lamarr Cole",
+        "sources": [
+          "J. Cole"
+        ]
+      }
+    },
+    {
+      "id": "5ab44b0155429942dd415f0d",
+      "reference": "Vitruvius",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Marcus Vitruvius Pollio",
+        "sources": [
+          "Vitruvius"
+        ]
+      }
+    },
+    {
+      "id": "5a8dea075542995085b37358",
+      "reference": "Kang Hyeong-cheol",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Park Heung-sik",
+        "sources": [
+          "Chun Woo-hee",
+          "Love, Lies (2016 film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5a7b1ad655429927d897bf3d",
+      "reference": "Travis Knight",
+      "candidate": {
+        "kind": "linked_credit",
+        "answer": "Henry Selick",
+        "sources": [
+          "Laika (company)",
+          "Coraline (film)"
+        ]
+      },
+      "work_outside_support": true,
+      "all_support_titles_present": true
+    },
+    {
+      "id": "5ab1c5735542997061209565",
+      "reference": "DJ Maphorisa",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Themba Sekowe",
+        "sources": [
+          "DJ Maphorisa"
+        ]
+      }
+    },
+    {
+      "id": "5a807ed1554299485f598626",
+      "reference": "William the Conqueror",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "William I",
+        "sources": [
+          "William the Conqueror"
+        ]
+      }
+    },
+    {
+      "id": "5abea2035542991f661061b9",
+      "reference": "Hazen S. Pingree",
+      "candidate": {
+        "kind": "name_expansion",
+        "answer": "Hazen Stuart Pingree",
+        "sources": [
+          "Hazen S. Pingree"
+        ]
+      }
+    }
+  ]
+}

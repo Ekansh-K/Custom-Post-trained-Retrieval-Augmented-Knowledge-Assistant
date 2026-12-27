@@ -1,0 +1,70 @@
+{
+  "scope": "Live initial retrieval including source checks, excluding HTTP and generation.",
+  "order": "Serial first on even zero-based rows, concurrent first on odd rows.",
+  "reference_sha256": "db89e746ad67d12bd38b109083edc69d014c43fa5fc33082e7216ccfa5d76655",
+  "service": {
+    "baseline_kind": "beir_hotpot_v1",
+    "document_count": 5233235,
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "e4ddc9d7627e2cd82b806894472352c54cfecba99919cbca5ff3938217b05e5d",
+    "embedding": {
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "reranker": {
+      "model_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "retrieval": {
+      "bm25_candidates": 60,
+      "dense_candidates": 60,
+      "rrf_constant": 60,
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "dense_mode": "exact",
+      "reranker_max_length": 512
+    },
+    "answer_generation": false
+  },
+  "reserved_final_test_executed": false,
+  "queries": 256,
+  "serial": {
+    "median_ms": 787.025,
+    "p95_ms": 1045.697
+  },
+  "concurrent": {
+    "median_ms": 692.079,
+    "p95_ms": 898.643
+  },
+  "median_reduction_percent": 12.06,
+  "median_paired_saving_ms": 107.816,
+  "concurrent_faster": 166,
+  "matching_bm25_pool_and_passages": 256,
+  "matching_saved_passages": 256,
+  "by_order": {
+    "serial_first": {
+      "queries": 128,
+      "serial": {
+        "median_ms": 854.756,
+        "p95_ms": 1132.598
+      },
+      "concurrent": {
+        "median_ms": 624.261,
+        "p95_ms": 827.141
+      },
+      "concurrent_faster": 128
+    },
+    "concurrent_first": {
+      "queries": 128,
+      "serial": {
+        "median_ms": 721.191,
+        "p95_ms": 883.033
+      },
+      "concurrent": {
+        "median_ms": 740.831,
+        "p95_ms": 915.474
+      },
+      "concurrent_faster": 38
+    }
+  }
+}

@@ -1,0 +1,3461 @@
+{
+  "scope": "Initial reranking only on prior fallback questions. Each mode includes grouped scoring and retry.",
+  "reference_sha256": "2db84d722f6a6b15735a1e6f7aedf047ad8f1dfb4a387cb1fda9ad0b25b9f9b8",
+  "sample_sha256": "1291a2b866f6304e33114a9f495fbae762a61253f1eddf6bb645bfebc0a1a4d9",
+  "gap": 0.1,
+  "service": {
+    "baseline_kind": "beir_hotpot_v1",
+    "document_count": 5233235,
+    "index_fingerprint": "32adc437fb66218e7310c874bb672012aed50d6594c56aa0abda16e4d6aaeb24",
+    "pipeline_fingerprint": "e4ddc9d7627e2cd82b806894472352c54cfecba99919cbca5ff3938217b05e5d",
+    "embedding": {
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "reranker": {
+      "model_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+    },
+    "retrieval": {
+      "bm25_candidates": 60,
+      "dense_candidates": 60,
+      "rrf_constant": 60,
+      "rerank_candidates": 20,
+      "passages_returned": 3,
+      "dense_mode": "exact",
+      "reranker_max_length": 512
+    },
+    "answer_generation": false
+  },
+  "reserved_final_test_executed": false,
+  "overall": {
+    "questions": 112,
+    "raw_changes": 5,
+    "selective_changes": 0,
+    "rescored_candidates": 1304,
+    "retry_sizes": {
+      "16": 37,
+      "12": 25,
+      "8": 49,
+      "20": 1
+    },
+    "selective_faster": 111,
+    "full": {
+      "median_ms": 391.2023999946541,
+      "mean_ms": 395.8097062489157,
+      "p95_ms": 517.9867200014995
+    },
+    "selective": {
+      "median_ms": 291.17365001002327,
+      "mean_ms": 303.6932544638538,
+      "p95_ms": 436.39478000040964
+    }
+  },
+  "full_first": {
+    "questions": 56,
+    "raw_changes": 3,
+    "selective_changes": 0,
+    "rescored_candidates": 664,
+    "retry_sizes": {
+      "16": 20,
+      "8": 24,
+      "12": 11,
+      "20": 1
+    },
+    "selective_faster": 55,
+    "full": {
+      "median_ms": 392.1708499910892,
+      "mean_ms": 391.92848214172824,
+      "p95_ms": 499.3412499970873
+    },
+    "selective": {
+      "median_ms": 292.57275000418304,
+      "mean_ms": 301.91873214166014,
+      "p95_ms": 408.30657499463996
+    }
+  },
+  "selective_first": {
+    "questions": 56,
+    "raw_changes": 2,
+    "selective_changes": 0,
+    "rescored_candidates": 640,
+    "retry_sizes": {
+      "12": 14,
+      "8": 25,
+      "16": 17
+    },
+    "selective_faster": 56,
+    "full": {
+      "median_ms": 390.20444999914616,
+      "mean_ms": 399.6909303561032,
+      "p95_ms": 517.7368000004208
+    },
+    "selective": {
+      "median_ms": 290.7216000094195,
+      "mean_ms": 305.46777678604747,
+      "p95_ms": 445.64142499802983
+    }
+  },
+  "records": [
+    {
+      "id": "5add2a0c5542990d50227e0d",
+      "pool_sha256": "d144bd5253aed45f47ea54ce5444336212a5cae3de36b6d7e60fcd0b51751a7e",
+      "selective_first": false,
+      "original": [
+        "Jessica Henwick",
+        "Iron Fist (TV series)",
+        "Luke Cage (season 2)"
+      ],
+      "raw": [
+        "Jessica Henwick",
+        "Iron Fist (TV series)",
+        "Luke Cage (season 2)"
+      ],
+      "full": [
+        "Jessica Henwick",
+        "Iron Fist (TV series)",
+        "Luke Cage (season 2)"
+      ],
+      "selective": [
+        "Jessica Henwick",
+        "Iron Fist (TV series)",
+        "Luke Cage (season 2)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 457.10360001248773,
+        "selective": 400.92089999234304
+      }
+    },
+    {
+      "id": "5ac1abd555429963665198de",
+      "pool_sha256": "ff05a09c99f02b1575537946b800b3be07551af0df200ed0cfc24e72bd95b4c9",
+      "selective_first": true,
+      "original": [
+        "Northern Ireland at the 2010 Commonwealth Games",
+        "Flag of Northern Ireland",
+        "Flag of Ireland"
+      ],
+      "raw": [
+        "Northern Ireland at the 2010 Commonwealth Games",
+        "Flag of Northern Ireland",
+        "Flag of Ireland"
+      ],
+      "selective": [
+        "Northern Ireland at the 2010 Commonwealth Games",
+        "Flag of Northern Ireland",
+        "Flag of Ireland"
+      ],
+      "full": [
+        "Northern Ireland at the 2010 Commonwealth Games",
+        "Flag of Northern Ireland",
+        "Flag of Ireland"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 242.1322999871336,
+        "full": 283.8065999967512
+      }
+    },
+    {
+      "id": "5abde4c255429976d4830a19",
+      "pool_sha256": "20388ce173faec2fb5d2c01f23097a52022389f1215442ded4a9bce8bb3ddd68",
+      "selective_first": false,
+      "original": [
+        "Jennifer 8",
+        "Kendall Jenner",
+        "Ashley Graham (model)"
+      ],
+      "raw": [
+        "Jennifer 8",
+        "Kendall Jenner",
+        "Ashley Graham (model)"
+      ],
+      "full": [
+        "Jennifer 8",
+        "Kendall Jenner",
+        "Ashley Graham (model)"
+      ],
+      "selective": [
+        "Jennifer 8",
+        "Kendall Jenner",
+        "Ashley Graham (model)"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 393.80039999377914,
+        "selective": 227.92119999940041
+      }
+    },
+    {
+      "id": "5a7a88b355429941d65f268b",
+      "pool_sha256": "6e312363a4de1722acd04811820b6eb24d0db83b4f6544bff1c64c13d3839f6e",
+      "selective_first": true,
+      "original": [
+        "Carol (music)",
+        "The Seven Joys of Mary (carol)",
+        "Lullay, mine liking"
+      ],
+      "raw": [
+        "Carol (music)",
+        "The Seven Joys of Mary (carol)",
+        "Lullay, mine liking"
+      ],
+      "selective": [
+        "Carol (music)",
+        "The Seven Joys of Mary (carol)",
+        "Lullay, mine liking"
+      ],
+      "full": [
+        "Carol (music)",
+        "The Seven Joys of Mary (carol)",
+        "Lullay, mine liking"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 334.9318999971729,
+        "full": 444.17170000087935
+      }
+    },
+    {
+      "id": "5a83a1ff554299123d8c2175",
+      "pool_sha256": "82ce78ad97fbf049665b836bd52c990362cd46ade2e3bd2271eed8e4636f31b8",
+      "selective_first": false,
+      "original": [
+        "Afghan Cheetahs",
+        "Mohammad Nabi",
+        "Chris Robshaw"
+      ],
+      "raw": [
+        "Afghan Cheetahs",
+        "Mohammad Nabi",
+        "Chris Robshaw"
+      ],
+      "full": [
+        "Afghan Cheetahs",
+        "Mohammad Nabi",
+        "Chris Robshaw"
+      ],
+      "selective": [
+        "Afghan Cheetahs",
+        "Mohammad Nabi",
+        "Chris Robshaw"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 480.61529999540653,
+        "selective": 293.8877999986289
+      }
+    },
+    {
+      "id": "5ae337495542991a06ce995f",
+      "pool_sha256": "cdb852305d0ad6bc3b24703ae632bb0a4f6193e4aea48e9658930be79b6f4ce6",
+      "selective_first": true,
+      "original": [
+        "John Elway",
+        "Jack Elway",
+        "Jimmy Raye III"
+      ],
+      "raw": [
+        "John Elway",
+        "Jack Elway",
+        "Jimmy Raye III"
+      ],
+      "selective": [
+        "John Elway",
+        "Jack Elway",
+        "Jimmy Raye III"
+      ],
+      "full": [
+        "John Elway",
+        "Jack Elway",
+        "Jimmy Raye III"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 229.75219998625107,
+        "full": 315.0706000014907
+      }
+    },
+    {
+      "id": "5ae0cfbc55429945ae959466",
+      "pool_sha256": "179b55c63dcfc2b0a74ffc233ef05d4732215f74fa85aebd542047fbdaf1a460",
+      "selective_first": false,
+      "original": [
+        "The Road Warriors",
+        "Kensuke Sasaki",
+        "Diamond Ring (professional wrestling)"
+      ],
+      "raw": [
+        "The Road Warriors",
+        "Kensuke Sasaki",
+        "King Golf"
+      ],
+      "full": [
+        "The Road Warriors",
+        "Kensuke Sasaki",
+        "Diamond Ring (professional wrestling)"
+      ],
+      "selective": [
+        "The Road Warriors",
+        "Kensuke Sasaki",
+        "Diamond Ring (professional wrestling)"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 377.18699999095406,
+        "selective": 291.25770000973716
+      }
+    },
+    {
+      "id": "5ab5cead554299637185c621",
+      "pool_sha256": "f094a2175c52ab82a1d0a8aacd0977d4345535fc00fa7aef07cb757ddaf1bf6d",
+      "selective_first": true,
+      "original": [
+        "Leonard Johnson (American football)",
+        "Jack Trice Stadium",
+        "2008 Iowa State Cyclones football team"
+      ],
+      "raw": [
+        "Leonard Johnson (American football)",
+        "Jack Trice Stadium",
+        "2008 Iowa State Cyclones football team"
+      ],
+      "selective": [
+        "Leonard Johnson (American football)",
+        "Jack Trice Stadium",
+        "2008 Iowa State Cyclones football team"
+      ],
+      "full": [
+        "Leonard Johnson (American football)",
+        "Jack Trice Stadium",
+        "2008 Iowa State Cyclones football team"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 278.24080000573304,
+        "full": 347.25419999449514
+      }
+    },
+    {
+      "id": "5a824fae5542995ce29dcce9",
+      "pool_sha256": "df6ce8a32d244ba9fd42ca352614ca78f790bb15c7df8bf9d7b0ac1a6c3bef79",
+      "selective_first": false,
+      "original": [
+        "Bareilly Ki Barfi",
+        "Barfi (film)",
+        "Amrita Rao"
+      ],
+      "raw": [
+        "Bareilly Ki Barfi",
+        "Barfi (film)",
+        "Amrita Rao"
+      ],
+      "full": [
+        "Bareilly Ki Barfi",
+        "Barfi (film)",
+        "Amrita Rao"
+      ],
+      "selective": [
+        "Bareilly Ki Barfi",
+        "Barfi (film)",
+        "Amrita Rao"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 390.54129998839926,
+        "selective": 364.76279998896644
+      }
+    },
+    {
+      "id": "5ae72ddd5542991e8301cba2",
+      "pool_sha256": "6caafc3e7016f1a66d25741e463cae9e0a421bd4659d2d97e480936756815714",
+      "selective_first": true,
+      "original": [
+        "Andrea Chénier",
+        "Umberto Giordano",
+        "La mamma morta"
+      ],
+      "raw": [
+        "Andrea Chénier",
+        "Umberto Giordano",
+        "La mamma morta"
+      ],
+      "selective": [
+        "Andrea Chénier",
+        "Umberto Giordano",
+        "La mamma morta"
+      ],
+      "full": [
+        "Andrea Chénier",
+        "Umberto Giordano",
+        "La mamma morta"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 373.83759999647737,
+        "full": 418.84859999117907
+      }
+    },
+    {
+      "id": "5add11e95542994ed6169c5e",
+      "pool_sha256": "7338798b59567960ad8ade8081fa150e11f15973049cce92ae0b833f1e732348",
+      "selective_first": false,
+      "original": [
+        "Woree, Queensland",
+        "Brisbane",
+        "Woree State High School"
+      ],
+      "raw": [
+        "Woree, Queensland",
+        "Brisbane",
+        "Woree State High School"
+      ],
+      "full": [
+        "Woree, Queensland",
+        "Brisbane",
+        "Woree State High School"
+      ],
+      "selective": [
+        "Woree, Queensland",
+        "Brisbane",
+        "Woree State High School"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 389.39620000019204,
+        "selective": 314.2322000057902
+      }
+    },
+    {
+      "id": "5a7c6dfb55429935c91b51a3",
+      "pool_sha256": "656c1c95cbfb2c5facd8bca6994c0d063ba6f996bc89e568808233f3e6ceae2a",
+      "selective_first": true,
+      "original": [
+        "Khe Sanh (song)",
+        "Jimmy Barnes",
+        "John Harley Weston"
+      ],
+      "raw": [
+        "Khe Sanh (song)",
+        "Jimmy Barnes",
+        "John Harley Weston"
+      ],
+      "selective": [
+        "Khe Sanh (song)",
+        "Jimmy Barnes",
+        "John Harley Weston"
+      ],
+      "full": [
+        "Khe Sanh (song)",
+        "Jimmy Barnes",
+        "John Harley Weston"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 317.9075000080047,
+        "full": 393.53469999332447
+      }
+    },
+    {
+      "id": "5ab5c88e554299488d4d9a1f",
+      "pool_sha256": "4c44386b33ce8ea3fd1d5c2c427627d343136e3714a162998eb2348b8fd4fdf2",
+      "selective_first": false,
+      "original": [
+        "The Cockleshell Heroes",
+        "Special Air Service",
+        "Special Forces (United States Army)"
+      ],
+      "raw": [
+        "The Cockleshell Heroes",
+        "Special Air Service",
+        "Special Forces (United States Army)"
+      ],
+      "full": [
+        "The Cockleshell Heroes",
+        "Special Air Service",
+        "Special Forces (United States Army)"
+      ],
+      "selective": [
+        "The Cockleshell Heroes",
+        "Special Air Service",
+        "Special Forces (United States Army)"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 444.10160000552423,
+        "selective": 341.86359999876004
+      }
+    },
+    {
+      "id": "5a70f92e5542994082a3e469",
+      "pool_sha256": "fa7492a1fd447cd1c4593881bc1481968f0ac490d341e74bd11697d56d4bd692",
+      "selective_first": true,
+      "original": [
+        "Captain Mike Across America",
+        "Staten Island Catapult",
+        "Staten Island (film)"
+      ],
+      "raw": [
+        "Captain Mike Across America",
+        "Staten Island Catapult",
+        "Staten Island (film)"
+      ],
+      "selective": [
+        "Captain Mike Across America",
+        "Staten Island Catapult",
+        "Staten Island (film)"
+      ],
+      "full": [
+        "Captain Mike Across America",
+        "Staten Island Catapult",
+        "Staten Island (film)"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 240.12729999958538,
+        "full": 385.4013000091072
+      }
+    },
+    {
+      "id": "5a7fa25c55429969796c1b00",
+      "pool_sha256": "013c22a168a623688e23d7d9919355a32e16264ab0ee77848c7b1f0c90efb5b1",
+      "selective_first": false,
+      "original": [
+        "William F. Varney",
+        "Rockville Centre, New York",
+        "Roman Catholic Diocese of Rockville Centre"
+      ],
+      "raw": [
+        "William F. Varney",
+        "Rockville Centre, New York",
+        "Roman Catholic Diocese of Rockville Centre"
+      ],
+      "full": [
+        "William F. Varney",
+        "Rockville Centre, New York",
+        "Roman Catholic Diocese of Rockville Centre"
+      ],
+      "selective": [
+        "William F. Varney",
+        "Rockville Centre, New York",
+        "Roman Catholic Diocese of Rockville Centre"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 396.8163999961689,
+        "selective": 262.43439999234397
+      }
+    },
+    {
+      "id": "5abd4fd55542992ac4f3824a",
+      "pool_sha256": "ca57a32c2e11a87ca26ae2e038863b7316cefb036865b16e4c5fee63eaa18c56",
+      "selective_first": true,
+      "original": [
+        "Tom Gilmore (American football)",
+        "2017 Holy Cross Crusaders football team",
+        "2015 Holy Cross Crusaders football team"
+      ],
+      "raw": [
+        "Tom Gilmore (American football)",
+        "2017 Holy Cross Crusaders football team",
+        "2015 Holy Cross Crusaders football team"
+      ],
+      "selective": [
+        "Tom Gilmore (American football)",
+        "2017 Holy Cross Crusaders football team",
+        "2015 Holy Cross Crusaders football team"
+      ],
+      "full": [
+        "Tom Gilmore (American football)",
+        "2017 Holy Cross Crusaders football team",
+        "2015 Holy Cross Crusaders football team"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 271.33380000304896,
+        "full": 297.09700000239536
+      }
+    },
+    {
+      "id": "5a7126375542994082a3e5d9",
+      "pool_sha256": "8776be18cbd94a2e57b3b8eaeaeef4d3fb899c0948eff402a51add95a22e87b5",
+      "selective_first": false,
+      "original": [
+        "Propane",
+        "Metaproscaline",
+        "Propane torch"
+      ],
+      "raw": [
+        "Propane",
+        "Metaproscaline",
+        "Propene"
+      ],
+      "full": [
+        "Propane",
+        "Metaproscaline",
+        "Propane torch"
+      ],
+      "selective": [
+        "Propane",
+        "Metaproscaline",
+        "Propane torch"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 427.07540000265,
+        "selective": 376.5106999926502
+      }
+    },
+    {
+      "id": "5a7eea7755429934daa2fc78",
+      "pool_sha256": "2655a631f783f097a0de5d75fc984ffd5eec73a556cb2be6c28923f7710f5488",
+      "selective_first": true,
+      "original": [
+        "String Quartet No. 7 (Villa-Lobos)",
+        "String Quartet No. 7 (Schubert)",
+        "String Quartet No. 7 (Simpson)"
+      ],
+      "raw": [
+        "String Quartet No. 7 (Villa-Lobos)",
+        "String Quartet No. 7 (Schubert)",
+        "String Quartet No. 7 (Simpson)"
+      ],
+      "selective": [
+        "String Quartet No. 7 (Villa-Lobos)",
+        "String Quartet No. 7 (Schubert)",
+        "String Quartet No. 7 (Simpson)"
+      ],
+      "full": [
+        "String Quartet No. 7 (Villa-Lobos)",
+        "String Quartet No. 7 (Schubert)",
+        "String Quartet No. 7 (Simpson)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 281.57379999174736,
+        "full": 309.7777000075439
+      }
+    },
+    {
+      "id": "5ae68b2055429908198fa5fa",
+      "pool_sha256": "97c3617dc7af13599901c4a363a77be75dba14ce8bc5b7365b216d60bf24495f",
+      "selective_first": false,
+      "original": [
+        "Matilda of Tuscany",
+        "Landulf (bishop of Pisa)",
+        "Pope Benedict XVI"
+      ],
+      "raw": [
+        "Matilda of Tuscany",
+        "Landulf (bishop of Pisa)",
+        "Pope Benedict XVI"
+      ],
+      "full": [
+        "Matilda of Tuscany",
+        "Landulf (bishop of Pisa)",
+        "Pope Benedict XVI"
+      ],
+      "selective": [
+        "Matilda of Tuscany",
+        "Landulf (bishop of Pisa)",
+        "Pope Benedict XVI"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 374.88619999203365,
+        "selective": 325.2136000082828
+      }
+    },
+    {
+      "id": "5a8114cf55429926c1cdaceb",
+      "pool_sha256": "d5cefd7a35b2c307f8e64b13fd492827ba6cc7f9706262a1ce279bc12de9b811",
+      "selective_first": true,
+      "original": [
+        "Pixels (2015 film)",
+        "Matthew Lintz",
+        "Pixar"
+      ],
+      "raw": [
+        "Pixels (2015 film)",
+        "Matthew Lintz",
+        "Pixar"
+      ],
+      "selective": [
+        "Pixels (2015 film)",
+        "Matthew Lintz",
+        "Pixar"
+      ],
+      "full": [
+        "Pixels (2015 film)",
+        "Matthew Lintz",
+        "Pixar"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 320.5452999973204,
+        "full": 458.34880000620615
+      }
+    },
+    {
+      "id": "5a88bde4554299206df2b358",
+      "pool_sha256": "1ebcd4fd25d09672784f65d05a273cc728ec6e1818cf817ce815dfadb49e4d7d",
+      "selective_first": false,
+      "original": [
+        "United States Senate election in Michigan, 2012",
+        "Pete Hoekstra",
+        "Steve Pestka"
+      ],
+      "raw": [
+        "United States Senate election in Michigan, 2012",
+        "Pete Hoekstra",
+        "Steve Pestka"
+      ],
+      "full": [
+        "United States Senate election in Michigan, 2012",
+        "Pete Hoekstra",
+        "Steve Pestka"
+      ],
+      "selective": [
+        "United States Senate election in Michigan, 2012",
+        "Pete Hoekstra",
+        "Steve Pestka"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 342.9994999896735,
+        "selective": 246.31679999583866
+      }
+    },
+    {
+      "id": "5a8951dd5542993b751ca927",
+      "pool_sha256": "4193bdfc882d9b1e3c4bed5f4dc3504b50962a10f439661541f301caba655c80",
+      "selective_first": true,
+      "original": [
+        "The Bear (1988 film)",
+        "Noëlle Boisson",
+        "Jean-Jacques Annaud"
+      ],
+      "raw": [
+        "The Bear (1988 film)",
+        "Noëlle Boisson",
+        "Jean-Jacques Annaud"
+      ],
+      "selective": [
+        "The Bear (1988 film)",
+        "Noëlle Boisson",
+        "Jean-Jacques Annaud"
+      ],
+      "full": [
+        "The Bear (1988 film)",
+        "Noëlle Boisson",
+        "Jean-Jacques Annaud"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 281.8864000000758,
+        "full": 415.5785000039032
+      }
+    },
+    {
+      "id": "5ae54dd75542993aec5ec199",
+      "pool_sha256": "f3ce60553bcdd732c3c66ff80fd935cc44c20b0cb1686ed7022e06434e33e8dc",
+      "selective_first": false,
+      "original": [
+        "Severus Snape",
+        "Harry Potter and the Half-Blood Prince",
+        "Albus Dumbledore"
+      ],
+      "raw": [
+        "Severus Snape",
+        "Harry Potter and the Half-Blood Prince",
+        "Albus Dumbledore"
+      ],
+      "full": [
+        "Severus Snape",
+        "Harry Potter and the Half-Blood Prince",
+        "Albus Dumbledore"
+      ],
+      "selective": [
+        "Severus Snape",
+        "Harry Potter and the Half-Blood Prince",
+        "Albus Dumbledore"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 539.0577000071062,
+        "selective": 472.57849999004975
+      }
+    },
+    {
+      "id": "5a8acadc5542992d82986f82",
+      "pool_sha256": "bd0055104386a307c02b1f7706ac0fcd0d932c6e62a38316b2ca9dde00cc1e2d",
+      "selective_first": true,
+      "original": [
+        "Bret Baier",
+        "Jon Sopel",
+        "Jake Turx"
+      ],
+      "raw": [
+        "Bret Baier",
+        "Jon Sopel",
+        "Jake Turx"
+      ],
+      "selective": [
+        "Bret Baier",
+        "Jon Sopel",
+        "Jake Turx"
+      ],
+      "full": [
+        "Bret Baier",
+        "Jon Sopel",
+        "Jake Turx"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 297.02840000391006,
+        "full": 346.53890000481624
+      }
+    },
+    {
+      "id": "5ae1189d55429901ffe4ad83",
+      "pool_sha256": "05693752a935609874c9694c2a69169b2f9ead884d2e6a400af033869d45347e",
+      "selective_first": false,
+      "original": [
+        "Hot in Cleveland",
+        "Wendie Malick",
+        "Dream On (TV series)"
+      ],
+      "raw": [
+        "Hot in Cleveland",
+        "Wendie Malick",
+        "Dream On (TV series)"
+      ],
+      "full": [
+        "Hot in Cleveland",
+        "Wendie Malick",
+        "Dream On (TV series)"
+      ],
+      "selective": [
+        "Hot in Cleveland",
+        "Wendie Malick",
+        "Dream On (TV series)"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 388.85810000647325,
+        "selective": 332.1892999956617
+      }
+    },
+    {
+      "id": "5ae569b45542990ba0bbb29b",
+      "pool_sha256": "5622a3750c2bbe5d58cc65f600355a3b68adca9009944cb46791bc7564db2fd1",
+      "selective_first": true,
+      "original": [
+        "Ajuga",
+        "Barklya",
+        "Ajuga australis"
+      ],
+      "raw": [
+        "Ajuga",
+        "Barklya",
+        "Ajuga australis"
+      ],
+      "selective": [
+        "Ajuga",
+        "Barklya",
+        "Ajuga australis"
+      ],
+      "full": [
+        "Ajuga",
+        "Barklya",
+        "Ajuga australis"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 224.10500000114553,
+        "full": 329.8454000032507
+      }
+    },
+    {
+      "id": "5aba0f845542994dbf0198a2",
+      "pool_sha256": "cdaf63273581ec09af55aa9012c281e95cb6c9cf10181079a24088dac47b80c2",
+      "selective_first": false,
+      "original": [
+        "Groninger Luchtvaart Maatschappij",
+        "Drenthe",
+        "Groningen (province)"
+      ],
+      "raw": [
+        "Groninger Luchtvaart Maatschappij",
+        "Drenthe",
+        "Groningen (province)"
+      ],
+      "full": [
+        "Groninger Luchtvaart Maatschappij",
+        "Drenthe",
+        "Groningen (province)"
+      ],
+      "selective": [
+        "Groninger Luchtvaart Maatschappij",
+        "Drenthe",
+        "Groningen (province)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 408.0030000041006,
+        "selective": 365.97889999393374
+      }
+    },
+    {
+      "id": "5abf0aaa5542997719eab635",
+      "pool_sha256": "a835fd8fcd4d298351435b09a0481ed9de2ffdf63e1cfa7ff90dd0fe814e8d6c",
+      "selective_first": true,
+      "original": [
+        "Devil's Acre",
+        "Westminster Abbey",
+        "Sur Empire"
+      ],
+      "raw": [
+        "Devil's Acre",
+        "Westminster Abbey",
+        "Sur Empire"
+      ],
+      "selective": [
+        "Devil's Acre",
+        "Westminster Abbey",
+        "Sur Empire"
+      ],
+      "full": [
+        "Devil's Acre",
+        "Westminster Abbey",
+        "Sur Empire"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 327.1487000019988,
+        "full": 499.35959999857005
+      }
+    },
+    {
+      "id": "5ac0fa9e554299012d1db671",
+      "pool_sha256": "86d27a96c0022e7bab15ce66a8ebcb923ddfe043c5af7dd08a5867c79e66ecad",
+      "selective_first": false,
+      "original": [
+        "Crash (card game)",
+        "Three card brag",
+        "Noddy (card game)"
+      ],
+      "raw": [
+        "Crash (card game)",
+        "Three card brag",
+        "Noddy (card game)"
+      ],
+      "full": [
+        "Crash (card game)",
+        "Three card brag",
+        "Noddy (card game)"
+      ],
+      "selective": [
+        "Crash (card game)",
+        "Three card brag",
+        "Noddy (card game)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 338.97389999765437,
+        "selective": 305.5727000028128
+      }
+    },
+    {
+      "id": "5a8b21af5542996c9b8d5fb8",
+      "pool_sha256": "d8d5436ef6fcbf5f01cc3736e0da450bc74c383352a357f2dbf7ca0fa71230f9",
+      "selective_first": true,
+      "original": [
+        "Flubber (film)",
+        "Finding Dory",
+        "Flubber (material)"
+      ],
+      "raw": [
+        "Flubber (film)",
+        "Finding Dory",
+        "Flubber (material)"
+      ],
+      "selective": [
+        "Flubber (film)",
+        "Finding Dory",
+        "Flubber (material)"
+      ],
+      "full": [
+        "Flubber (film)",
+        "Finding Dory",
+        "Flubber (material)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 322.01409999106545,
+        "full": 369.6724999899743
+      }
+    },
+    {
+      "id": "5a8f211f55429924144829de",
+      "pool_sha256": "0d27949b5744c0b226aef667be35f84540c942fbffb9d4531a1512a325e6db13",
+      "selective_first": false,
+      "original": [
+        "Hero and the Terror",
+        "Christopher Nolan",
+        "Mickey Rourke"
+      ],
+      "raw": [
+        "Hero and the Terror",
+        "Christopher Nolan",
+        "Mickey Rourke"
+      ],
+      "full": [
+        "Hero and the Terror",
+        "Christopher Nolan",
+        "Mickey Rourke"
+      ],
+      "selective": [
+        "Hero and the Terror",
+        "Christopher Nolan",
+        "Mickey Rourke"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 379.0930999966804,
+        "selective": 363.31119999522343
+      }
+    },
+    {
+      "id": "5ade8c4f554299728e26c72e",
+      "pool_sha256": "feee024a257a682d7505680dff7ad3222fce1f5641345902a5f77a2d6208eacd",
+      "selective_first": true,
+      "original": [
+        "Borders Group",
+        "Howard Lorber",
+        "Ann Arbor, Michigan"
+      ],
+      "raw": [
+        "Borders Group",
+        "Howard Lorber",
+        "Ann Arbor, Michigan"
+      ],
+      "selective": [
+        "Borders Group",
+        "Howard Lorber",
+        "Ann Arbor, Michigan"
+      ],
+      "full": [
+        "Borders Group",
+        "Howard Lorber",
+        "Ann Arbor, Michigan"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 293.9894000010099,
+        "full": 460.57440000004135
+      }
+    },
+    {
+      "id": "5ac294595542990b17b1540b",
+      "pool_sha256": "df8cdbc9a072a2401320995fdf9d7b34f6192ca1c576ccb2e74d2f6418a0e80e",
+      "selective_first": false,
+      "original": [
+        "Western Auto",
+        "Ford Motor Company",
+        "Johns Hopkins University"
+      ],
+      "raw": [
+        "Western Auto",
+        "Ford Motor Company",
+        "Johns Hopkins University"
+      ],
+      "full": [
+        "Western Auto",
+        "Ford Motor Company",
+        "Johns Hopkins University"
+      ],
+      "selective": [
+        "Western Auto",
+        "Ford Motor Company",
+        "Johns Hopkins University"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 473.2597000111127,
+        "selective": 382.7922999917064
+      }
+    },
+    {
+      "id": "5ae401965542995dadf242c9",
+      "pool_sha256": "38a591a78639acfb8bcd6841a77f8ba3f751f0c0dc00fd6badd8faf70b2909a0",
+      "selective_first": true,
+      "original": [
+        "Vernon, Florida (film)",
+        "Moana (1926 film)",
+        "Moana (2016 film)"
+      ],
+      "raw": [
+        "Vernon, Florida (film)",
+        "Moana (1926 film)",
+        "Moana (2016 film)"
+      ],
+      "selective": [
+        "Vernon, Florida (film)",
+        "Moana (1926 film)",
+        "Moana (2016 film)"
+      ],
+      "full": [
+        "Vernon, Florida (film)",
+        "Moana (1926 film)",
+        "Moana (2016 film)"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 282.7222000050824,
+        "full": 370.37429999327287
+      }
+    },
+    {
+      "id": "5ae368e85542992e3233c3e9",
+      "pool_sha256": "69868b43d1facb15814a4f45a98763488b3173f38d59af47738267562d8afc83",
+      "selective_first": false,
+      "original": [
+        "Astrodome",
+        "1962 Stanford Indians football team",
+        "AT&amp;T Stadium"
+      ],
+      "raw": [
+        "Astrodome",
+        "1962 Stanford Indians football team",
+        "AT&amp;T Stadium"
+      ],
+      "full": [
+        "Astrodome",
+        "1962 Stanford Indians football team",
+        "AT&amp;T Stadium"
+      ],
+      "selective": [
+        "Astrodome",
+        "1962 Stanford Indians football team",
+        "AT&amp;T Stadium"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 387.5642000057269,
+        "selective": 254.6528000093531
+      }
+    },
+    {
+      "id": "5a8263fe55429940e5e1a8a1",
+      "pool_sha256": "c27e652b97663273af98dfa28978864b0621c0cf0eb30c560d18d81cbf0e2b9d",
+      "selective_first": true,
+      "original": [
+        "Contreras Motorsports",
+        "Carlos Contreras (racing driver)",
+        "Ram Pickup"
+      ],
+      "raw": [
+        "Contreras Motorsports",
+        "Carlos Contreras (racing driver)",
+        "Ram Pickup"
+      ],
+      "selective": [
+        "Contreras Motorsports",
+        "Carlos Contreras (racing driver)",
+        "Ram Pickup"
+      ],
+      "full": [
+        "Contreras Motorsports",
+        "Carlos Contreras (racing driver)",
+        "Ram Pickup"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 406.92579999449663,
+        "full": 444.35279999743216
+      }
+    },
+    {
+      "id": "5abe6e725542991f6610618b",
+      "pool_sha256": "3d6e9392b7ed8d2e378b6cc5ca36c8ecd9f857897945112c4d735d0e804d20ab",
+      "selective_first": false,
+      "original": [
+        "Don Draper",
+        "Jon Hamm",
+        "Mad Men (season 3)"
+      ],
+      "raw": [
+        "Don Draper",
+        "Jon Hamm",
+        "Mad Men (season 3)"
+      ],
+      "full": [
+        "Don Draper",
+        "Jon Hamm",
+        "Mad Men (season 3)"
+      ],
+      "selective": [
+        "Don Draper",
+        "Jon Hamm",
+        "Mad Men (season 3)"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 406.65820000867825,
+        "selective": 289.24470000492875
+      }
+    },
+    {
+      "id": "5a79658855429970f5fffea5",
+      "pool_sha256": "1b68a9c599c3af67a7fc401212cc6092bb870d0549d8eb4d6e9beb88e3c67520",
+      "selective_first": true,
+      "original": [
+        "Korean Blockbuster Movies",
+        "Park Chan-wook",
+        "Jang Jae-hyun"
+      ],
+      "raw": [
+        "Korean Blockbuster Movies",
+        "Park Chan-wook",
+        "Jang Jae-hyun"
+      ],
+      "selective": [
+        "Korean Blockbuster Movies",
+        "Park Chan-wook",
+        "Jang Jae-hyun"
+      ],
+      "full": [
+        "Korean Blockbuster Movies",
+        "Park Chan-wook",
+        "Jang Jae-hyun"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 264.1403000015998,
+        "full": 388.54539999738336
+      }
+    },
+    {
+      "id": "5ab5cb1b554299488d4d9a29",
+      "pool_sha256": "eb2af36407c61d45c338fb539518a279af1fdf9ecc8a0b08ca6c295c38667243",
+      "selective_first": false,
+      "original": [
+        "Raúl Alfonsín",
+        "Yale Law School",
+        "University of Law"
+      ],
+      "raw": [
+        "Raúl Alfonsín",
+        "Yale Law School",
+        "University of Law"
+      ],
+      "full": [
+        "Raúl Alfonsín",
+        "Yale Law School",
+        "University of Law"
+      ],
+      "selective": [
+        "Raúl Alfonsín",
+        "Yale Law School",
+        "University of Law"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 396.58179999969434,
+        "selective": 264.294599997811
+      }
+    },
+    {
+      "id": "5ab447035542990594ba9beb",
+      "pool_sha256": "aba437515d6eb39d493863c8ce2aff6a602eda3e255ab99be273be19804c1f06",
+      "selective_first": true,
+      "original": [
+        "Whatever Lola Wants",
+        "Damn Yankees",
+        "Whatever Lola Wants (film)"
+      ],
+      "raw": [
+        "Whatever Lola Wants",
+        "Damn Yankees",
+        "Whatever Lola Wants (film)"
+      ],
+      "selective": [
+        "Whatever Lola Wants",
+        "Damn Yankees",
+        "Whatever Lola Wants (film)"
+      ],
+      "full": [
+        "Whatever Lola Wants",
+        "Damn Yankees",
+        "Whatever Lola Wants (film)"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 300.1822000078391,
+        "full": 402.67140000651125
+      }
+    },
+    {
+      "id": "5abfc9cc5542993fe9a41e61",
+      "pool_sha256": "0ac5c16b1b49c3a0c466995a8895c61fb67a5327e7aa9b256ffc7ccd5ebe2217",
+      "selective_first": false,
+      "original": [
+        "Enderby Outside",
+        "Charles Dickens",
+        "Roald Dahl"
+      ],
+      "raw": [
+        "Enderby Outside",
+        "Charles Dickens",
+        "Roald Dahl"
+      ],
+      "full": [
+        "Enderby Outside",
+        "Charles Dickens",
+        "Roald Dahl"
+      ],
+      "selective": [
+        "Enderby Outside",
+        "Charles Dickens",
+        "Roald Dahl"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 332.5712000078056,
+        "selective": 276.2339000037173
+      }
+    },
+    {
+      "id": "5ade8b0155429975fa854efe",
+      "pool_sha256": "c497bd9685adce87137abc94aae6ab7436272b5a55eeda878d976b943a2adb98",
+      "selective_first": true,
+      "original": [
+        "Joaquin Phoenix",
+        "Barbra Streisand",
+        "Will Smith"
+      ],
+      "raw": [
+        "Joaquin Phoenix",
+        "Barbra Streisand",
+        "Will Smith"
+      ],
+      "selective": [
+        "Joaquin Phoenix",
+        "Barbra Streisand",
+        "Will Smith"
+      ],
+      "full": [
+        "Joaquin Phoenix",
+        "Barbra Streisand",
+        "Will Smith"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 300.01720000291243,
+        "full": 464.324199987459
+      }
+    },
+    {
+      "id": "5a8dd2bd5542995a26add3ed",
+      "pool_sha256": "b907b61640690421f6d5dabecf88717f9b1b3d2de0449b0e4e2af3a55b2575a8",
+      "selective_first": false,
+      "original": [
+        "Rock 'n India",
+        "Bangalore Palace",
+        "Monsoon Palace"
+      ],
+      "raw": [
+        "Rock 'n India",
+        "Bangalore Palace",
+        "Monsoon Palace"
+      ],
+      "full": [
+        "Rock 'n India",
+        "Bangalore Palace",
+        "Monsoon Palace"
+      ],
+      "selective": [
+        "Rock 'n India",
+        "Bangalore Palace",
+        "Monsoon Palace"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 454.51650000177324,
+        "selective": 356.606000001193
+      }
+    },
+    {
+      "id": "5a7b199c5542992d025e676d",
+      "pool_sha256": "a7f573598c94d4746a309173cbd8e5953d6543702cde8a91ff7f5d8a73d98129",
+      "selective_first": true,
+      "original": [
+        "Natalie Dessay",
+        "Becoming Traviata",
+        "Beniamino Gigli"
+      ],
+      "raw": [
+        "Natalie Dessay",
+        "Becoming Traviata",
+        "Beniamino Gigli"
+      ],
+      "selective": [
+        "Natalie Dessay",
+        "Becoming Traviata",
+        "Beniamino Gigli"
+      ],
+      "full": [
+        "Natalie Dessay",
+        "Becoming Traviata",
+        "Beniamino Gigli"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 274.03240000421647,
+        "full": 346.24420000182
+      }
+    },
+    {
+      "id": "5abb7f1b5542993f40c73b13",
+      "pool_sha256": "513eecfde3bc4c9acd1f147a5fe5ab47e93826666ccef769d0cfea1cdc78529f",
+      "selective_first": false,
+      "original": [
+        "James Joyce",
+        "Maeve Binchy",
+        "Colm Tóibín"
+      ],
+      "raw": [
+        "James Joyce",
+        "Maeve Binchy",
+        "Colm Tóibín"
+      ],
+      "full": [
+        "James Joyce",
+        "Maeve Binchy",
+        "Colm Tóibín"
+      ],
+      "selective": [
+        "James Joyce",
+        "Maeve Binchy",
+        "Colm Tóibín"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 314.7663999989163,
+        "selective": 204.7735000087414
+      }
+    },
+    {
+      "id": "5a8b28fa55429949d91db4d3",
+      "pool_sha256": "bc4cce1a2c54030750f2e9e11db9872f98190a6af5eb8ed6142ac8ee1fb0a60d",
+      "selective_first": true,
+      "original": [
+        "Sex at Dawn",
+        "Bonobo",
+        "Hominidae"
+      ],
+      "raw": [
+        "Sex at Dawn",
+        "Bonobo",
+        "Hominidae"
+      ],
+      "selective": [
+        "Sex at Dawn",
+        "Bonobo",
+        "Hominidae"
+      ],
+      "full": [
+        "Sex at Dawn",
+        "Bonobo",
+        "Hominidae"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 472.76390000479296,
+        "full": 530.2651000092737
+      }
+    },
+    {
+      "id": "5a73b2a355429908901be319",
+      "pool_sha256": "1e49fb4959ff16d7fdbad8b47c75ad5f0b8f487f55f5324e5d148538d10dd4c0",
+      "selective_first": false,
+      "original": [
+        "Shout Across the River (1978)",
+        "Laurence Olivier",
+        "Richard Attenborough"
+      ],
+      "raw": [
+        "Shout Across the River (1978)",
+        "Laurence Olivier",
+        "Richard Attenborough"
+      ],
+      "full": [
+        "Shout Across the River (1978)",
+        "Laurence Olivier",
+        "Richard Attenborough"
+      ],
+      "selective": [
+        "Shout Across the River (1978)",
+        "Laurence Olivier",
+        "Richard Attenborough"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 353.67569999652915,
+        "selective": 250.57899999956135
+      }
+    },
+    {
+      "id": "5a7d2f2b5542995f4f40222e",
+      "pool_sha256": "619ff14121a582a8b279a66339ab0788e58bd387c376d5d95c904780311d59b8",
+      "selective_first": true,
+      "original": [
+        "Diary of a Hitman",
+        "Jane Fonda",
+        "Sharon Stone"
+      ],
+      "raw": [
+        "Diary of a Hitman",
+        "Jane Fonda",
+        "Sharon Stone"
+      ],
+      "selective": [
+        "Diary of a Hitman",
+        "Jane Fonda",
+        "Sharon Stone"
+      ],
+      "full": [
+        "Diary of a Hitman",
+        "Jane Fonda",
+        "Sharon Stone"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 285.60299999662675,
+        "full": 463.467399997171
+      }
+    },
+    {
+      "id": "5abbbec355429931dba144de",
+      "pool_sha256": "8fc50f4240c98f6ddc26b04e3384185830bacf3f266b949c2c46b6f5c29ee230",
+      "selective_first": false,
+      "original": [
+        "Halleck: Lincoln's Chief of Staff",
+        "Doris Kearns Goodwin",
+        "John Hay"
+      ],
+      "raw": [
+        "Halleck: Lincoln's Chief of Staff",
+        "Doris Kearns Goodwin",
+        "John Hay"
+      ],
+      "full": [
+        "Halleck: Lincoln's Chief of Staff",
+        "Doris Kearns Goodwin",
+        "John Hay"
+      ],
+      "selective": [
+        "Halleck: Lincoln's Chief of Staff",
+        "Doris Kearns Goodwin",
+        "John Hay"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 350.40599999774713,
+        "selective": 249.5335999992676
+      }
+    },
+    {
+      "id": "5ab8287955429934fafe6cfa",
+      "pool_sha256": "acadefce3097e595e9bec73c617aba8a80261943af97e738af78565386228fcd",
+      "selective_first": true,
+      "original": [
+        "John Mulaney",
+        "Michael Che",
+        "John DeBellis"
+      ],
+      "raw": [
+        "John Mulaney",
+        "Michael Che",
+        "John DeBellis"
+      ],
+      "selective": [
+        "John Mulaney",
+        "Michael Che",
+        "John DeBellis"
+      ],
+      "full": [
+        "John Mulaney",
+        "Michael Che",
+        "John DeBellis"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 290.3536000085296,
+        "full": 415.5073000001721
+      }
+    },
+    {
+      "id": "5ae39c0d5542992e3233c439",
+      "pool_sha256": "593ec28b92e622ccb89d23b5d28af85f3d73cbba334afa473ea12b3405b0e548",
+      "selective_first": false,
+      "original": [
+        "3005",
+        "Jay-Z",
+        "Snoop Dogg"
+      ],
+      "raw": [
+        "3005",
+        "Jay-Z",
+        "Snoop Dogg"
+      ],
+      "full": [
+        "3005",
+        "Jay-Z",
+        "Snoop Dogg"
+      ],
+      "selective": [
+        "3005",
+        "Jay-Z",
+        "Snoop Dogg"
+      ],
+      "rescored": 20,
+      "ms": {
+        "full": 428.10829999507405,
+        "selective": 430.4636000015307
+      }
+    },
+    {
+      "id": "5ab44b3055429942dd415f0e",
+      "pool_sha256": "e1734aff319de3f3c3fc39224c0a43046410e0c1c2983d7590615904f28b4390",
+      "selective_first": true,
+      "original": [
+        "Jacques Louis, Comte de Bournon",
+        "Bourbon Restoration",
+        "French Revolution"
+      ],
+      "raw": [
+        "Jacques Louis, Comte de Bournon",
+        "Bourbon Restoration",
+        "French Revolution"
+      ],
+      "selective": [
+        "Jacques Louis, Comte de Bournon",
+        "Bourbon Restoration",
+        "French Revolution"
+      ],
+      "full": [
+        "Jacques Louis, Comte de Bournon",
+        "Bourbon Restoration",
+        "French Revolution"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 588.040100003127,
+        "full": 614.5437999948626
+      }
+    },
+    {
+      "id": "5a8cb525554299653c1aa0f0",
+      "pool_sha256": "5e5ad5615ef26a21ca5db90226fee00880881376011defac867187716f7ef0c2",
+      "selective_first": false,
+      "original": [
+        "Antonio Conte",
+        "2012–13 FC Sion season",
+        "Mircea Lucescu"
+      ],
+      "raw": [
+        "Antonio Conte",
+        "2012–13 FC Sion season",
+        "Mircea Lucescu"
+      ],
+      "full": [
+        "Antonio Conte",
+        "2012–13 FC Sion season",
+        "Mircea Lucescu"
+      ],
+      "selective": [
+        "Antonio Conte",
+        "2012–13 FC Sion season",
+        "Mircea Lucescu"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 295.19069999514613,
+        "selective": 234.11510000005364
+      }
+    },
+    {
+      "id": "5ae6947c55429908198fa639",
+      "pool_sha256": "80859e6ca90776b623e09351a47ce90e898c550075e6d3d9196b49f4361e5ce8",
+      "selective_first": true,
+      "original": [
+        "Mount Crickmer",
+        "Mount Garibaldi",
+        "British Columbia"
+      ],
+      "raw": [
+        "Mount Crickmer",
+        "Mount Garibaldi",
+        "British Columbia"
+      ],
+      "selective": [
+        "Mount Crickmer",
+        "Mount Garibaldi",
+        "British Columbia"
+      ],
+      "full": [
+        "Mount Crickmer",
+        "Mount Garibaldi",
+        "British Columbia"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 339.33149999938905,
+        "full": 533.379699991201
+      }
+    },
+    {
+      "id": "5ae62b8b5542992ae0d1625d",
+      "pool_sha256": "145c731796596330a8edd3d869fcf380ec69615c6e63f05e7850bf8b301590e1",
+      "selective_first": false,
+      "original": [
+        "Matthias Mann",
+        "John Fenn (chemist)",
+        "Thomas Cech"
+      ],
+      "raw": [
+        "Matthias Mann",
+        "John Fenn (chemist)",
+        "Thomas Cech"
+      ],
+      "full": [
+        "Matthias Mann",
+        "John Fenn (chemist)",
+        "Thomas Cech"
+      ],
+      "selective": [
+        "Matthias Mann",
+        "John Fenn (chemist)",
+        "Thomas Cech"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 551.9504999974743,
+        "selective": 483.9868999988539
+      }
+    },
+    {
+      "id": "5abcf982554299114383a1a6",
+      "pool_sha256": "cff47ada36f6bd34715c4228d4f8b04bc6b3be9a1d919b834cfa8f37a25e1afb",
+      "selective_first": true,
+      "original": [
+        "Dampiera",
+        "Acacia",
+        "Dampiera hederacea"
+      ],
+      "raw": [
+        "Dampiera",
+        "Acacia",
+        "Dampiera hederacea"
+      ],
+      "selective": [
+        "Dampiera",
+        "Acacia",
+        "Dampiera hederacea"
+      ],
+      "full": [
+        "Dampiera",
+        "Acacia",
+        "Dampiera hederacea"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 241.1842000001343,
+        "full": 410.54939999594353
+      }
+    },
+    {
+      "id": "5a7ebfd155429930675135d3",
+      "pool_sha256": "b409350ef611017f80f84ac7f9951d8587eb9d9c606daf21b103eb668b597028",
+      "selective_first": false,
+      "original": [
+        "Alexander Graham Bell",
+        "HD-4",
+        "History of AT&amp;T"
+      ],
+      "raw": [
+        "Alexander Graham Bell",
+        "HD-4",
+        "History of AT&amp;T"
+      ],
+      "full": [
+        "Alexander Graham Bell",
+        "HD-4",
+        "History of AT&amp;T"
+      ],
+      "selective": [
+        "Alexander Graham Bell",
+        "HD-4",
+        "History of AT&amp;T"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 443.62059999548364,
+        "selective": 312.66060000052676
+      }
+    },
+    {
+      "id": "5a734e825542994cef4bc529",
+      "pool_sha256": "ecc6267ac59c56631d992fe2b05c6cf96f5e5c5b5d958bccfb13241c194c9380",
+      "selective_first": true,
+      "original": [
+        "X-Men (film)",
+        "Hugh Jackman",
+        "X-Men: The Last Stand"
+      ],
+      "raw": [
+        "X-Men (film)",
+        "Hugh Jackman",
+        "X-Men: The Last Stand"
+      ],
+      "selective": [
+        "X-Men (film)",
+        "Hugh Jackman",
+        "X-Men: The Last Stand"
+      ],
+      "full": [
+        "X-Men (film)",
+        "Hugh Jackman",
+        "X-Men: The Last Stand"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 395.229499990819,
+        "full": 508.1188999902224
+      }
+    },
+    {
+      "id": "5ae2ea2455429928c4239550",
+      "pool_sha256": "14d8575ee56e5d4610951551cc1e35eff2faa60ed7c87d5525f45382dabd066b",
+      "selective_first": false,
+      "original": [
+        "Anita Bose Pfaff",
+        "Emilie Schenkl",
+        "Gandhi family"
+      ],
+      "raw": [
+        "Anita Bose Pfaff",
+        "Emilie Schenkl",
+        "Gandhi family"
+      ],
+      "full": [
+        "Anita Bose Pfaff",
+        "Emilie Schenkl",
+        "Gandhi family"
+      ],
+      "selective": [
+        "Anita Bose Pfaff",
+        "Emilie Schenkl",
+        "Gandhi family"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 448.9552000013646,
+        "selective": 354.4816999929026
+      }
+    },
+    {
+      "id": "5ae415d35542996836b02c3c",
+      "pool_sha256": "5b73f1158b3b0043b2618c7927b2237aa2e96dc2d14f439fc6ce6d59519ec822",
+      "selective_first": true,
+      "original": [
+        "Common (film)",
+        "Reese Witherspoon",
+        "Maggie Smith"
+      ],
+      "raw": [
+        "Common (film)",
+        "Reese Witherspoon",
+        "Maggie Smith"
+      ],
+      "selective": [
+        "Common (film)",
+        "Reese Witherspoon",
+        "Maggie Smith"
+      ],
+      "full": [
+        "Common (film)",
+        "Reese Witherspoon",
+        "Maggie Smith"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 313.9226999919629,
+        "full": 423.70929999742657
+      }
+    },
+    {
+      "id": "5adff3ad55429925eb1afb80",
+      "pool_sha256": "ffb4b73ad9571a2307a733d98ed1504e8c173a84ca8cfd12ea581d1a2882a009",
+      "selective_first": false,
+      "original": [
+        "Jon Garth Murray",
+        "Madalyn Murray O'Hair",
+        "American Atheists"
+      ],
+      "raw": [
+        "Jon Garth Murray",
+        "Madalyn Murray O'Hair",
+        "American Atheists"
+      ],
+      "full": [
+        "Jon Garth Murray",
+        "Madalyn Murray O'Hair",
+        "American Atheists"
+      ],
+      "selective": [
+        "Jon Garth Murray",
+        "Madalyn Murray O'Hair",
+        "American Atheists"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 416.48599998734426,
+        "selective": 278.81210000487044
+      }
+    },
+    {
+      "id": "5ac3ebd85542995c82c4ac93",
+      "pool_sha256": "b5baddcda9dd77c426a9c7294223be6e4d741dfabd7bb357b0c532496fca7cf4",
+      "selective_first": true,
+      "original": [
+        "The Smithereens",
+        "The Breeders",
+        "The Breeders Tour 2014"
+      ],
+      "raw": [
+        "The Smithereens",
+        "The Breeders",
+        "The Breeders Tour 2014"
+      ],
+      "selective": [
+        "The Smithereens",
+        "The Breeders",
+        "The Breeders Tour 2014"
+      ],
+      "full": [
+        "The Smithereens",
+        "The Breeders",
+        "The Breeders Tour 2014"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 281.76270000403747,
+        "full": 357.04839999380056
+      }
+    },
+    {
+      "id": "5a890eb25542993b751ca8fb",
+      "pool_sha256": "7b3098d042943f4e10279226f8828d03004839b46bd255cb7f0b33d7004cb42f",
+      "selective_first": false,
+      "original": [
+        "Kyosuke Himuro",
+        "Wong Ka Kui",
+        "Wong Ka Keung"
+      ],
+      "raw": [
+        "Kyosuke Himuro",
+        "Wong Ka Kui",
+        "Wong Ka Keung"
+      ],
+      "full": [
+        "Kyosuke Himuro",
+        "Wong Ka Kui",
+        "Wong Ka Keung"
+      ],
+      "selective": [
+        "Kyosuke Himuro",
+        "Wong Ka Kui",
+        "Wong Ka Keung"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 385.1215000031516,
+        "selective": 255.8977999869967
+      }
+    },
+    {
+      "id": "5ae2e9fd55429928c423954f",
+      "pool_sha256": "728d93a435ad2e3f4ef91ee0c9d46426caadfcb5c2088b82b34fb72edecb5e45",
+      "selective_first": true,
+      "original": [
+        "Chrissie Hynde",
+        "Doug Fieger",
+        "Martin Chambers"
+      ],
+      "raw": [
+        "Chrissie Hynde",
+        "Doug Fieger",
+        "Martin Chambers"
+      ],
+      "selective": [
+        "Chrissie Hynde",
+        "Doug Fieger",
+        "Martin Chambers"
+      ],
+      "full": [
+        "Chrissie Hynde",
+        "Doug Fieger",
+        "Martin Chambers"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 256.12000000546686,
+        "full": 380.2734000055352
+      }
+    },
+    {
+      "id": "5adddaa15542997dc7907058",
+      "pool_sha256": "80d85adcf962ca738e1c9cd78a3a9673325b7c4ede64f9188a8701730f04d8ce",
+      "selective_first": false,
+      "original": [
+        "Grapico",
+        "Dr Pepper",
+        "Crush (soft drink)"
+      ],
+      "raw": [
+        "Grapico",
+        "Dr Pepper",
+        "Crush (soft drink)"
+      ],
+      "full": [
+        "Grapico",
+        "Dr Pepper",
+        "Crush (soft drink)"
+      ],
+      "selective": [
+        "Grapico",
+        "Dr Pepper",
+        "Crush (soft drink)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 362.8807999921264,
+        "selective": 326.5569999930449
+      }
+    },
+    {
+      "id": "5ac10c135542996f0d89cc61",
+      "pool_sha256": "ef121e62be84e45ff53881f139431bd34690a8e0766a65686db7836296652a69",
+      "selective_first": true,
+      "original": [
+        "Franzi",
+        "Gucci",
+        "Kering"
+      ],
+      "raw": [
+        "Franzi",
+        "Gucci",
+        "Kering"
+      ],
+      "selective": [
+        "Franzi",
+        "Gucci",
+        "Kering"
+      ],
+      "full": [
+        "Franzi",
+        "Gucci",
+        "Kering"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 323.9837000000989,
+        "full": 474.0216999925906
+      }
+    },
+    {
+      "id": "5a8ce7925542996e8ac88b3c",
+      "pool_sha256": "40cc7e90274354561006a5775018adb3fc9b66011a8ec2568f29c3b08c7bf56c",
+      "selective_first": false,
+      "original": [
+        "Union County Speedway",
+        "Speedway Grand Prix of New Zealand",
+        "New Hampshire Motor Speedway"
+      ],
+      "raw": [
+        "Union County Speedway",
+        "Speedway Grand Prix of New Zealand",
+        "New Hampshire Motor Speedway"
+      ],
+      "full": [
+        "Union County Speedway",
+        "Speedway Grand Prix of New Zealand",
+        "New Hampshire Motor Speedway"
+      ],
+      "selective": [
+        "Union County Speedway",
+        "Speedway Grand Prix of New Zealand",
+        "New Hampshire Motor Speedway"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 396.2984999961918,
+        "selective": 358.61639998620376
+      }
+    },
+    {
+      "id": "5ae0e0cb5542990adbacf6a0",
+      "pool_sha256": "f2661882fcf503e08548e37021f08c75b4924387803980136f5753f6e578e181",
+      "selective_first": true,
+      "original": [
+        "Jeremiah Porter",
+        "David Dixon Porter",
+        "James W. Porter II"
+      ],
+      "raw": [
+        "Jeremiah Porter",
+        "David Dixon Porter",
+        "James W. Porter II"
+      ],
+      "selective": [
+        "Jeremiah Porter",
+        "David Dixon Porter",
+        "James W. Porter II"
+      ],
+      "full": [
+        "Jeremiah Porter",
+        "David Dixon Porter",
+        "James W. Porter II"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 279.73009999550413,
+        "full": 311.4242000010563
+      }
+    },
+    {
+      "id": "5adfae0a554299025d62a33b",
+      "pool_sha256": "a2c98e71caa5c46d6988c43bb8b88e6e76dc23b90618d93203bd7d1cc59cf68f",
+      "selective_first": false,
+      "original": [
+        "Carlos Valderrama",
+        "2012 South American Footballer of the Year",
+        "2013 South American Footballer of the Year"
+      ],
+      "raw": [
+        "Carlos Valderrama",
+        "2012 South American Footballer of the Year",
+        "2013 South American Footballer of the Year"
+      ],
+      "full": [
+        "Carlos Valderrama",
+        "2012 South American Footballer of the Year",
+        "2013 South American Footballer of the Year"
+      ],
+      "selective": [
+        "Carlos Valderrama",
+        "2012 South American Footballer of the Year",
+        "2013 South American Footballer of the Year"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 405.9283999959007,
+        "selective": 259.0365999931237
+      }
+    },
+    {
+      "id": "5ac1787e5542994d76dcce53",
+      "pool_sha256": "d9d5fb0d7e609fdc2be288cd6b4e935293da355f3c4c502df6a11bb7096d68cb",
+      "selective_first": true,
+      "original": [
+        "Jim McDowell",
+        "University of South Australia",
+        "South Australia"
+      ],
+      "raw": [
+        "Jim McDowell",
+        "University of South Australia",
+        "South Australia"
+      ],
+      "selective": [
+        "Jim McDowell",
+        "University of South Australia",
+        "South Australia"
+      ],
+      "full": [
+        "Jim McDowell",
+        "University of South Australia",
+        "South Australia"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 291.08960001030937,
+        "full": 372.80230000033043
+      }
+    },
+    {
+      "id": "5a886bbf554299206df2b260",
+      "pool_sha256": "9a92c7f1cddc3bd7c1b63d23da0dc2b0288d2256ab4d0867b371d82f1fbc852e",
+      "selective_first": false,
+      "original": [
+        "2017 Los Angeles Chargers season",
+        "Anthony Lynn",
+        "2017 Oakland Raiders season"
+      ],
+      "raw": [
+        "2017 Los Angeles Chargers season",
+        "Anthony Lynn",
+        "2017 Oakland Raiders season"
+      ],
+      "full": [
+        "2017 Los Angeles Chargers season",
+        "Anthony Lynn",
+        "2017 Oakland Raiders season"
+      ],
+      "selective": [
+        "2017 Los Angeles Chargers season",
+        "Anthony Lynn",
+        "2017 Oakland Raiders season"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 523.396300006425,
+        "selective": 341.7652000061935
+      }
+    },
+    {
+      "id": "5a88796c554299206df2b2ab",
+      "pool_sha256": "304b62fcb92a64407f4515b71df0f8b12a6600574773183726f6cc2886e1ff0b",
+      "selective_first": true,
+      "original": [
+        "Vogue (magazine)",
+        "Glamour (magazine)",
+        "Glamour (presentation)"
+      ],
+      "raw": [
+        "Vogue (magazine)",
+        "Glamour (magazine)",
+        "Glamour (presentation)"
+      ],
+      "selective": [
+        "Vogue (magazine)",
+        "Glamour (magazine)",
+        "Glamour (presentation)"
+      ],
+      "full": [
+        "Vogue (magazine)",
+        "Glamour (magazine)",
+        "Glamour (presentation)"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 217.19180000945926,
+        "full": 348.2545000006212
+      }
+    },
+    {
+      "id": "5a8885e4554299206df2b2e5",
+      "pool_sha256": "d47aa542d311b110eed902574cc31746bd501b025b78d5d5bf07a3d56878cfe9",
+      "selective_first": false,
+      "original": [
+        "Krishnan–Panju",
+        "Randal Kleiser",
+        "Man-Mauji"
+      ],
+      "raw": [
+        "Krishnan–Panju",
+        "Randal Kleiser",
+        "Man-Mauji"
+      ],
+      "full": [
+        "Krishnan–Panju",
+        "Randal Kleiser",
+        "Man-Mauji"
+      ],
+      "selective": [
+        "Krishnan–Panju",
+        "Randal Kleiser",
+        "Man-Mauji"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 291.6514999960782,
+        "selective": 182.40910000167787
+      }
+    },
+    {
+      "id": "5abbd1115542993f40c73bb2",
+      "pool_sha256": "8933dc14469990741bd3ee0ff763cbdadf8b07e757ec9d3bd0ec98db48bbe90e",
+      "selective_first": true,
+      "original": [
+        "Jaguar Land Rover",
+        "Jaguar Cars",
+        "Renault Nissan Automotive India Private Limited"
+      ],
+      "raw": [
+        "Jaguar Land Rover",
+        "Jaguar Cars",
+        "Renault Nissan Automotive India Private Limited"
+      ],
+      "selective": [
+        "Jaguar Land Rover",
+        "Jaguar Cars",
+        "Renault Nissan Automotive India Private Limited"
+      ],
+      "full": [
+        "Jaguar Land Rover",
+        "Jaguar Cars",
+        "Renault Nissan Automotive India Private Limited"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 300.9882999904221,
+        "full": 388.2850999943912
+      }
+    },
+    {
+      "id": "5adce09f5542994ed6169c13",
+      "pool_sha256": "56b75c509a8847a5325f00f97b2cff2255c82ab59910fd062b9e3a0429939a49",
+      "selective_first": false,
+      "original": [
+        "1969 (film)",
+        "Robert Kennedy Remembered",
+        "Last Summer"
+      ],
+      "raw": [
+        "1969 (film)",
+        "Robert Kennedy Remembered",
+        "Last Summer"
+      ],
+      "full": [
+        "1969 (film)",
+        "Robert Kennedy Remembered",
+        "Last Summer"
+      ],
+      "selective": [
+        "1969 (film)",
+        "Robert Kennedy Remembered",
+        "Last Summer"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 331.43930000369437,
+        "selective": 237.89699999906588
+      }
+    },
+    {
+      "id": "5abff61b5542994516f4554f",
+      "pool_sha256": "accbb21eb8af545f158b51622a0c90348e0c995844f2f6c279ada5b8dc1879d2",
+      "selective_first": true,
+      "original": [
+        "Jutland",
+        "Northern Germany",
+        "Geography of Denmark"
+      ],
+      "raw": [
+        "Jutland",
+        "Northern Germany",
+        "Geography of Denmark"
+      ],
+      "selective": [
+        "Jutland",
+        "Northern Germany",
+        "Geography of Denmark"
+      ],
+      "full": [
+        "Jutland",
+        "Northern Germany",
+        "Geography of Denmark"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 279.4088999944506,
+        "full": 402.1276999992551
+      }
+    },
+    {
+      "id": "5a862ec955429960ec39b646",
+      "pool_sha256": "00a88dd47e8596905cab67ff5882af956361a3f6456ca591244f486d9c573110",
+      "selective_first": false,
+      "original": [
+        "F. Richard Jones",
+        "Rémi Lange",
+        "Richard Jones (British diplomat)"
+      ],
+      "raw": [
+        "F. Richard Jones",
+        "Rémi Lange",
+        "Richard Jones (British diplomat)"
+      ],
+      "full": [
+        "F. Richard Jones",
+        "Rémi Lange",
+        "Richard Jones (British diplomat)"
+      ],
+      "selective": [
+        "F. Richard Jones",
+        "Rémi Lange",
+        "Richard Jones (British diplomat)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 274.77109999745153,
+        "selective": 234.3234999862034
+      }
+    },
+    {
+      "id": "5a8dbe13554299441c6ba07e",
+      "pool_sha256": "bb823292f763f8fc39fb53a4af77559a30efe2ffd54ce30c2d3b2bcde2a87176",
+      "selective_first": true,
+      "original": [
+        "Logie Awards of 2007",
+        "Logie Awards",
+        "Logie Awards of 2004"
+      ],
+      "raw": [
+        "Logie Awards of 2007",
+        "Logie Awards",
+        "Logie Awards of 1997"
+      ],
+      "selective": [
+        "Logie Awards of 2007",
+        "Logie Awards",
+        "Logie Awards of 2004"
+      ],
+      "full": [
+        "Logie Awards of 2007",
+        "Logie Awards",
+        "Logie Awards of 2004"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 285.7637999986764,
+        "full": 401.34650000254624
+      }
+    },
+    {
+      "id": "5addeec75542997dc79070c2",
+      "pool_sha256": "d86d5ff372ceec187998dfd41253403eec885547f484f572d6d7275ac625c477",
+      "selective_first": false,
+      "original": [
+        "Stella Artois",
+        "Anheuser-Busch InBev",
+        "Anheuser-Busch"
+      ],
+      "raw": [
+        "Stella Artois",
+        "Anheuser-Busch InBev",
+        "Anheuser-Busch"
+      ],
+      "full": [
+        "Stella Artois",
+        "Anheuser-Busch InBev",
+        "Anheuser-Busch"
+      ],
+      "selective": [
+        "Stella Artois",
+        "Anheuser-Busch InBev",
+        "Anheuser-Busch"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 491.3228999939747,
+        "selective": 358.25189999013674
+      }
+    },
+    {
+      "id": "5ab2d4ce55429916697740f8",
+      "pool_sha256": "55f096527185b355b61c30e158e70c14af9747c7dd60b4dee6d923d8354ee8cd",
+      "selective_first": true,
+      "original": [
+        "March on the Drina",
+        "Josip Broz Tito",
+        "Čakr-paša"
+      ],
+      "raw": [
+        "March on the Drina",
+        "Josip Broz Tito",
+        "Čakr-paša"
+      ],
+      "selective": [
+        "March on the Drina",
+        "Josip Broz Tito",
+        "Čakr-paša"
+      ],
+      "full": [
+        "March on the Drina",
+        "Josip Broz Tito",
+        "Čakr-paša"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 451.6336999949999,
+        "full": 513.5606999974698
+      }
+    },
+    {
+      "id": "5a7141f75542994082a3e710",
+      "pool_sha256": "298551e1c85996e3b7e0cc81213fdc5d8ca0fe258f63d22f486587da2ffbdce3",
+      "selective_first": false,
+      "original": [
+        "The Supervet",
+        "Donald Sinclair (veterinary surgeon)",
+        "All Creatures Great and Small (TV series)"
+      ],
+      "raw": [
+        "The Supervet",
+        "Donald Sinclair (veterinary surgeon)",
+        "All Creatures Great and Small (TV series)"
+      ],
+      "full": [
+        "The Supervet",
+        "Donald Sinclair (veterinary surgeon)",
+        "All Creatures Great and Small (TV series)"
+      ],
+      "selective": [
+        "The Supervet",
+        "Donald Sinclair (veterinary surgeon)",
+        "All Creatures Great and Small (TV series)"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 409.8630999942543,
+        "selective": 282.8808000049321
+      }
+    },
+    {
+      "id": "5ab6c1de554299710c8d1f4d",
+      "pool_sha256": "9a8220c6a8ef2ce27c072e88bd2f2c96c356e755d4208b41a6bf96a971458635",
+      "selective_first": true,
+      "original": [
+        "Joan Collins",
+        "Joan of Lorraine",
+        "Jackie Collins"
+      ],
+      "raw": [
+        "Joan Collins",
+        "Joan of Lorraine",
+        "Jackie Collins"
+      ],
+      "selective": [
+        "Joan Collins",
+        "Joan of Lorraine",
+        "Jackie Collins"
+      ],
+      "full": [
+        "Joan Collins",
+        "Joan of Lorraine",
+        "Jackie Collins"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 318.4118000062881,
+        "full": 350.81869999703486
+      }
+    },
+    {
+      "id": "5a80aeb6554299485f5986b1",
+      "pool_sha256": "825d12b9ff99697c441d696068af0ffb466d81fc49ab81812dd38a0bb2f62960",
+      "selective_first": false,
+      "original": [
+        "The Epiphany of Glenn Jones",
+        "Glenn Jones (guitarist)",
+        "George Jones"
+      ],
+      "raw": [
+        "The Epiphany of Glenn Jones",
+        "Glenn Jones (guitarist)",
+        "George Jones"
+      ],
+      "full": [
+        "The Epiphany of Glenn Jones",
+        "Glenn Jones (guitarist)",
+        "George Jones"
+      ],
+      "selective": [
+        "The Epiphany of Glenn Jones",
+        "Glenn Jones (guitarist)",
+        "George Jones"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 423.4276999923168,
+        "selective": 271.0597000113921
+      }
+    },
+    {
+      "id": "5a821d2e55429903bc27ba3d",
+      "pool_sha256": "48a896750b03428a68669ef883ceee49a6bd0dab5328bf39b5f6f1230db49b1d",
+      "selective_first": true,
+      "original": [
+        "John S. McCain Sr.",
+        "Fleet admiral (United States)",
+        "Ben Moreell"
+      ],
+      "raw": [
+        "John S. McCain Sr.",
+        "Fleet admiral (United States)",
+        "Ben Moreell"
+      ],
+      "selective": [
+        "John S. McCain Sr.",
+        "Fleet admiral (United States)",
+        "Ben Moreell"
+      ],
+      "full": [
+        "John S. McCain Sr.",
+        "Fleet admiral (United States)",
+        "Ben Moreell"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 289.59660000691656,
+        "full": 358.27700000663754
+      }
+    },
+    {
+      "id": "5ae22a915542996483e6491a",
+      "pool_sha256": "35d3658e12c291e77b46e16753e8230df8937ba0664af254c69e2d657bfc26cf",
+      "selective_first": false,
+      "original": [
+        "Yoon Jin-seo",
+        "Secret Love (2010 film)",
+        "Yoo Ji-tae"
+      ],
+      "raw": [
+        "Yoon Jin-seo",
+        "Secret Love (2010 film)",
+        "Yoo Ji-tae"
+      ],
+      "full": [
+        "Yoon Jin-seo",
+        "Secret Love (2010 film)",
+        "Yoo Ji-tae"
+      ],
+      "selective": [
+        "Yoon Jin-seo",
+        "Secret Love (2010 film)",
+        "Yoo Ji-tae"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 396.9073999905959,
+        "selective": 265.34220000030473
+      }
+    },
+    {
+      "id": "5a8d7f9f55429941ae14dfe1",
+      "pool_sha256": "0dedf28c573c2614a893b00b2ae5aca828d7ddf739d3c506d4cc80c2dc2718e4",
+      "selective_first": true,
+      "original": [
+        "Sarah Bettens",
+        "Neil Turbin",
+        "K's Choice"
+      ],
+      "raw": [
+        "Sarah Bettens",
+        "Neil Turbin",
+        "K's Choice"
+      ],
+      "selective": [
+        "Sarah Bettens",
+        "Neil Turbin",
+        "K's Choice"
+      ],
+      "full": [
+        "Sarah Bettens",
+        "Neil Turbin",
+        "K's Choice"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 302.29020000842866,
+        "full": 450.07439999608323
+      }
+    },
+    {
+      "id": "5ae6de185542996d980e7ca2",
+      "pool_sha256": "936ad9dd895a2600490c6cbc9e890aab50fe54d011c9170421f75383afa48488",
+      "selective_first": false,
+      "original": [
+        "Bach 2: Basics",
+        "Foo Fighters",
+        "Nirvana (band)"
+      ],
+      "raw": [
+        "Bach 2: Basics",
+        "Foo Fighters",
+        "Nirvana (band)"
+      ],
+      "full": [
+        "Bach 2: Basics",
+        "Foo Fighters",
+        "Nirvana (band)"
+      ],
+      "selective": [
+        "Bach 2: Basics",
+        "Foo Fighters",
+        "Nirvana (band)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 420.49520000000484,
+        "selective": 353.0068999971263
+      }
+    },
+    {
+      "id": "5a87814b5542993e715abf8c",
+      "pool_sha256": "597be65f4f53f5dbd4ccbb9b063b6f17472ef4e4c0ca4b56a3ce8d8612779ee8",
+      "selective_first": true,
+      "original": [
+        "National University of Singapore",
+        "Presbyterian University College",
+        "National University of Singapore Faculty of Law"
+      ],
+      "raw": [
+        "National University of Singapore",
+        "Presbyterian University College",
+        "National University of Singapore Faculty of Law"
+      ],
+      "selective": [
+        "National University of Singapore",
+        "Presbyterian University College",
+        "National University of Singapore Faculty of Law"
+      ],
+      "full": [
+        "National University of Singapore",
+        "Presbyterian University College",
+        "National University of Singapore Faculty of Law"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 313.72850001207553,
+        "full": 391.86350000090897
+      }
+    },
+    {
+      "id": "5abadc055542996606241643",
+      "pool_sha256": "4eece29d1facbd985673da4d40726064d8332daf86b6daa32f868dc00774f72e",
+      "selective_first": false,
+      "original": [
+        "Tom Chambers (actor)",
+        "Flavia Cacace",
+        "AJ Pritchard"
+      ],
+      "raw": [
+        "Tom Chambers (actor)",
+        "Flavia Cacace",
+        "AJ Pritchard"
+      ],
+      "full": [
+        "Tom Chambers (actor)",
+        "Flavia Cacace",
+        "AJ Pritchard"
+      ],
+      "selective": [
+        "Tom Chambers (actor)",
+        "Flavia Cacace",
+        "AJ Pritchard"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 399.0040000062436,
+        "selective": 310.6056999968132
+      }
+    },
+    {
+      "id": "5a7157015542994082a3e7ec",
+      "pool_sha256": "a4097e287e4feb69348cc334f8bec650b93ea6ce33ce248f14365f0a241612a8",
+      "selective_first": true,
+      "original": [
+        "Friends",
+        "Lauren Tom",
+        "Amy Wong"
+      ],
+      "raw": [
+        "Friends",
+        "Lauren Tom",
+        "Amy Wong"
+      ],
+      "selective": [
+        "Friends",
+        "Lauren Tom",
+        "Amy Wong"
+      ],
+      "full": [
+        "Friends",
+        "Lauren Tom",
+        "Amy Wong"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 443.6439999990398,
+        "full": 492.30149999493733
+      }
+    },
+    {
+      "id": "5ae66a425542992ae0d1633c",
+      "pool_sha256": "40ed877e1a84d1e970dc2d574cf78812b03c0d68e616f9cbea4a945d31692db1",
+      "selective_first": false,
+      "original": [
+        "Gerry Sikorski",
+        "New York's 10th congressional district",
+        "New York's 21st congressional district"
+      ],
+      "raw": [
+        "Gerry Sikorski",
+        "New York's 10th congressional district",
+        "New York's 21st congressional district"
+      ],
+      "full": [
+        "Gerry Sikorski",
+        "New York's 10th congressional district",
+        "New York's 21st congressional district"
+      ],
+      "selective": [
+        "Gerry Sikorski",
+        "New York's 10th congressional district",
+        "New York's 21st congressional district"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 335.40460000222083,
+        "selective": 297.6580999966245
+      }
+    },
+    {
+      "id": "5ae58af35542993aec5ec1b7",
+      "pool_sha256": "30ee0f173f9af1f6b48c1ce4d95ea45eddb4f88285b54fa5cf29a3abc4caee86",
+      "selective_first": true,
+      "original": [
+        "Andrea Riseborough",
+        "Black Rock (2012 film)",
+        "Liberal Arts (film)"
+      ],
+      "raw": [
+        "Andrea Riseborough",
+        "Black Rock (2012 film)",
+        "Liberal Arts (film)"
+      ],
+      "selective": [
+        "Andrea Riseborough",
+        "Black Rock (2012 film)",
+        "Liberal Arts (film)"
+      ],
+      "full": [
+        "Andrea Riseborough",
+        "Black Rock (2012 film)",
+        "Liberal Arts (film)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 330.4900000075577,
+        "full": 372.36809999740217
+      }
+    },
+    {
+      "id": "5a82f82755429954d2e2ebd9",
+      "pool_sha256": "bff80d73ad6285c10f2535c8b3d781945a93dcd3ca381a97a3a8e025b09c5c51",
+      "selective_first": false,
+      "original": [
+        "Corby (UK Parliament constituency)",
+        "Halifax (UK Parliament constituency)",
+        "Wells (UK Parliament constituency)"
+      ],
+      "raw": [
+        "Corby (UK Parliament constituency)",
+        "Halifax (UK Parliament constituency)",
+        "Wells (UK Parliament constituency)"
+      ],
+      "full": [
+        "Corby (UK Parliament constituency)",
+        "Halifax (UK Parliament constituency)",
+        "Wells (UK Parliament constituency)"
+      ],
+      "selective": [
+        "Corby (UK Parliament constituency)",
+        "Halifax (UK Parliament constituency)",
+        "Wells (UK Parliament constituency)"
+      ],
+      "rescored": 12,
+      "ms": {
+        "full": 359.3893999932334,
+        "selective": 225.54030000173952
+      }
+    },
+    {
+      "id": "5ae2cdc65542992decbdcdb8",
+      "pool_sha256": "5d98fb53f9034a0043d901b45e620545c188c1d7ced521579bc6f8e7eadd1d9b",
+      "selective_first": true,
+      "original": [
+        "Bob Kane",
+        "Batman",
+        "Joker (character)"
+      ],
+      "raw": [
+        "Bob Kane",
+        "Batman",
+        "Joker (character)"
+      ],
+      "selective": [
+        "Bob Kane",
+        "Batman",
+        "Joker (character)"
+      ],
+      "full": [
+        "Bob Kane",
+        "Batman",
+        "Joker (character)"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 246.4761000010185,
+        "full": 348.5672999959206
+      }
+    },
+    {
+      "id": "5a79cba55542994f819ef0a3",
+      "pool_sha256": "5b0dc1e8ba35d933aba8e86f1c3d6d0506ba364ad905406386c526b18ec66ea7",
+      "selective_first": false,
+      "original": [
+        "Capital One",
+        "Pentagon Federal Credit Union",
+        "Cardinal Bank"
+      ],
+      "raw": [
+        "Capital One",
+        "Pentagon Federal Credit Union",
+        "Cardinal Bank"
+      ],
+      "full": [
+        "Capital One",
+        "Pentagon Federal Credit Union",
+        "Cardinal Bank"
+      ],
+      "selective": [
+        "Capital One",
+        "Pentagon Federal Credit Union",
+        "Cardinal Bank"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 350.4244000068866,
+        "selective": 316.81980000576004
+      }
+    },
+    {
+      "id": "5ac14a8655429964131be1a0",
+      "pool_sha256": "d78a012ff826c306674872df48ba91813b347121e767ff4df66fd7d58615d64c",
+      "selective_first": true,
+      "original": [
+        "If You Give a Mouse a Cookie",
+        "Laura Numeroff",
+        "Felicia Bond"
+      ],
+      "raw": [
+        "If You Give a Mouse a Cookie",
+        "Laura Numeroff",
+        "Felicia Bond"
+      ],
+      "selective": [
+        "If You Give a Mouse a Cookie",
+        "Laura Numeroff",
+        "Felicia Bond"
+      ],
+      "full": [
+        "If You Give a Mouse a Cookie",
+        "Laura Numeroff",
+        "Felicia Bond"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 216.48089999507647,
+        "full": 344.81350000714883
+      }
+    },
+    {
+      "id": "5ae10b72554299422ee995df",
+      "pool_sha256": "a5471f89502fcfc5936207e4989e2c6e82b57aa33953b2e4c3c7a6b6121dcfce",
+      "selective_first": false,
+      "original": [
+        "Partition Sejm",
+        "Commission of National Education",
+        "Ministry of Education"
+      ],
+      "raw": [
+        "Partition Sejm",
+        "Commission of National Education",
+        "Ministry of Education"
+      ],
+      "full": [
+        "Partition Sejm",
+        "Commission of National Education",
+        "Ministry of Education"
+      ],
+      "selective": [
+        "Partition Sejm",
+        "Commission of National Education",
+        "Ministry of Education"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 402.05340000102296,
+        "selective": 244.95910000405274
+      }
+    },
+    {
+      "id": "5a7e244f55429965cec5ea98",
+      "pool_sha256": "fed03307afa76c96e75b9cf6a4894040515ad7db4db91ad60a8e18f582b850ce",
+      "selective_first": true,
+      "original": [
+        "J. W. Eddy",
+        "One California Plaza",
+        "Bunker Hill, Los Angeles"
+      ],
+      "raw": [
+        "J. W. Eddy",
+        "One California Plaza",
+        "Bunker Hill, Los Angeles"
+      ],
+      "selective": [
+        "J. W. Eddy",
+        "One California Plaza",
+        "Bunker Hill, Los Angeles"
+      ],
+      "full": [
+        "J. W. Eddy",
+        "One California Plaza",
+        "Bunker Hill, Los Angeles"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 233.70129999238998,
+        "full": 370.63799999305047
+      }
+    },
+    {
+      "id": "5ab68589554299710c8d1ebf",
+      "pool_sha256": "5f8d76df7bab89ae0aa8a0b0deadc0f822cbd4c53b0a2d9963b887865c3c0eee",
+      "selective_first": false,
+      "original": [
+        "Arijit Singh",
+        "Muskurane",
+        "CityLights (2014 film)"
+      ],
+      "raw": [
+        "Arijit Singh",
+        "Muskurane",
+        "CityLights (2014 film)"
+      ],
+      "full": [
+        "Arijit Singh",
+        "Muskurane",
+        "CityLights (2014 film)"
+      ],
+      "selective": [
+        "Arijit Singh",
+        "Muskurane",
+        "CityLights (2014 film)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 371.5752000134671,
+        "selective": 322.53340000170283
+      }
+    },
+    {
+      "id": "5a79e1aa5542994bb9457121",
+      "pool_sha256": "9ab79b1c66cfe09145318102bf70a1c2747b62011fbe6ed7370ad5b98717854d",
+      "selective_first": true,
+      "original": [
+        "Meredith Scott Lynn",
+        "Texas Southern University",
+        "Acadiana High School"
+      ],
+      "raw": [
+        "Meredith Scott Lynn",
+        "Texas Southern University",
+        "Lynn University"
+      ],
+      "selective": [
+        "Meredith Scott Lynn",
+        "Texas Southern University",
+        "Acadiana High School"
+      ],
+      "full": [
+        "Meredith Scott Lynn",
+        "Texas Southern University",
+        "Acadiana High School"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 256.4580000034766,
+        "full": 358.97049999039154
+      }
+    },
+    {
+      "id": "5adfb4905542995ec70e907b",
+      "pool_sha256": "55ea322ba4428f2b0381d3da0a5b18ee13ddf7af311f6767a9dc7945248d7b5b",
+      "selective_first": false,
+      "original": [
+        "Inger!",
+        "Steve Jobs",
+        "Jeff Bezos"
+      ],
+      "raw": [
+        "Inger!",
+        "Steve Jobs",
+        "Jeff Bezos"
+      ],
+      "full": [
+        "Inger!",
+        "Steve Jobs",
+        "Jeff Bezos"
+      ],
+      "selective": [
+        "Inger!",
+        "Steve Jobs",
+        "Jeff Bezos"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 349.2206999944756,
+        "selective": 311.1384000076214
+      }
+    },
+    {
+      "id": "5a8e35755542995085b373db",
+      "pool_sha256": "421ba7d50c439acee65476e1145aaca661911e713bb0044231c8ef0fd37bc1dd",
+      "selective_first": true,
+      "original": [
+        "Adam Smoluk",
+        "Hrafn Gunnlaugsson",
+        "The Sacred Mound"
+      ],
+      "raw": [
+        "Adam Smoluk",
+        "Hrafn Gunnlaugsson",
+        "The Sacred Mound"
+      ],
+      "selective": [
+        "Adam Smoluk",
+        "Hrafn Gunnlaugsson",
+        "The Sacred Mound"
+      ],
+      "full": [
+        "Adam Smoluk",
+        "Hrafn Gunnlaugsson",
+        "The Sacred Mound"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 287.46740000497084,
+        "full": 347.18109999084845
+      }
+    },
+    {
+      "id": "5a81df94554299676cceb123",
+      "pool_sha256": "4041457cadebbc8df552c662b87e7f1ba1505a4e44b13a78b70491b559503d66",
+      "selective_first": false,
+      "original": [
+        "Midway Glacier",
+        "Jutland Glacier",
+        "Battle of Midway"
+      ],
+      "raw": [
+        "Midway Glacier",
+        "Jutland Glacier",
+        "Battle of Midway"
+      ],
+      "full": [
+        "Midway Glacier",
+        "Jutland Glacier",
+        "Battle of Midway"
+      ],
+      "selective": [
+        "Midway Glacier",
+        "Jutland Glacier",
+        "Battle of Midway"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 387.9873999976553,
+        "selective": 259.46649999241345
+      }
+    },
+    {
+      "id": "5a824a145542990a1d231f90",
+      "pool_sha256": "6f12005600bd304896960c4ef3bc3ffb5c39f53afd67c5f9fa50ab426d831993",
+      "selective_first": true,
+      "original": [
+        "Bergen Arches",
+        "Geneva",
+        "Jersey City, New Jersey"
+      ],
+      "raw": [
+        "Bergen Arches",
+        "Geneva",
+        "Jersey City, New Jersey"
+      ],
+      "selective": [
+        "Bergen Arches",
+        "Geneva",
+        "Jersey City, New Jersey"
+      ],
+      "full": [
+        "Bergen Arches",
+        "Geneva",
+        "Jersey City, New Jersey"
+      ],
+      "rescored": 12,
+      "ms": {
+        "selective": 310.9645999938948,
+        "full": 399.8520000022836
+      }
+    },
+    {
+      "id": "5ab92929554299753720f761",
+      "pool_sha256": "433189de4be12d9924cff7da84b7a0dbfdffd8cfc9e6b89b3085d0b2d7f035b4",
+      "selective_first": false,
+      "original": [
+        "Jordan, Montana",
+        "Garfield County, Montana",
+        "Brusett, Montana"
+      ],
+      "raw": [
+        "Jordan, Montana",
+        "Garfield County, Montana",
+        "Brusett, Montana"
+      ],
+      "full": [
+        "Jordan, Montana",
+        "Garfield County, Montana",
+        "Brusett, Montana"
+      ],
+      "selective": [
+        "Jordan, Montana",
+        "Garfield County, Montana",
+        "Brusett, Montana"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 317.0126000040909,
+        "selective": 213.1336000020383
+      }
+    },
+    {
+      "id": "5a7545975542996c70cfaed2",
+      "pool_sha256": "abdb986d1de4b93c57645476df6c72262c933b53481a71d4b9d8eeaca2a25bc3",
+      "selective_first": true,
+      "original": [
+        "Hotel Mumbai",
+        "Nazanin Boniadi",
+        "Four Seasons Hotel Mumbai"
+      ],
+      "raw": [
+        "Hotel Mumbai",
+        "Nazanin Boniadi",
+        "Four Seasons Hotel Mumbai"
+      ],
+      "selective": [
+        "Hotel Mumbai",
+        "Nazanin Boniadi",
+        "Four Seasons Hotel Mumbai"
+      ],
+      "full": [
+        "Hotel Mumbai",
+        "Nazanin Boniadi",
+        "Four Seasons Hotel Mumbai"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 246.15209999319632,
+        "full": 279.058600004646
+      }
+    },
+    {
+      "id": "5ae163655542997b2ef7d1c4",
+      "pool_sha256": "7f321b22b4df2a271da4b8c38c87f3d666a99dce468565347e66fd4fd42373b3",
+      "selective_first": false,
+      "original": [
+        "Sweet Freedom (Michael McDonald album)",
+        "Sweet Freedom",
+        "Jack Maness"
+      ],
+      "raw": [
+        "Sweet Freedom (Michael McDonald album)",
+        "Sweet Freedom",
+        "Meade Skelton (singer)"
+      ],
+      "full": [
+        "Sweet Freedom (Michael McDonald album)",
+        "Sweet Freedom",
+        "Jack Maness"
+      ],
+      "selective": [
+        "Sweet Freedom (Michael McDonald album)",
+        "Sweet Freedom",
+        "Jack Maness"
+      ],
+      "rescored": 8,
+      "ms": {
+        "full": 400.45039998949505,
+        "selective": 290.466499995091
+      }
+    },
+    {
+      "id": "5ae69d895542991bbc976151",
+      "pool_sha256": "9949a79994bc08256b6a7f96d63315a4340d87d808672a6800ded9de09c59957",
+      "selective_first": true,
+      "original": [
+        "My Stroke of Insight",
+        "Ray Kurzweil",
+        "Ernest Hemingway"
+      ],
+      "raw": [
+        "My Stroke of Insight",
+        "Ray Kurzweil",
+        "Ernest Hemingway"
+      ],
+      "selective": [
+        "My Stroke of Insight",
+        "Ray Kurzweil",
+        "Ernest Hemingway"
+      ],
+      "full": [
+        "My Stroke of Insight",
+        "Ray Kurzweil",
+        "Ernest Hemingway"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 357.9415999993216,
+        "full": 403.75579999818
+      }
+    },
+    {
+      "id": "5ac499945542996feb3fe904",
+      "pool_sha256": "b1c0dac0ba379df9428c4083d53b67cda83b25a3899d88a4a97325366f535870",
+      "selective_first": false,
+      "original": [
+        "Alexander Ellis III",
+        "Alexander Young (musician)",
+        "George Alexander (actor)"
+      ],
+      "raw": [
+        "Alexander Ellis III",
+        "Alexander Young (musician)",
+        "George Alexander (actor)"
+      ],
+      "full": [
+        "Alexander Ellis III",
+        "Alexander Young (musician)",
+        "George Alexander (actor)"
+      ],
+      "selective": [
+        "Alexander Ellis III",
+        "Alexander Young (musician)",
+        "George Alexander (actor)"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 244.66829998709727,
+        "selective": 196.98849999986123
+      }
+    },
+    {
+      "id": "5a85a7c95542991dd0999e7a",
+      "pool_sha256": "14459f2a270fb74d15d43a656ccacad331265b51ee627526c6264fdc3cd3b96f",
+      "selective_first": true,
+      "original": [
+        "Danfoss",
+        "Mads Clausen",
+        "Jørgen Mads Clausen"
+      ],
+      "raw": [
+        "Danfoss",
+        "Mads Clausen",
+        "Jørgen Mads Clausen"
+      ],
+      "selective": [
+        "Danfoss",
+        "Mads Clausen",
+        "Jørgen Mads Clausen"
+      ],
+      "full": [
+        "Danfoss",
+        "Mads Clausen",
+        "Jørgen Mads Clausen"
+      ],
+      "rescored": 8,
+      "ms": {
+        "selective": 307.92280001332983,
+        "full": 455.8802000101423
+      }
+    },
+    {
+      "id": "5adcd48b5542994d58a2f6ee",
+      "pool_sha256": "988b4552b36b1eff724f5de35aed4fb601f5dcd5e5fbff61fd76057bf1654f9f",
+      "selective_first": false,
+      "original": [
+        "Wuhu",
+        "Lincang",
+        "WUHU"
+      ],
+      "raw": [
+        "Wuhu",
+        "Lincang",
+        "WUHU"
+      ],
+      "full": [
+        "Wuhu",
+        "Lincang",
+        "WUHU"
+      ],
+      "selective": [
+        "Wuhu",
+        "Lincang",
+        "WUHU"
+      ],
+      "rescored": 16,
+      "ms": {
+        "full": 334.4811999995727,
+        "selective": 282.9122999974061
+      }
+    },
+    {
+      "id": "5a87445555429960ec39b781",
+      "pool_sha256": "b0425078b6c61a5aa621cc0785f01eb11427b376764b95760de605830ea389e4",
+      "selective_first": true,
+      "original": [
+        "Ashland Gristmill and Dam",
+        "Ashland, Kansas",
+        "Ashland, Kentucky"
+      ],
+      "raw": [
+        "Ashland Gristmill and Dam",
+        "Ashland, Kansas",
+        "Ashland, Kentucky"
+      ],
+      "selective": [
+        "Ashland Gristmill and Dam",
+        "Ashland, Kansas",
+        "Ashland, Kentucky"
+      ],
+      "full": [
+        "Ashland Gristmill and Dam",
+        "Ashland, Kansas",
+        "Ashland, Kentucky"
+      ],
+      "rescored": 16,
+      "ms": {
+        "selective": 285.793899995042,
+        "full": 318.19370000448544
+      }
+    }
+  ]
+}

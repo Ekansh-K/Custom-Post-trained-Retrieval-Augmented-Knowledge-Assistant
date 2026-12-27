@@ -101,6 +101,30 @@ class DenseRetriever:
         return list(res)
 
 
+def build_dense_retriever(cfg: dict, docs: list[dict], *, corpus: list[dict] | None = None):
+    """Select the prepared Qdrant index or the original in-memory GPU retriever."""
+    backend = cfg.get("dense_backend", "memory")
+    if backend == "qdrant":
+        from posttrain.retrieve.qdrant import QdrantDenseRetriever, load_artifact
+        from posttrain.retrieve.snapshot import corpus_digest
+
+        spec = cfg["qdrant"]
+        manifest, _ = load_artifact(Path(spec["index_dir"]))
+        recipe = manifest["embedding_recipe"]
+        if (cfg["dense_model_id"] != recipe["model_id"]
+                or cfg["passage_tokens"] != recipe["passage_tokens"]
+                or cfg["model"]["model_id"] != recipe["crop_model_id"]
+                or cfg["model"]["revision"] != recipe["crop_revision"]):
+            raise ValueError("Evaluation configuration differs from the prepared embedding recipe")
+        if corpus is None or corpus_digest(corpus) != manifest["source_corpus_sha256"]:
+            raise ValueError("BM25 source corpus differs from the Qdrant snapshot")
+        return QdrantDenseRetriever(spec, docs)
+    if backend != "memory":
+        raise ValueError(f"Unknown dense backend: {backend}")
+    return DenseRetriever(cfg["dense_model_id"], docs, device="cuda:0",
+                          batch_size=cfg.get("dense_batch_size", 128), max_length=cfg["passage_tokens"])
+
+
 class CrossEncoderReranker:
     """FP16 cross-encoder reranker (BAAI/bge-reranker-v2-m3)."""
 
@@ -327,13 +351,7 @@ def run_experiment(cfg: dict, data: dict, output_dir: str, *, model=None, tok=No
 
         if uses_hybrid:
             print(json.dumps({"stage": "encoding_dense_corpus", "docs": len(cropped_list), "seconds": time.monotonic() - started}), flush=True)
-            dense = DenseRetriever(
-                cfg["dense_model_id"],
-                cropped_list,
-                device="cuda:0",
-                batch_size=cfg.get("dense_batch_size", 128),
-                max_length=passage_tokens,
-            )
+            dense = build_dense_retriever(cfg, cropped_list, corpus=data["corpus"])
             dense_fn = dense.search
             print(json.dumps({"stage": "dense_encoded", "encode_seconds": round(dense.encode_seconds, 2), "seconds": round(time.monotonic() - started, 2)}), flush=True)
 
